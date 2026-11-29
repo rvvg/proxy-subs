@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQkc=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-29 15:33 UTC, 2 proxies, best first
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&fp=firefox&path=/ws&security=tls&sni=packs.plumstatic.com&type=ws#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20213.183.53.49%3A8465
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?security=tls&type=ws&path=%2Fws&sni=packs.plumstatic.com&fp=android#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20213.183.53.49%3A8465%20%232
+# updated 2026-11-29 21:32 UTC, 5 proxies, best first
+vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.45.22:8565?security=reality&fp=firefox&pbk=zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0&sid=82721ffd&sni=www.mozilla.org#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20raw%2Freality%20213.183.45.22%3A8565
+vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?&security=tls&fp=chrome&sni=packs.plumstatic.com&type=ws&headerType=none&host=packs.plumstatic.com&path=%2Fws#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20213.183.53.49%3A8465
+vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?security=tls&type=ws&path=%2Fws&sni=packs.plumstatic.com&fp=chrome#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20213.183.53.49%3A8465%20%232
+vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?&security=tls&fp=android&sni=packs.plumstatic.com&type=ws&headerType=none&path=%2Fws#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20213.183.53.49%3A8465%20%233
+vless://79f8ee51-b9c7-411a-8ae1-972d4be7aabf@87.121.112.34:443?type=xhttp&security=reality&fp=firefox&pbk=6d-S4tqmMUwh_O58kZAfLwbKB9e4FB2O_JbhjjhZ9zc&sid=dbe40666c7960aa0&sni=newbulg.live&path=/e8f75cb41d80/02ec0e47&host=newbulg.live&mode=auto#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20xhttp%2Freality%2087.121.112.34%3A443

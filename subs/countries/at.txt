@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-29 15:33 UTC, 1 proxies, best first
-vless://f4b08bf1-d9bd-4755-aa88-ba922282c608@212.41.7.34:443?security=reality&encryption=none&pbk=g-b52Tq7nsL29QeyCTxrrdWe0fYxia9hkSQ5-W6DVQs&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=austriamicro2.digritallol.com&sid=4d6d55ea3528a736#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20212.41.7.34%3A443
+# updated 2026-11-29 21:32 UTC, 2 proxies, best first
+vmess://eyJhZGQiOiAibGV2aWtvLWF0MDc1Mi5zaG9waW5nZ2dnLmlyIiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfh6bwn4e5IEFUIFZpZW5uYSB2bWVzcyByYXcvdGxzIGxldmlrby1hdDA3NTIuc2hvcGluZ2dnZy5pcjoxMjcwIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAibmFtZSI6ICJBVCDwn4em8J+HuSB8IEBSYXlkaWthbHggfCA5RDk3NzgifQ==
+vless://b648ba8d-7e13-411c-92ab-3284456c3821@153.52.79.138:8443?flow=xtls-rprx-vision&security=reality&sni=vandrel.cloud&fp=firefox&pbk=cynncQk7kKzEQaExg-FN7pMqFaZPSXEi_Ggy7AXXmVg&sid=3f8ad1&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20153.52.79.138%3A8443

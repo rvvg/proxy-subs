@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-29 15:33 UTC, 1 proxies, best first
+# updated 2026-11-29 21:32 UTC, 4 proxies, best first
 vless://6345ee32-7b62-4584-902d-07cfe588a02e@air-ro-cdn.velona.click:443?type=xhttp&headerType=none&security=tls&encryption=none&sni=air-ro-cdn.velona.click&fp=firefox&alpn=h2%2Chttp%2F1.1&path=%2F-Am6ZebeQs9wFGCRtEbRorhaZHW5Yujf%2F&host=air-ro-cdn.velona.click&mode=packet-up#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20xhttp%2Ftls%20air-ro-cdn.velona.click%3A443
+vless://5fae7807-ade8-487e-94b5-7e4030c26b0f@80.96.98.26:443?flow=xtls-rprx-vision&security=reality&sni=ro4.sky-vault.top&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a&encryption=none&type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Suceava%20vless%20raw%2Freality%2080.96.98.26%3A443
+vless://6345ee32-7b62-4584-902d-07cfe588a02e@air-ro-cdn.velona.click:443?type=xhttp&security=tls&fp=firefox&sni=air-ro-cdn.velona.click&path=/-Am6ZebeQs9wFGCRtEbRorhaZHW5Yujf/&host=air-ro-cdn.velona.click&mode=packet-up#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20xhttp%2Ftls%20air-ro-cdn.velona.click%3A443%20%232
+vless://deadfa24-decd-53ed-b188-17df774f2c56@37.32.44.76:443?encryption=none&type=ws&path=%2Fpl%2Ftr%2F10%2Fl%2Fw%2F7c2ie%2BVcbhljCIE9&host=vod.ufduiudud.site&security=tls&alpn=http%2F1.1&fp=chrome&sni=asset.aparat.com&allowInsecure=0&pcs=fc0c5a6d1f82a4a1d2b01ff17aa0574a8a016cacce4b8d82a422765f0048a146#%F0%9F%87%B7%F0%9F%87%B4%20RO%20vless%20ws%2Ftls%2037.32.44.76%3A443

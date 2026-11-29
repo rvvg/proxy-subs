@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-29 15:33 UTC, 3 proxies, best first
-ss://YWVzLTEyOC1nY206OW51SVcySk5nSTNOR0NsNnJyVlNJRmQyeWdvZytLTkI@108.181.71.154:15996#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20ss%20108.181.71.154%3A15996
-vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?encryption=none&fp=firefox&path=/y64dg77dnk7xzr5k&security=tls&sni=ie1.vpsphones.site&type=xhttp#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20xhttp%2Ftls%202.26.224.36%3A2098
-vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?security=tls&sni=ie1.vpsphones.site&alpn=h2%2Chttp%2F1.1&fp=edge&type=xhttp&path=%2Fy64dg77dnk7xzr5k&mode=auto#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20xhttp%2Ftls%202.26.224.36%3A2098%20%232
+# updated 2026-11-29 21:32 UTC, 2 proxies, best first
+vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?security=tls&sni=ie1.vpsphones.site&alpn=h2%2Chttp%2F1.1&fp=edge&type=xhttp&path=%2Fy64dg77dnk7xzr5k&mode=auto#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20xhttp%2Ftls%202.26.224.36%3A2098
+vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?encryption=none&fp=firefox&path=/y64dg77dnk7xzr5k&security=tls&sni=ie1.vpsphones.site&type=xhttp#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20xhttp%2Ftls%202.26.224.36%3A2098%20%232
