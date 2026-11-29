@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-29 03:29 UTC, 3 proxies, best first
+# updated 2026-11-29 09:31 UTC, 3 proxies, best first
 vless://3ad87db3-043f-41dd-9a9f-c5550448ff55@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&type=tcp&headerType=http&path=%2F&host=play.googleapis.com#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20tr.subscriptionservice.ir%3A8443
 vless://2729e79d-1638-403d-b55c-83c2182a7ea0@logout.spacecdn.ir:1928?path=/signout&security=tls&encryption=mlkem768x25519plus.native.0rtt.gB7_1-uA58uAJCnJBGsjIbb143pyetaqMjs83B4vhho&insecure=0&host=login.zanjanphone.ir&fp=chrome&type=ws&allowInsecure=0&flow=xtls-rprx-vision&sni=login.zanjanphone.ir#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20ws%2Ftls%2Benc%20logout.spacecdn.ir%3A1928
-vless://d63b4d0c-dbec-403a-8597-8b4ab557337d@188.132.174.62:443?path=/&security=&encryption=mlkem768x25519plus.native.0rtt.6jKtF3ePh_tmoO6rNa2H5PfYMoqAF_ypK4uHMEbZzxY&host=188.132.174.62&type=ws#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20ws%2Fnone%2Benc%20188.132.174.62%3A443
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnRS14S3lKQmplbGdIejItdmpleHNoT2hUdXhHLTBoNw@107.181.155.27:2089#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20ss%20107.181.155.27%3A2089
