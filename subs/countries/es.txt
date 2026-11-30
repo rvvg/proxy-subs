@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRVM=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDExLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,12 +7,15 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-29 21:32 UTC, 8 proxies, best first
-vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?security=reality&sni=node43.lmdscdn.ru&fp=firefox&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&sid=c5548af15927b698&type=grpc&serviceName=livestreamcontent#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20vless%20grpc%2Freality%20194.58.60.228%3A443
-vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?security=reality&type=grpc&mode=gun&serviceName=livestreamcontent&packetEncoding=xudp&sni=node43.lmdscdn.ru&fp=edge&sid=c5548af15927b698&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20vless%20grpc%2Freality%20194.58.60.228%3A443%20%232
-vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?mode=gun&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&security=reality&serviceName=livestreamcontent&sid=c5548af15927b698&sni=node43.lmdscdn.ru&type=grpc&fp=ios#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20vless%20grpc%2Freality%20194.58.60.228%3A443%20%233
+# updated 2026-11-30 03:32 UTC, 11 proxies, best first
+vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?security=reality&sni=node43.lmdscdn.ru&fp=chrome&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&sid=c5548af15927b698&type=grpc&serviceName=livestreamcontent&mode=gun#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20vless%20grpc%2Freality%20194.58.60.228%3A443
+vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?mode=gun&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&security=reality&serviceName=livestreamcontent&sid=c5548af15927b698&sni=node43.lmdscdn.ru&type=grpc&fp=ios#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20vless%20grpc%2Freality%20194.58.60.228%3A443%20%232
+vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?security=reality&sni=node43.lmdscdn.ru&fp=firefox&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&sid=c5548af15927b698&type=grpc&serviceName=livestreamcontent#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20vless%20grpc%2Freality%20194.58.60.228%3A443%20%233
 vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&security=reality&serviceName=livestreamcontent&sid=c5548af15927b698&sni=node43.lmdscdn.ru&type=grpc&fp=safari#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20vless%20grpc%2Freality%20194.58.60.228%3A443%20%234
-vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?security=reality&sni=node43.lmdscdn.ru&fp=chrome&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&sid=c5548af15927b698&type=grpc&serviceName=livestreamcontent&mode=gun#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20vless%20grpc%2Freality%20194.58.60.228%3A443%20%235
+vless://bbbee51e-021e-4e65-ba03-bf7de175116f@194.58.60.228:443?security=reality&type=grpc&mode=gun&serviceName=livestreamcontent&packetEncoding=xudp&sni=node43.lmdscdn.ru&fp=edge&sid=c5548af15927b698&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20vless%20grpc%2Freality%20194.58.60.228%3A443%20%235
 ss://YWVzLTEyOC1nY206OW51SVcySk5nSTNOR0NsNnJyVlNJRmQyeWdvZytLTkI@108.181.71.154:15996#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20ss%20108.181.71.154%3A15996
-hysteria2://6345ee32-7b62-4584-902d-07cfe588a02e@185.255.115.14:25232?sni=03e488t.es9.h1clayd.click&pinSHA256=a485db68fa1e0d3a712e1fcdb48fe57c5107666159be520f9ce8c77f727b0d88#%F0%9F%87%AA%F0%9F%87%B8%20ES%20hy2%20hysteria%2Ftls%20185.255.115.14%3A25232
-vless://4ce135c6-832f-44a6-bc39-806c8a0e42f8@145.249.109.121:443?flow=xtls-rprx-vision&security=reality&sni=tersg.rottshieldsons.pics&fp=firefox&pbk=bZpzmeWiEJyJQy0W2hHc34Nr6BuFXj1UDd80Cbwh1Fk&sid=ff776ff77be48b88&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20145.249.109.121%3A443
+vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&alpn=h2%2Chttp/1.1&fp=firefox&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Ftls%2082.148.14.107%3A52006
+vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&headerType=none&security=tls&sni=oao.sdohnite.org&type=tcp&fp=safari#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%232
+vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=oao.sdohnite.org#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%233
+vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&headerType=none&security=tls&sni=oao.sdohnite.org&type=tcp&fp=random#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%234
+vless://c95e5004-5e09-02bc-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&headerType=none&security=tls&sni=oao.sdohnite.org&type=tcp&fp=ios#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%235

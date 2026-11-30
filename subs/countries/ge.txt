@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gR0U=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMjkgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-29 21:32 UTC, 2 proxies, best first
-vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@185.104.192.15:443?flow=xtls-rprx-vision&security=reality&sni=6583f4t.ge2.h1clayd.shop&fp=firefox&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&sid=83c407fc48bbc706&encryption=none&type=tcp#%F0%9F%87%AC%F0%9F%87%AA%20GE%20Tbilisi%20vless%20raw%2Freality%20185.104.192.15%3A443
+# updated 2026-11-30 03:32 UTC, 4 proxies, best first
+vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@185.104.192.15:443?flow=xtls-rprx-vision&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&security=reality&sid=83c407fc48bbc706&sni=6583f4t.ge2.h1clayd.shop&fp=ios#%F0%9F%87%AC%F0%9F%87%AA%20GE%20Tbilisi%20vless%20raw%2Freality%20185.104.192.15%3A443
+vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@185.104.192.15:443?flow=xtls-rprx-vision&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&security=reality&sid=83c407fc48bbc706&sni=6583f4t.ge2.h1clayd.shop&fp=edge#%F0%9F%87%AC%F0%9F%87%AA%20GE%20Tbilisi%20vless%20raw%2Freality%20185.104.192.15%3A443%20%232
+vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@185.104.192.15:443?flow=xtls-rprx-vision&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&security=reality&sid=83c407fc48bbc706&sni=6583f4t.ge2.h1clayd.shop&fp=safari#%F0%9F%87%AC%F0%9F%87%AA%20GE%20Tbilisi%20vless%20raw%2Freality%20185.104.192.15%3A443%20%233
 vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@6583f4t.ge2.h1clayd.shop:443?type=tcp&headerType=none&security=reality&encryption=none&sni=6583f4t.ge2.h1clayd.shop&fp=firefox&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&sid=83c407fc48bbc706&flow=xtls-rprx-vision#%F0%9F%87%AC%F0%9F%87%AA%20GE%20Tbilisi%20vless%20raw%2Freality%206583f4t.ge2.h1clayd.shop%3A443
