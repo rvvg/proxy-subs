@@ -1,0 +1,12 @@
+#profile-title: base64:RnJlZSBWUE4gTUs=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-11-30 21:32 UTC, 2 proxies, best first
+vless://9210aa8d-dd42-41c3-b7ca-e03828bd1760@138.124.252.236:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&security=reality&sid=6ba85179&sni=katalog-detalei-20261130.autorazbor.org&type=tcp#%F0%9F%87%B2%F0%9F%87%B0%20MK%20Skopje%20vless%20raw%2Freality%20138.124.252.236%3A443
+vless://9210aa8d-dd42-41c3-b7ca-e03828bd1760@katalog-detalei-20261130.autorazbor.org:443?type=tcp&headerType=none&security=reality&encryption=none&sni=katalog-detalei-20261130.autorazbor.org&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&sid=6ba85179&flow=xtls-rprx-vision#%F0%9F%87%B2%F0%9F%87%B0%20MK%20Skopje%20vless%20raw%2Freality%20katalog-detalei-20261130.autorazbor.org%3A443
