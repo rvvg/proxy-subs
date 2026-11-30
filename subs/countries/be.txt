@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQkU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDkuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,13 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-30 03:32 UTC, 2 proxies, best first
-vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?security=tls&flow=xtls-rprx-vision&fp=qq&sni=oao.sdohnite.org#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006
-vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&alpn=h2,http/1.1&fp=qq&packetEncoding=xudp#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%232
+# updated 2026-11-30 09:34 UTC, 9 proxies, best first
+vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=edge#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006
+vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=random#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%232
+vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=qq#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%233
+vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=safari#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%234
+vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=qq#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%235
+vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=ios#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%236
+vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=firefox#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%237
+vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=safari#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%238
+vless://c95e5004-5e09-0320-8f97-1175e96edb3c@82.148.14.107:52006?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&security=tls&sni=oao.sdohnite.org&fp=ios#%F0%9F%87%A7%F0%9F%87%AA%20BE%20Brussels%20vless%20raw%2Ftls%2082.148.14.107%3A52006%20%239

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSUQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-30 03:32 UTC, 1 proxies, best first
-vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@[2a06:98c1:3120::7]:443?encryption=none&security=tls&type=ws&host=id1vpn.jagoanip.my.id&path=%2Fvless&sni=id1vpn.jagoanip.my.id&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#%F0%9F%87%AE%F0%9F%87%A9%20ID%20Medan%20vless%20ws%2Ftls%20%5B2a06%3A98c1%3A3120%3A%3A7%5D%3A443
+# updated 2026-11-30 09:34 UTC, 2 proxies, best first
+vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@91.92.143.196:443?encryption=none&security=tls&sni=id1vpn.jagoanip.my.id&fp=chrome&type=ws&path=%2Fvless&host=id1vpn.jagoanip.my.id#%F0%9F%87%AE%F0%9F%87%A9%20ID%20Medan%20vless%20ws%2Ftls%2091.92.143.196%3A443
+vless://c3d91e48-6d7c-406d-aea3-b99c575dcd80@172.67.67.89:443?encryption=none&security=tls&sni=id1vpn.jagoanip.my.id&fp=chrome&type=ws&path=%2Fvless&host=id1vpn.jagoanip.my.id#%F0%9F%87%AE%F0%9F%87%A9%20ID%20Medan%20vless%20ws%2Ftls%20172.67.67.89%3A443

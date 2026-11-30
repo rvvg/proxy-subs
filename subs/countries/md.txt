@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTUQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-30 03:32 UTC, 2 proxies, best first
-vless://5fae7807-ade8-487e-94b5-7e4030c26b0f@193.84.71.77:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&security=reality&sid=ae64c9b46bff174a&sni=md4.sky-vault.top&type=tcp#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20raw%2Freality%20193.84.71.77%3A443
+# updated 2026-11-30 09:34 UTC, 2 proxies, best first
 vless://5fae7807-ade8-487e-94b5-7e4030c26b0f@md4.sky-vault.top:443?type=tcp&headerType=none&security=reality&encryption=none&sni=md4.sky-vault.top&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a&flow=xtls-rprx-vision#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20raw%2Freality%20md4.sky-vault.top%3A443
+vless://5fae7807-ade8-487e-94b5-7e4030c26b0f@193.84.71.77:443?type=tcp&headerType=none&security=reality&encryption=none&sni=md4.sky-vault.top&fp=firefox&pbk=_KTsOFhGnC0W28ZqO8_FApozMp7tJ9cVBTLKLAA_OR0&sid=ae64c9b46bff174a&flow=xtls-rprx-vision#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20raw%2Freality%20193.84.71.77%3A443
