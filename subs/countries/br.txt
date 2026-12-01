@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQlI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMDM6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMDk6MzcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-01 03:33 UTC, 4 proxies, best first
-vless://d6f86ea2-e932-1b62-aa54-e5203d42c173@191.217.243.77:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&type=tcp#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20vless%20raw%2Freality%20191.217.243.77%3A8443
-vless://d6f86ea2-e932-1b62-aa54-e5203d42c173@168.113.143.80:443?flow=xtls-rprx-vision&security=reality&sni=charts.larchstatic.com&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd&encryption=none&type=tcp#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20vless%20raw%2Freality%20168.113.143.80%3A443
-vless://366d045b-511c-416f-8083-f469fcd58d1a@130.78.25.129:37812?encryption=none&fp=firefox&pbk=TYP2sKeM2Qmw79MSWgrsPuU2f4B0-p7pv9DX4N7tkV0&security=reality&serviceName=1591dda31035&sid=5ccea3d9736f71d6&sni=br.jetstoreapp.ru&type=grpc#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20vless%20grpc%2Freality%20130.78.25.129%3A37812
+# updated 2026-12-01 09:37 UTC, 5 proxies, best first
+vless://366d045b-511c-416f-8083-f469fcd58d1a@130.78.25.129:37812?type=grpc&security=reality&fp=firefox&pbk=TYP2sKeM2Qmw79MSWgrsPuU2f4B0-p7pv9DX4N7tkV0&sid=5ccea3d9736f71d6&sni=br.jetstoreapp.ru&mode=gun&serviceName=1591dda31035#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20vless%20grpc%2Freality%20130.78.25.129%3A37812
 vless://366d045b-511c-416f-8083-f469fcd58d1a@b37.jetstoreapp.ru:37812?encryption=none&fp=firefox&mode=gun&pbk=TYP2sKeM2Qmw79MSWgrsPuU2f4B0-p7pv9DX4N7tkV0&security=reality&serviceName=1591dda31035&sid=5ccea3d9736f71d6&sni=br.jetstoreapp.ru&type=grpc#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20vless%20grpc%2Freality%20b37.jetstoreapp.ru%3A37812
+vless://366d045b-511c-416f-8083-f469fcd58d1a@b37.jetstoreapp.ru:37812?mode=gun&pbk=TYP2sKeM2Qmw79MSWgrsPuU2f4B0-p7pv9DX4N7tkV0&security=reality&serviceName=1591dda31035&sid=5ccea3d9736f71d6&sni=br.jetstoreapp.ru&type=grpc&fp=safari#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20vless%20grpc%2Freality%20b37.jetstoreapp.ru%3A37812%20%232
+vless://d6f86ea2-e932-1b62-aa54-e5203d42c173@168.113.143.80:443?flow=xtls-rprx-vision&security=reality&sni=charts.larchstatic.com&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd&encryption=none&type=tcp#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20vless%20raw%2Freality%20168.113.143.80%3A443
+vless://366d045b-511c-416f-8083-f469fcd58d1a@130.78.25.129:37812?pbk=TYP2sKeM2Qmw79MSWgrsPuU2f4B0-p7pv9DX4N7tkV0&security=reality&serviceName=1591dda31035&sid=5ccea3d9736f71d6&sni=br.jetstoreapp.ru&type=grpc&fp=edge#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20vless%20grpc%2Freality%20130.78.25.129%3A37812%20%232

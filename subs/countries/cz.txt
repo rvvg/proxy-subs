@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMDM6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMDk6MzcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-01 03:33 UTC, 4 proxies, best first
-vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.15:443?security=reality&sni=cz-play.core-multiplayer.com&fp=edge&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&sid=fbdcfbd14c802f76&type=xhttp&host=cz-play.core-multiplayer.com&path=%2Ffox-cz1%2F&mode=auto#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%20177.3.253.15%3A443
-vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.14:443?encryption=none&fp=firefox&host=cz-play.core-multiplayer.com&path=/fox-cz1/&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&security=reality&sid=fbdcfbd14c802f76&sni=cz-play.core-multiplayer.com&type=xhttp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%20177.3.253.14%3A443
-vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.15:443?encryption=none&fp=firefox&host=cz-play.core-multiplayer.com&path=%2Ffox-cz1%2F&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&security=reality&sid=fbdcfbd14c802f76&sni=cz-play.core-multiplayer.com&type=xhttp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%20177.3.253.15%3A443%20%232
-vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.14:443?type=xhttp&security=reality&sni=cz-play.core-multiplayer.com&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&sid=fbdcfbd14c802f76&fp=edge&spx=%2Fv%2F7zpcwottodxve&path=%2Ffox-cz1%2F&host=cz-play.core-multiplayer.com&mode=auto&encryption=none#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%20177.3.253.14%3A443%20%232
+# updated 2026-12-01 09:37 UTC, 4 proxies, best first
+vless://366d045b-511c-416f-8083-f469fcd58d1a@130.78.25.129:34812?encryption=none&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc&fp=ios#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20grpc%2Freality%20130.78.25.129%3A34812
+vless://366d045b-511c-416f-8083-f469fcd58d1a@130.78.25.129:34812?type=grpc&security=reality&fp=firefox&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&mode=gun&serviceName=7acacc2cc9d3#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20grpc%2Freality%20130.78.25.129%3A34812%20%232
+vless://366d045b-511c-416f-8083-f469fcd58d1a@130.78.25.129:34812?encryption=none&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc&fp=safari#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20grpc%2Freality%20130.78.25.129%3A34812%20%233
+vless://366d045b-511c-416f-8083-f469fcd58d1a@130.78.25.129:34812?encryption=none&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc&fp=edge#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20grpc%2Freality%20130.78.25.129%3A34812%20%234
