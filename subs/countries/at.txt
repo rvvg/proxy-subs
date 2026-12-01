@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMDk6MzcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMTU6MzYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-01 09:37 UTC, 3 proxies, best first
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7kgQVQgVmllbm5hIHZtZXNzIHJhdy90bHMgMTU0LjQ3LjE5LjIyNToxMjcwIiwgImFkZCI6ICIxNTQuNDcuMTkuMjI1IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJmcCI6ICJjaHJvbWUiLCAic25pIjogInhtZmhscHkuY29tIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgImFscG4iOiAiIn0=
+# updated 2026-12-01 15:36 UTC, 3 proxies, best first
 vless://82411ea4-94e5-4ff3-88b3-6ae28a3c8e23@67.159.11.170:443?mode=stream-one&path=%2Fapi%2Fv2%2Fupload%2F8a3f1c5be24d2854&security=tls&alpn=h2&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A%222%22%2C%22hKeepAlivePeriod%22%3A45%2C%22hMaxRequestTimes%22%3A%221200-1800%22%2C%22hMaxReusableSecs%22%3A%223600-6000%22%7D%2C%22noGRPCHeader%22%3Afalse%7D&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=atw-1.avito.business#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Ftls%2067.159.11.170%3A443
-vless://17dfe571-253a-4ad5-acb7-1c40e2692249@109.73.206.122:2443?encryption=none&fp=firefox&pbk=ebqnMco0yHnI3DLE_BfTTBbl6CRATn_c6sSw3D8VoG8&security=reality&sid=35c028d9d9de&sni=s2.slimerancher.pro&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20109.73.206.122%3A2443
+vless://17dfe571-253a-4ad5-acb7-1c40e2692249@109.73.206.122:2443?security=reality&encryption=none&pbk=ebqnMco0yHnI3DLE_BfTTBbl6CRATn_c6sSw3D8VoG8&fp=firefox&type=tcp&sni=s2.slimerancher.pro&sid=35c028d9d9de#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20109.73.206.122%3A2443
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7kgQVQgVmllbm5hIHZtZXNzIHJhdy90bHMgMTU0LjQ3LjE5LjIyNToxMjcwIiwgImFkZCI6ICIxNTQuNDcuMTkuMjI1IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJmcCI6ICJjaHJvbWUiLCAic25pIjogInhtZmhscHkuY29tIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgImFscG4iOiAiIn0=
