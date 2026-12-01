@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSUw=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMDM6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-30 21:32 UTC, 1 proxies, best first
+# updated 2026-12-01 03:33 UTC, 2 proxies, best first
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.12.18:8443?flow=xtls-rprx-vision&fp=firefox&pbk=6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg&security=reality&sid=583da7ff2ec7efa9&sni=betmenvpn.store&type=tcp#%F0%9F%87%AE%F0%9F%87%B1%20IL%20Jerusalem%20vless%20raw%2Freality%20170.168.12.18%3A8443
+vless://21b483a0-7463-48a5-b586-b45c75746bfe@85.209.194.17:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=um4Rj3XgcerNM94AKZrNYivVb4fLBwoQcd7tJ_4_txs&security=reality&sid=61b9d3eef6c0a401&sni=gateway.icloud.com&type=tcp#%F0%9F%87%AE%F0%9F%87%B1%20IL%20Tel-Aviv%20vless%20raw%2Freality%2085.209.194.17%3A443

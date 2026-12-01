@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMDM6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-30 21:32 UTC, 2 proxies, best first
-vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?type=xhttp&security=tls&encryption=none&sni=ie1.vpsphones.site&path=%2Fy64dg77dnk7xzr5k&alpn=h2%2Chttp/1.1&fp=edge&mode=auto#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20xhttp%2Ftls%202.26.224.36%3A2098
-vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?encryption=none&fp=firefox&path=/y64dg77dnk7xzr5k&security=tls&sni=ie1.vpsphones.site&type=xhttp#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20xhttp%2Ftls%202.26.224.36%3A2098%20%232
+# updated 2026-12-01 03:33 UTC, 4 proxies, best first
+vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?encryption=none&fp=firefox&path=/y64dg77dnk7xzr5k&security=tls&sni=ie1.vpsphones.site&type=xhttp#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20xhttp%2Ftls%202.26.224.36%3A2098
+vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?type=xhttp&security=tls&fp=chrome&sni=ie1.vpsphones.site&path=/y64dg77dnk7xzr5k&mode=auto#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20xhttp%2Ftls%202.26.224.36%3A2098%20%232
+vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?type=xhttp&security=tls&fp=edge&sni=ie1.vpsphones.site&path=/y64dg77dnk7xzr5k&mode=auto#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20xhttp%2Ftls%202.26.224.36%3A2098%20%233
+vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?type=xhttp&security=tls&encryption=none&sni=ie1.vpsphones.site&path=%2Fy64dg77dnk7xzr5k&alpn=h2%2Chttp/1.1&fp=edge&mode=auto#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20xhttp%2Ftls%202.26.224.36%3A2098%20%234

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTEtMzAgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMDM6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-11-30 21:32 UTC, 3 proxies, best first
-vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@67.159.18.8:8443?type=xhttp&security=reality&path=/api/v6/media/02b73b0f/&sni=www.novinky.cz&pbk=T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ&sid=27f8050c#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%2067.159.18.8%3A8443
-vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@67.159.18.8:8443?mode=auto&path=/api/v6/media/02b73b0f/&security=reality&encryption=none&pbk=T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ&host=www.novinky.cz&type=xhttp&sni=www.novinky.cz&sid=27f8050c#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%2067.159.18.8%3A8443%20%232
-vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.15:443?encryption=none&fp=firefox&host=cz-play.core-multiplayer.com&path=%2Ffox-cz1%2F&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&security=reality&sid=fbdcfbd14c802f76&sni=cz-play.core-multiplayer.com&type=xhttp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%20177.3.253.15%3A443
+# updated 2026-12-01 03:33 UTC, 4 proxies, best first
+vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.15:443?security=reality&sni=cz-play.core-multiplayer.com&fp=edge&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&sid=fbdcfbd14c802f76&type=xhttp&host=cz-play.core-multiplayer.com&path=%2Ffox-cz1%2F&mode=auto#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%20177.3.253.15%3A443
+vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.14:443?encryption=none&fp=firefox&host=cz-play.core-multiplayer.com&path=/fox-cz1/&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&security=reality&sid=fbdcfbd14c802f76&sni=cz-play.core-multiplayer.com&type=xhttp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%20177.3.253.14%3A443
+vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.15:443?encryption=none&fp=firefox&host=cz-play.core-multiplayer.com&path=%2Ffox-cz1%2F&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&security=reality&sid=fbdcfbd14c802f76&sni=cz-play.core-multiplayer.com&type=xhttp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%20177.3.253.15%3A443%20%232
+vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.14:443?type=xhttp&security=reality&sni=cz-play.core-multiplayer.com&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&sid=fbdcfbd14c802f76&fp=edge&spx=%2Fv%2F7zpcwottodxve&path=%2Ffox-cz1%2F&host=cz-play.core-multiplayer.com&mode=auto&encryption=none#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20xhttp%2Freality%20177.3.253.14%3A443%20%232
