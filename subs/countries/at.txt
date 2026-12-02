@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMDk6MzYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMTU6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-02 09:36 UTC, 6 proxies, best first
+# updated 2026-12-02 15:35 UTC, 3 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-at9650.shopingggg.ir:19999#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20ss%20leviko-at9650.shopingggg.ir%3A19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-at2220.shopingggg.ir:19999#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20ss%20leviko-at2220.shopingggg.ir%3A19999
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7kgQVQgVmllbm5hIHZtZXNzIHJhdy90bHMgMTU0LjQ3LjE5LjIyNToxMjcwIiwgImFkZCI6ICIxNTQuNDcuMTkuMjI1IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJmcCI6ICJjaHJvbWUiLCAic25pIjogInhtZmhscHkuY29tIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgImFscG4iOiAiIn0=
-vless://5b46eeed-d6a1-4fa5-8159-61798fb62516@203.98.67.91:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg&sid=19aa22f681923dc8&sni=2.dzen-at.cc#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20203.98.67.91%3A443
-vless://f528295e-4082-47fa-bced-644608100a89@203.98.67.91:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg&sid=0a6ba2716a409da6&sni=2.dzen-at.cc#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20203.98.67.91%3A443%20%232
-vless://5b46eeed-d6a1-4fa5-8159-61798fb62516@2.dzen-at.cc:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg&sid=19aa22f681923dc8&sni=2.dzen-at.cc#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%202.dzen-at.cc%3A443

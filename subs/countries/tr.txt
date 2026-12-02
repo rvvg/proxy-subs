@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMDk6MzYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMTU6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-02 09:36 UTC, 5 proxies, best first
-vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?security=reality&encryption=none&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tajomk.co.uk&sid=8f1672adae6b9a11#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20tajomk.co.uk%3A2083
-hysteria2://OhLpo1Dp9t@185.103.100.43:8444?sni=185.103.100.43&alpn=h3#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%20185.103.100.43%3A8444
-vless://deadfa24-decd-53ed-b188-17df774f2c56@37.32.44.70:443?security=tls&type=ws&path=%2Fpl%2Ftr%2F2%2Fl%2Fw%2F7c2ie%2BVcbhljCIE9&host=vod.ufduiudud.site&alpn=http%2F1.1&pcs=fc0c5a6d1f82a4a1d2b01ff17aa0574a8a016cacce4b8d82a422765f0048a146&sni=asset.aparat.com&fp=chrome&encryption=none#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20ws%2Ftls%2037.32.44.70%3A443
+# updated 2026-12-02 15:35 UTC, 2 proxies, best first
 vless://d6f86ea2-e932-1b5c-aa54-e5203d42c173@191.217.243.77:8443?flow=xtls-rprx-vision&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&type=raw#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20191.217.243.77%3A8443
-vless://d63b4d0c-dbec-403a-8597-8b4ab557337d@188.132.174.62:443?path=%2F&security=&encryption=mlkem768x25519plus.native.0rtt.6jKtF3ePh_tmoO6rNa2H5PfYMoqAF_ypK4uHMEbZzxY&host=188.132.174.62&type=ws#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20ws%2Fnone%2Benc%20188.132.174.62%3A443
+vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@198.105.123.53:2083?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&security=reality&sid=8f1672adae6b9a11&sni=tajomk.co.uk&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20198.105.123.53%3A2083

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMDk6MzYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMTU6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-02 09:36 UTC, 3 proxies, best first
-vless://f7fa5a16-1279-46ba-ac18-001b41884080@46.250.240.80:2053?fp=ios&pbk=nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE&security=reality&sid=3611e663b53177f2&sni=www.cloudflare.com&type=tcp#%F0%9F%87%A6%F0%9F%87%BA%20AU%20vless%20raw%2Freality%2046.250.240.80%3A2053
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7ogQVUgU3lkbmV5IHZtZXNzIHJhdy9ub25lIDE1LjEzNS4yMTAuMTM4OjgwODAiLCAiYWRkIjogIjE1LjEzNS4yMTAuMTM4IiwgInBvcnQiOiAiODA4MCIsICJpZCI6ICI3YWZiMzdhYy1mODNmLTQwZjYtYmQ3OC1iMjJlYzIzYjFiODgiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAiIn0=
-vless://a2fe6247-e0af-33e4-ffc8-32102454c573@xray-e2vfrajc-workspace-obdg27.cloady.io:443?path=%2Fa1d5764573bf8925&security=tls&encryption=none&insecure=0&host=xray-e2vfrajc-workspace-obdg27.cloady.io&type=ws&allowInsecure=0&sni=xray-e2vfrajc-workspace-obdg27.cloady.io#%F0%9F%87%A6%F0%9F%87%BA%20AU%20Sydney%20vless%20ws%2Ftls%20xray-e2vfrajc-workspace-obdg27.cloady.io%3A443
+# updated 2026-12-02 15:35 UTC, 3 proxies, best first
+hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?sni=hy2-au2.whuiy.xyz&obfs=salamander&obfs-password=b42d90fa667942aebc734d60#%F0%9F%87%A6%F0%9F%87%BA%20AU%20Sydney%20hy2%20hysteria%2Ftls%2Bsalamander%20159.13.55.48%3A20000
+vless://a2fe6247-e0af-33e4-ffc8-32102454c573@xray-e2vfrajc-workspace-obdg27.cloady.io:443?security=tls&type=ws&path=%2Fa1d5764573bf8925&host=xray-e2vfrajc-workspace-obdg27.cloady.io&sni=xray-e2vfrajc-workspace-obdg27.cloady.io&fp=chrome&encryption=none#%F0%9F%87%A6%F0%9F%87%BA%20AU%20Sydney%20vless%20ws%2Ftls%20xray-e2vfrajc-workspace-obdg27.cloady.io%3A443
+vless://a2fe6247-e0af-33e4-ffc8-32102454c573@xray-e2vfrajc-workspace-obdg27.cloady.io:443?path=%2Fa1d5764573bf8925&security=tls&encryption=none&insecure=0&host=xray-e2vfrajc-workspace-obdg27.cloady.io&type=ws&allowInsecure=0&sni=xray-e2vfrajc-workspace-obdg27.cloady.io#%F0%9F%87%A6%F0%9F%87%BA%20AU%20Sydney%20vless%20ws%2Ftls%20xray-e2vfrajc-workspace-obdg27.cloady.io%3A443%20%232

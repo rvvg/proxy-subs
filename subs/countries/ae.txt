@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMDk6MzYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMTU6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-02 09:36 UTC, 4 proxies, best first
-vless://d6f86ea2-e932-1b63-aa54-e5203d42c173@168.113.143.63:443?flow=xtls-rprx-vision&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&spx=%2Fv%2F7zpcwottodxve&type=tcp&fp=firefox&encryption=none#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20raw%2Freality%20168.113.143.63%3A443
+# updated 2026-12-02 15:35 UTC, 3 proxies, best first
 vless://d6f86ea2-e932-1b63-aa54-e5203d42c173@191.217.243.77:8443?flow=xtls-rprx-vision&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&type=raw#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20raw%2Freality%20191.217.243.77%3A8443
 vless://d6f86ea2-e932-1b63-aa54-e5203d42c173@191.217.243.77:8443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=charts.larchstatic.com&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd&fp=firefox&spx=/v/7zpcwottodxve#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20raw%2Freality%20191.217.243.77%3A8443%20%232
-vless://46cb6ada-5fdc-4991-9281-5d50ec77245a@91.234.38.35:443?type=ws&security=tls&fp=firefox&sni=irankabir-2.rezvan.site&host=irankabir-2.rezvan.site#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20ws%2Ftls%2091.234.38.35%3A443
+vless://d6f86ea2-e932-1b63-aa54-e5203d42c173@168.113.143.63:443?flow=xtls-rprx-vision&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&spx=%2Fv%2F7zpcwottodxve&type=tcp&fp=firefox&encryption=none#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20raw%2Freality%20168.113.143.63%3A443
