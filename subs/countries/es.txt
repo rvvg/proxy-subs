@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRVM=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMjE6MzYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMDk6MzYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,12 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-01 21:36 UTC, 6 proxies, best first
-vless://7937f0f7-a291-4947-82fc-8b2a8e279667@4ad17eg.es17.h1clayd.shop:443?type=grpc&security=reality&fp=firefox&pbk=ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY&sid=4861a62f39181e33&sni=4ad17eg.es17.h1clayd.shop&mode=multi&serviceName=7232d6f110bc&spx=/#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20grpc%2Freality%204ad17eg.es17.h1clayd.shop%3A443
-vless://85efb161-05b3-4329-a061-4a9acf11cd0c@145.249.109.248:443?flow=xtls-rprx-vision&fp=firefox&pbk=gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4&security=reality&sid=29455a3a790acbd0&sni=mcsp.67resserv67.info&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20145.249.109.248%3A443
+# updated 2026-12-02 09:36 UTC, 8 proxies, best first
+vless://7937f0f7-a291-4947-82fc-8b2a8e279667@4ad17eg.es17.h1clayd.shop:443?fp=edge&pbk=ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY&security=reality&serviceName=7232d6f110bc&sid=4861a62f39181e33&sni=4ad17eg.es17.h1clayd.shop&spx=%2F&type=grpc#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20grpc%2Freality%204ad17eg.es17.h1clayd.shop%3A443
+vless://85efb161-05b3-4329-a061-4a9acf11cd0c@145.249.109.248:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4&sid=29455a3a790acbd0&sni=mcsp.67resserv67.info#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20145.249.109.248%3A443
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20113?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=betmenvpn.store&pbk=zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY&sid=fcfff30694e4a94b#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Hoyo%20de%20Manzanares%20vless%20raw%2Freality%20179.255.176.26%3A20113
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20113?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY&security=reality&sid=fcfff30694e4a94b&sni=betmenvpn.store&type=tcp&fp=safari#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Hoyo%20de%20Manzanares%20vless%20raw%2Freality%20179.255.176.26%3A20113%20%232
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@132.243.163.247:443?security=reality&sni=3146e2t.es10.h1clayd.shop&fp=firefox&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&sid=3989d4c92a195470&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20132.243.163.247%3A443
 vless://7937f0f7-a291-4947-82fc-8b2a8e279667@4ad17eg.es17.h1clayd.shop:443?fp=firefox&pbk=ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY&security=reality&serviceName=7232d6f110bc&sid=4861a62f39181e33&sni=4ad17eg.es17.h1clayd.shop&spx=%2F&type=grpc#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20grpc%2Freality%204ad17eg.es17.h1clayd.shop%3A443%20%232
+vless://7937f0f7-a291-4947-82fc-8b2a8e279667@4ad17eg.es17.h1clayd.shop:443?type=grpc&security=reality&fp=firefox&pbk=ud8BcJMtSIoB7zwrLP_hF2eXyNI5i3rSqt8aX58nPxY&sid=4861a62f39181e33&sni=4ad17eg.es17.h1clayd.shop&mode=multi&serviceName=7232d6f110bc&spx=/#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20grpc%2Freality%204ad17eg.es17.h1clayd.shop%3A443%20%233
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@3146e2t.es15.h1clayd.shop:443?type=raw&security=reality&fp=firefox&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&sid=3989d4c92a195470&sni=3146e2t.es15.h1clayd.shop#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%203146e2t.es15.h1clayd.shop%3A443
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@194.87.45.118:443?security=reality&sni=3146e2t.es15.h1clayd.shop&fp=firefox&pbk=tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04&sid=3989d4c92a195470&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20194.87.45.118%3A443

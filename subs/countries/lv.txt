@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDEgMjE6MzYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMDk6MzYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-01 21:36 UTC, 1 proxies, best first
-vless://81c91c05-179f-4b87-95ca-3306677fb310@46.247.41.18:443?type=grpc&security=tls&fp=firefox&sni=g-it-3.newdomainreska.beer&mode=multi&serviceName=g3x&encryption=none#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20grpc%2Ftls%2046.247.41.18%3A443
+# updated 2026-12-02 09:36 UTC, 2 proxies, best first
+vless://073d3af8-207c-4c11-b59e-cbd82b604c0f@lv-1.cutemedia.lol:57304?flow=xtls-rprx-vision&type=raw&security=reality&sni=lv-1.cutemedia.lol&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&sid=4c9499e6fc251e0c&fp=firefox#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20lv-1.cutemedia.lol%3A57304
+vless://073d3af8-207c-4c11-b59e-cbd82b604c0f@193.68.67.70:57304?flow=xtls-rprx-vision&security=reality&sni=lv-1.cutemedia.lol&fp=firefox&pbk=IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0&sid=4c9499e6fc251e0c&encryption=none&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20193.68.67.70%3A57304

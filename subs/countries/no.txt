@@ -1,0 +1,11 @@
+#profile-title: base64:RnJlZSBWUE4gTk8=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMDk6MzYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-02 09:36 UTC, 1 proxies, best first
+vless://50414e45-4c5f-5a45-5553-647c99716a54@1pzep5e9up1s.b7zk1gewun8s.workers.dev:443?path=%2Fstream%2FPANEL_ZEUS%2F647c99716a54%2Floc-0&security=tls&host=1pzep5e9up1s.b7zk1gewun8s.workers.dev&fp=unsafe&type=ws&sni=1pzep5e9up1s.b7zk1gewun8s.workers.dev#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20ws%2Ftls%201pzep5e9up1s.b7zk1gewun8s.workers.dev%3A443
