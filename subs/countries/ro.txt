@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDIgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDMgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-02 21:31 UTC, 2 proxies, best first
+# updated 2026-12-03 03:30 UTC, 2 proxies, best first
+vless://84b37a7d-9197-4468-8db2-bf43946ea038@188.225.78.4:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=s4.lorecloude.ru&pbk=OYVtWnqVgPRCwPtEjE9pWX-iy_fdXtuDn1DfkvsXNB0&fp=firefox#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20188.225.78.4%3A443
 vless://aec51c1d-4f3c-480f-82a7-34daad8361b5@193.26.115.75:443?flow=xtls-rprx-vision&pbk=wtQ7nhRvDdIS64TTzPAu6ilX18o_hE44h-zZRVWQPmg&security=reality&sid=60dd086656ec1388&sni=rdpbh.serv-vless.ru&type=raw#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20193.26.115.75%3A443
-vless://3f02d3d9-fc16-444f-9025-8547065865a0@188.225.35.106:443?flow=xtls-rprx-vision&security=reality&sni=s1.lorecloude.ru&fp=firefox&pbk=j24Zqrhxhglb-3dMUZu6V5YTbXEvxN1lhmtpwA7iLH0#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20188.225.35.106%3A443

@@ -1,0 +1,12 @@
+#profile-title: base64:RnJlZSBWUE4gUlM=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDMgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-03 03:30 UTC, 2 proxies, best first
+vless://0bb4e02a-50c5-415b-ba15-3fbbe2f95893@187.55.172.26:443?flow=xtls-rprx-vision&security=reality&sni=lineee3.linespan.stream&fp=firefox&pbk=sbrqd8iSZCy3-nGl-joaR3RxZrGpJaLnhaB8caGJ0AM&sid=0a933d4a67704133&encryption=none&type=tcp#%F0%9F%87%B7%F0%9F%87%B8%20RS%20Belgrade%20vless%20raw%2Freality%20187.55.172.26%3A443
+vless://0bb4e02a-50c5-415b-ba15-3fbbe2f95893@lineee3.linespan.stream:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=lineee3.linespan.stream&pbk=sbrqd8iSZCy3-nGl-joaR3RxZrGpJaLnhaB8caGJ0AM&sid=0a933d4a67704133&fp=firefox#%F0%9F%87%B7%F0%9F%87%B8%20RS%20Belgrade%20vless%20raw%2Freality%20lineee3.linespan.stream%3A443

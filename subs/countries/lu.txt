@@ -1,0 +1,11 @@
+#profile-title: base64:RnJlZSBWUE4gTFU=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDMgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-03 03:30 UTC, 1 proxies, best first
+vless://7494d499-f414-4a82-8a5d-c81bc49517f6@rpc.cloudgarage.org:443?encryption=none&type=grpc&security=reality&sni=rpc.cloudgarage.org&pbk=NCcBFRFhc3ORxmipW4KkiFV8FffNjDtbJSRiPlz0URg&sid=e4b521630d9d8555&fp=firefox&serviceName=sync.v1.ApiJdGSM8g#%F0%9F%87%B1%F0%9F%87%BA%20LU%20Luxembourg%20vless%20grpc%2Freality%20rpc.cloudgarage.org%3A443
