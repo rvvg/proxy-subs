@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQU0=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDMgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDMgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-03 03:30 UTC, 1 proxies, best first
-vless://65e6ce01-105c-4c53-b93e-2a3a9b7ab631@88.218.94.135:2053?security=reality&sni=www.apple.com&fp=chrome&pbk=II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs&sid=35f7730dd4269c5d&type=grpc&authority=&serviceName=eclipse&mode=gun#%F0%9F%87%A6%F0%9F%87%B2%20AM%20Sevan%20vless%20grpc%2Freality%2088.218.94.135%3A2053
+# updated 2026-12-03 09:34 UTC, 1 proxies, best first
+vless://65e6ce01-105c-4c53-b93e-2a3a9b7ab631@88.218.94.135:2053?type=grpc&security=reality&fp=chrome&pbk=II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs&sid=35f7730dd4269c5d&sni=www.apple.com&mode=gun&serviceName=eclipse#%F0%9F%87%A6%F0%9F%87%B2%20AM%20Sevan%20vless%20grpc%2Freality%2088.218.94.135%3A2053

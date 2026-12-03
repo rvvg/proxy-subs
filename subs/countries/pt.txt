@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDMgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDMgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-03 03:30 UTC, 1 proxies, best first
-vless://53b10b04-ec03-450a-a8c8-e947e0357a99@188.124.55.45:6443?flow=xtls-rprx-vision&security=reality&sni=ptr.storage-f4a1.com&fp=firefox&pbk=jODUPKAWisqGkSKr55MGC5s-WGDD4hiBppX3PDBWnVU&sid=05fc28290d3d5d43#%F0%9F%87%B5%F0%9F%87%B9%20PT%20Lisbon%20vless%20raw%2Freality%20188.124.55.45%3A6443
+# updated 2026-12-03 09:34 UTC, 1 proxies, best first
+vless://53b10b04-ec03-450a-a8c8-e947e0357a99@188.124.55.45:6443?security=reality&flow=xtls-rprx-vision&pbk=jODUPKAWisqGkSKr55MGC5s-WGDD4hiBppX3PDBWnVU&sid=05fc28290d3d5d43&sni=ptr.storage-f4a1.com&fp=chrome#%F0%9F%87%B5%F0%9F%87%B9%20PT%20Lisbon%20vless%20raw%2Freality%20188.124.55.45%3A6443
