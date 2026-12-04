@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMDM6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMDk6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-04 03:33 UTC, 4 proxies, best first
-vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@ee.aksay.pro:8443?type=grpc&mode=gun&security=reality&sni=ee.aksay.pro&fp=firefox&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20grpc%2Freality%20ee.aksay.pro%3A8443
-vless://b59f2a1e-e9a0-4faf-b04f-196a3ddabff3@82.47.22.201:8443?security=reality&sni=ee.aksay.pro&fp=firefox&pbk=B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI&sid=4a5f04a5ea205fc3&type=grpc&mode=gun&encryption=none#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20grpc%2Freality%2082.47.22.201%3A8443
-vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@132.243.65.100:443?encryption=none&type=tcp&security=reality&sni=sub6.newvpnsubscribe.cfd&pbk=1bGML6dwrcWqVL8Lnftng_3yJTHF7s4b5xn2v5ryWF8&sid=11a8&fp=firefox&spx=%2FWRTmhHLKs7CIPYx#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20132.243.65.100%3A443
-vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@132.243.65.100:48291?type=xhttp&security=reality&fp=firefox&pbk=G51OiV7RC2b0BuT9zTcI12ACO24twvT8S5J0AdAq9k0&sid=312ec8&sni=sub3.newvpnsubscribe.cfd&mode=packet-up#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20xhttp%2Freality%20132.243.65.100%3A48291
+# updated 2026-12-04 09:35 UTC, 1 proxies, best first
+vless://68ace899-fe63-43d8-b0f2-9e24f9faa577@64.188.82.69:443?security=reality&encryption=none&pbk=m3opvubdy_gjBiBkXnAw3eDUP4alVeVWxKkvZHIINjs&fp=firefox&type=tcp&sni=212.192.156.15&sid=426165a0badade80#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%2064.188.82.69%3A443

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMDM6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMDk6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-04 03:33 UTC, 5 proxies, best first
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NGt2WlA0dEIvMitsRXo1bndieGJtNkxUQTkxaSs3R1lLZlJndWxqSnNJVT06WWRVY3hEMHNva28zUWRQSjVpL01RRHh5VUNZZm00K3A0VkErYlR5c2Iycz0=@206.1.102.18:34315#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20ss%20206.1.102.18%3A34315
-vless://93e81c90-4691-4001-85d1-1f04706f0da3@static.41.106.98.91.clients.your-server.de:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.9.249.109.65.clients.your-server.de#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Ftls%20static.41.106.98.91.clients.your-server.de%3A443
+# updated 2026-12-04 09:35 UTC, 1 proxies, best first
 vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@82.22.134.13:25001?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn.amplitude.com&pbk=OJLt2sJ2yh3cjr4W-smWQyjguhhtBmHY4OD9XsQoVVY&sid=8fdcde3347a98cd6&fp=chrome#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Ankara%20vless%20raw%2Freality%2082.22.134.13%3A25001
-vless://93e81c90-4691-4001-85d1-1f04706f0da3@91.98.106.41:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=static.9.249.109.65.clients.your-server.de#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Ftls%2091.98.106.41%3A443
-vless://02d3da11-b621-4b38-8af5-4b83117cd713@77.245.158.199:443?flow=xtls-rprx-vision&security=reality&sni=urk35.dendi.best&fp=firefox&pbk=dN1aRcsFNHiFHw9E6YVSOF1SR2H-ahW4gEuXdLvZeFw&sid=e01f&encryption=none&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2077.245.158.199%3A443
