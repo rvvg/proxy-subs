@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTUs=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDMgMjE6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMDM6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-03 21:33 UTC, 1 proxies, best first
-vless://9174f62f-cf1a-44b1-a37d-5459ef05880d@ddddddd.5t-5g.kdns.fr:443?&security=tls&fp=android&alpn=http%2F1.1&sni=ddddddd.5t-5g.kdns.fr&type=xhttp#%F0%9F%87%B2%F0%9F%87%B0%20MK%20Skopje%20vless%20xhttp%2Ftls%20ddddddd.5t-5g.kdns.fr%3A443
+# updated 2026-12-04 03:33 UTC, 2 proxies, best first
+vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@138.124.252.53:443?type=xhttp&security=tls&fp=firefox&sni=cdn-415584.autorazbor.org&path=/assets-sync-7f9dbe2a/&host=cdn-415584.autorazbor.org&mode=packet-up&extra=%7B%22scMaxEachPostBytes%22:16384,%22scMinPostsIntervalMs%22:10,%22xmux%22:%7B%22cMaxReuseTimes%22:0,%22hKeepAlivePeriod%22:0,%22hMaxRequestTimes%22:%22600-900%22,%22hMaxReusableSecs%22:%221800-3000%22,%22maxConcurrency%22:0,%22maxConnections%22:2%7D%7D#%F0%9F%87%B2%F0%9F%87%B0%20MK%20Skopje%20vless%20xhttp%2Ftls%20138.124.252.53%3A443
+vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@138.124.252.53:443?flow=xtls-rprx-vision&security=reality&sni=kinoklub-20261201.poiskfilma.org&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&sid=6ba85179&encryption=none&type=tcp#%F0%9F%87%B2%F0%9F%87%B0%20MK%20Skopje%20vless%20raw%2Freality%20138.124.252.53%3A443
