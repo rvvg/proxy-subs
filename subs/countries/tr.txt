@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMDk6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-04 09:35 UTC, 1 proxies, best first
+# updated 2026-12-04 15:33 UTC, 3 proxies, best first
 vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@82.22.134.13:25001?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn.amplitude.com&pbk=OJLt2sJ2yh3cjr4W-smWQyjguhhtBmHY4OD9XsQoVVY&sid=8fdcde3347a98cd6&fp=chrome#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Ankara%20vless%20raw%2Freality%2082.22.134.13%3A25001
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NWt2WlA0dEIvMitsRXo1bndieGJtNkxUQTkxaSs3R1lLZlJndWxqSnNJVT06OWFaRkZVaDJPbG4vTTcxak8yd0VRSkV4RjlNSnRzZGtIZy9sVWIzOXVnTT0@206.1.102.18:34315#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20ss%20206.1.102.18%3A34315
+vless://23957702-65ba-4b54-b7fd-416a8caf27f9@87.58.203.23:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=nl8.zelviroi.org&fp=firefox&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&sid=7da3ba09a037e956&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2087.58.203.23%3A8443

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMDk6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-04 09:35 UTC, 5 proxies, best first
-vless://83fab5b8-4713-4b8d-8ba1-bccf30a5603e@185.220.223.62:8443?security=tls&alpn=h2&encryption=none&insecure=0&fp=qq&type=tcp&allowInsecure=0#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Ftls%20185.220.223.62%3A8443
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8550?encryption=none&pbk=SbNcYqt9YZq-FFVh0IytuCu8xGr60p649qf4VR9ju1o&security=reality&sid=70ccef1c&sni=www.canon.com&type=tcp&fp=random#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20153.51.181.39%3A8550
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8550?encryption=none&pbk=SbNcYqt9YZq-FFVh0IytuCu8xGr60p649qf4VR9ju1o&security=reality&sid=70ccef1c&sni=www.canon.com&type=tcp&fp=ios#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20153.51.181.39%3A8550%20%232
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8550?encryption=none&pbk=SbNcYqt9YZq-FFVh0IytuCu8xGr60p649qf4VR9ju1o&security=reality&sid=70ccef1c&sni=www.canon.com&type=tcp&fp=firefox#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20153.51.181.39%3A8550%20%233
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8550?security=reality&encryption=none&pbk=SbNcYqt9YZq-FFVh0IytuCu8xGr60p649qf4VR9ju1o&headerType=&fp=chrome&type=tcp&sni=www.canon.com&sid=70ccef1c#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20153.51.181.39%3A8550%20%234
+# updated 2026-12-04 15:33 UTC, 1 proxies, best first
+vless://dc1f8653-82f5-4d37-8dcd-fed71e57e5c1@185.242.105.127:2053?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.samsung.com&fp=firefox&pbk=f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y&sid=cc981b746a300649#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20185.242.105.127%3A2053
