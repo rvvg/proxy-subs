@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-04 15:33 UTC, 1 proxies, best first
+# updated 2026-12-04 21:31 UTC, 4 proxies, best first
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@135.126.63.88:38812?type=grpc&security=reality&fp=firefox&pbk=OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk&sid=caf16a472b63e11b&sni=ae.jetstoreapp.ru&mode=gun&serviceName=8b42df25bd3a#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20grpc%2Freality%20135.126.63.88%3A38812
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8560?security=reality&sni=www.asus.com&fp=firefox&pbk=NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM&sid=d8fb7d63&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20raw%2Freality%2093.77.191.33%3A8560
 vless://d6f86ea2-e932-1b63-aa54-e5203d42c173@168.113.143.63:443?encryption=none&flow=xtls-rprx-vision&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&spx=%2Fv%2F7zpcwottodxve&type=tcp&fp=edge#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20raw%2Freality%20168.113.143.63%3A443
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8559?security=reality&sni=www.apache.org&fp=firefox&pbk=Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q&sid=56744993#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20raw%2Freality%2093.77.191.33%3A8559

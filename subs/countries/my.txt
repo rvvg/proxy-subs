@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTVk=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-04 15:33 UTC, 1 proxies, best first
-vless://31860780-52e5-4778-883f-899b6a478a0e@my-kajang-01.822997.xyz:50022?type=raw&security=reality&flow=xtls-rprx-vision&fp=ios&pbk=o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs&sid=0e27c135&sni=apple.com#%F0%9F%87%B2%F0%9F%87%BE%20MY%20Hulu%20Langat%20vless%20raw%2Freality%20my-kajang-01.822997.xyz%3A50022
+# updated 2026-12-04 21:31 UTC, 1 proxies, best first
+vless://31860780-52e5-4778-883f-899b6a478a0e@my-kajang-01.822997.xyz:50022?type=raw&flow=xtls-rprx-vision&sni=apple.com&fp=ios&security=reality&pbk=o6_4HHC06qJ9MF1Yzion8DfUR61ssZHD1OfQ0vIfPGs&sid=0e27c135&packetEncoding=xudp#%F0%9F%87%B2%F0%9F%87%BE%20MY%20Hulu%20Langat%20vless%20raw%2Freality%20my-kajang-01.822997.xyz%3A50022
