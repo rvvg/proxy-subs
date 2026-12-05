@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,10 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-05 09:34 UTC, 6 proxies, best first
+# updated 2026-12-05 15:33 UTC, 6 proxies, best first
+vless://fb079b64-bdad-4c31-804c-201f623c7d75@201.58.139.60:35443?flow=xtls-rprx-vision&type=raw&security=reality&fp=chrome&sni=esta2.skiki.pro&pbk=-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q&sid=9fc3bd7cfb5bf8ff#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20201.58.139.60%3A35443
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@ex.physics.rest:443?sni=ex.physics.rest&fp=firefox#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20hy2%20hysteria%2Ftls%20ex.physics.rest%3A443
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.56.187.52:443?sni=ex.physics.rest&fp=firefox#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20hy2%20hysteria%2Ftls%2031.56.187.52%3A443
 vless://b883936e-4bf5-4e11-ada5-06e55f5bb8b6@185.72.146.31:443?type=tcp&headerType=none&security=reality&encryption=none&sni=static.rutube.ru&fp=firefox&pbk=r2LKeGcAmCcOoY4EwBNHF6dnl3Jh-HJNfTnRD8EtiF0&sid=0316923a5b5a3f5b&flow=xtls-rprx-vision#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20185.72.146.31%3A443
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.142.137:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=frames.larchstatic.com&fp=firefox&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20168.113.142.137%3A443
-vless://aaaff0d0-b873-4980-bb83-df369ac3067d@94.183.239.162:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=94.183.239.162&alpn=http%2F1.1&fp=edge#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%2094.183.239.162%3A443
+vless://b883936e-4bf5-4e11-ada5-06e55f5bb8b6@185.178.208.167:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=edge-ingest.cyou&path=%2Fcatalog%2Floyalty%2Fwatch&security=tls&sni=edge-ingest.cyou&type=ws#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20ws%2Ftls%20185.178.208.167%3A443
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.229:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.229%3A8443
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.141.142:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&security=reality&sid=8c5d1aac44870976&sni=frames.larchstatic.com&type=tcp&fp=ios#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20168.113.141.142%3A443
-vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@132.243.65.100:443?type=raw&security=reality&fp=firefox&pbk=1bGML6dwrcWqVL8Lnftng_3yJTHF7s4b5xn2v5ryWF8&sid=11a8&sni=sub6.newvpnsubscribe.cfd#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20132.243.65.100%3A443

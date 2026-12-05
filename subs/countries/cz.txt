@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-05 09:34 UTC, 3 proxies, best first
-vless://abf51bb0-d189-457f-b081-efc15a10a45d@187.52.45.179:34812?type=grpc&security=reality&fp=firefox&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&mode=gun&serviceName=7acacc2cc9d3#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20grpc%2Freality%20187.52.45.179%3A34812
-vless://2da4d8ab-7070-40d2-b8e4-a3e967537b8c@103.118.211.224:8443?security=reality&encryption=none&pbk=j0aOXsDbBatQhT5rXmlRj0UeW3V1a7ryVn9QivZSwXg&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=c01c651e840afe9e#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20103.118.211.224%3A8443
-vless://2da4d8ab-7070-40d2-b8e4-a3e967537b8c@103.118.211.224:8443?type=tcp&security=reality&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=j0aOXsDbBatQhT5rXmlRj0UeW3V1a7ryVn9QivZSwXg&sid=c01c651e840afe9e#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20103.118.211.224%3A8443%20%232
+# updated 2026-12-05 15:33 UTC, 3 proxies, best first
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@187.52.45.179:34812?type=grpc&security=reality&fp=firefox&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&mode=gun&serviceName=7acacc2cc9d3#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20grpc%2Freality%20187.52.45.179%3A34812
+vless://abf51bb0-d189-457f-b081-efc15a10a45d@187.52.45.179:34812?type=grpc&security=reality&fp=firefox&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&mode=gun&serviceName=7acacc2cc9d3#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20grpc%2Freality%20187.52.45.179%3A34812%20%232
+vless://396c8904-49bf-4d4f-828e-ce86298e19f6@84.23.52.53:2099?flow=xtls-rprx-vision&fp=qq&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&security=reality&sid=11f303a9ff001d7c&sni=331456.relay-edge.net&type=raw#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%2084.23.52.53%3A2099

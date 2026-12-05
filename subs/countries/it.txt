@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEyLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,16 +7,10 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-05 09:34 UTC, 12 proxies, best first
+# updated 2026-12-05 15:33 UTC, 6 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999?udp=1#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.99%3A19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999?udp=1#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.45%3A19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999?udp=1#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.63%3A19999
-vless://3cc13bc8-add7-451c-bb99-4893734559cd@193.233.250.187:2091?security=reality&sni=editorial.lindenmark-studio.de&fp=firefox&pbk=Qz4CBe0VoWyxkyp5IF9n8QvR3t5Fq-soal_5aE2g-DI&sid=1df8be6e&type=grpc&serviceName=cas-it&mode=multi#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20grpc%2Freality%20193.233.250.187%3A2091
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8553?security=reality&encryption=none&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&fp=firefox&type=tcp&sni=www.samsung.com&sid=0c519095#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Palermo%20vless%20raw%2Freality%2093.77.191.33%3A8553
-hysteria2://2408982813-20251210%3Abc473a68-a21a-407b-a0d3-35bb204bf26a@genshin-v4-italy.damaoooo.com:40000?sni=genshin-v4-italy.damaoooo.com#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Rome%20hy2%20hysteria%2Ftls%20genshin-v4-italy.damaoooo.com%3A40000
 hysteria2://2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a@152.89.168.51:40000/?hop_interval=10&sni=genshin-v4-italy.damaoooo.com#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Rome%20hy2%20hysteria%2Ftls%20152.89.168.51%3A40000
-vless://bbb7325b-e324-4bc5-a84c-d63bc1980891@194.58.60.215:443?type=grpc&security=reality&fp=firefox&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&sid=3875a0b21c03c557&sni=node43.lmdscdn.ru&serviceName=livestreamcontent#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20grpc%2Freality%20194.58.60.215%3A443
-vless://bbb7325b-e324-4bc5-a84c-d63bc1980891@194.58.60.215:443?type=grpc&security=reality&fp=firefox&pbk=PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA&sid=3875a0b21c03c557&sni=node43.lmdscdn.ru&mode=multi&serviceName=livestreamcontent#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20grpc%2Freality%20194.58.60.215%3A443%20%232
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999?udp=1#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.45%3A19999
+vless://29f178f7-f96f-46ba-8fc0-bbcd690ba788@82.118.16.189:443?encryption=none&flow=xtls-rprx-vision&pbk=zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4&security=reality&sid=1e9a49dd374c1191&sni=www.cloudflare.com&type=tcp&fp=safari#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20raw%2Freality%2082.118.16.189%3A443
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@thumbs.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=thumbs.plumstatic.com&fp=chrome&encryption=none#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Palermo%20vless%20ws%2Ftls%20thumbs.plumstatic.com%3A443
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@168.113.141.103:443?flow=xtls-rprx-vision&security=reality&sni=glyphs.larchstatic.com&fp=firefox&pbk=17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM&sid=c41e35299956dfb4&encryption=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20raw%2Freality%20168.113.141.103%3A443
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@217.60.57.77:8443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM&sid=c41e35299956dfb4&sni=glyphs.larchstatic.com#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20raw%2Freality%20217.60.57.77%3A8443

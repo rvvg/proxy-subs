@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1I=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-05 09:34 UTC, 5 proxies, best first
+# updated 2026-12-05 15:33 UTC, 4 proxies, best first
+hysteria2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443/?sni=kd1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%20kd1.kr.fastline0927.com%3A443
 hysteria2://LYJ3SvPxkqdHy1HvgeJcPfFU@27.102.129.91:443?sni=kd1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%2027.102.129.91%3A443
-hysteria2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443?sni=kd1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%20kd1.kr.fastline0927.com%3A443
 hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?headerType=none&encryption=none&sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%2Bsalamander%20193.122.106.29%3A20000
-vless://d6f86ea2-e932-1b5f-aa54-e5203d42c173@168.113.142.137:443?flow=xtls-rprx-vision&security=reality&sni=charts.larchstatic.com&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&sid=165001f96060b6bd&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Incheon%20vless%20raw%2Freality%20168.113.142.137%3A443
-vless://3904fbb9-6981-4269-9ee3-a05ca187f964@27.102.129.91:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&sid=0a8811f9c2090394&sni=erp.earsheen.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%2027.102.129.91%3A443
+vless://3904fbb9-6981-4269-9ee3-a05ca187f964@kd1.kr.fastline0927.com:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=erp.earsheen.com&fp=chrome&security=reality&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&sid=0a8811f9c2090394#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%20kd1.kr.fastline0927.com%3A443

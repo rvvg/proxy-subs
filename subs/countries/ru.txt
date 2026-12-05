@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUlU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEwLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,11 +7,14 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-05 09:34 UTC, 7 proxies, best first
+# updated 2026-12-05 15:33 UTC, 10 proxies, best first
 hysteria2://41edb44c8e@103.88.243.142:11592/?insecure=1#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20hy2%20hysteria%2Ftls%20103.88.243.142%3A11592
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20hy2%20hysteria%2Ftls%20103.88.243.142%3A11592%20%232
-vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=firefox&spx=%2Fv%2F7zpcygyz3dulk&type=grpc&serviceName=grpc&sni=passport.yandex.ru#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%2078.159.240.11%3A445
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@82.202.138.92:443?security=reality&encryption=none&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&headerType=&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=user-ru24.nfnpx.online&sid=ce4cd8d433634055#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%2082.202.138.92%3A443
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@82.202.138.92:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=user-ru24.nfnpx.online&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055&spx=%2F#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%2082.202.138.92%3A443%20%232
+vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?encryption=none&fp=random&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&spx=%2F&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%2078.159.240.11%3A445
+vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@ru1.meowcat.me:443?encryption=none&security=tls&sni=ru1.meowcat.me&fp=chrome&alpn=h2&type=xhttp&path=%2F3d1dff6cb6b2&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20xhttp%2Ftls%20ru1.meowcat.me%3A443
+vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?encryption=none&fp=firefox&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&spx=%2Fv%2F7zpgq7humsv6y&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%2078.159.240.11%3A445%20%232
+vless://37af0181-5598-4aad-a040-d926bcb65757@46.243.234.101:445?encryption=none&fp=firefox&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&spx=%2F&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%2046.243.234.101%3A445
 vless://ac6f6d18-6322-4344-829f-550ba28bc45d@d-vrutw-don.vktunnel.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=m-vruaz-ed.mvpstr.com&fp=firefox&alpn=http/1.1#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Ftls%20d-vrutw-don.vktunnel.com%3A443
-vless://97d77144-5d92-41dd-994c-c4a3004fe4f0@orbit884.quorven.org:443?type=tcp&headerType=none&security=reality&encryption=none&sni=orbit884.quorven.org&fp=firefox&pbk=1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI&sid=e6ceaacce552a2fc&flow=xtls-rprx-vision#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20orbit884.quorven.org%3A443
+vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=firefox&spx=%2Fv%2F7zpcygyz3dulk&type=grpc&serviceName=grpc&sni=passport.yandex.ru#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%2078.159.240.11%3A445%20%233
+vless://37af0181-5598-4aad-a040-d926bcb65757@46.243.232.222:2053?encryption=none&type=ws&security=tls&sni=scarletlagoon.com&fp=firefox&alpn=http%2F1.1&path=%2Fapi%2Fv1%2Fupdates#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20ws%2Ftls%2046.243.232.222%3A2053
+vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?encryption=none&fp=random&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&spx=%2Fv%2F7zpcygyz3dulk&type=grpc#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%2078.159.240.11%3A445%20%234

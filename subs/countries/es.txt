@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRVM=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-05 09:34 UTC, 6 proxies, best first
-vless://1c5bd7a5-319e-47fa-9454-e60e6acb8f39@94.183.195.212:20026?security=reality&sni=eu124.cdn77.icu&fp=firefox&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Barcelona%20vless%20raw%2Freality%2094.183.195.212%3A20026
-vless://85efb161-05b3-4329-a061-4a9acf11cd0c@145.249.109.248:443?encryption=none&flow=xtls-rprx-vision&pbk=gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4&security=reality&sid=29455a3a790acbd0&sni=mcsp.67resserv67.info&type=tcp&fp=edge#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20145.249.109.248%3A443
-vless://85efb161-05b3-4329-a061-4a9acf11cd0c@145.249.109.248:443?encryption=none&flow=xtls-rprx-vision&pbk=gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4&security=reality&sid=29455a3a790acbd0&sni=mcsp.67resserv67.info&type=tcp&fp=ios#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20145.249.109.248%3A443%20%232
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@196.242.3.9:443?encryption=none&security=reality&sni=c12d96t.es7.h1clayd.click&fp=chrome&pbk=9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w&sid=81aa48dc17a132ee&type=tcp&headerType=none&host=c12d96t.es7.h1clayd.click&path=%2F#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20196.242.3.9%3A443
+# updated 2026-12-05 15:33 UTC, 4 proxies, best first
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@drive-spain.peregrine-sub.net:25661?flow=xtls-rprx-vision&fp=firefox&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&security=reality&sid=515609a16c7e755d&sni=drive-spain.peregrine-sub.net&type=raw#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20drive-spain.peregrine-sub.net%3A25661
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.149.13:25661?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d&sni=drive-spain.peregrine-sub.net#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20196.196.149.13%3A25661
-vless://85efb161-05b3-4329-a061-4a9acf11cd0c@145.249.109.248:443?&security=reality&flow=xtls-rprx-vision&pbk=gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4&sid=29455a3a790acbd0&fp=chrome&sni=mcsp.67resserv67.info&type=tcp&headerType=none&path=%2F#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20145.249.109.248%3A443%20%233
+vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.199.122.3:25661?flow=xtls-rprx-vision&security=reality&sni=drive-spain.peregrine-sub.net&fp=firefox&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20196.199.122.3%3A25661
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@196.242.3.5:443?security=reality&sni=ea22e7t.es4.nodegate.club&fp=firefox&pbk=tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8&sid=efe2b02155fac1e4#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Valencia%20vless%20raw%2Freality%20196.242.3.5%3A443
