@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-05 15:33 UTC, 1 proxies, best first
-vless://e2ea4e27-3497-4174-a085-734d6473f2f2@87.120.104.60:24443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=BdP6J16lFLZtQKwujGOU-EF0sDsKPxM6GREJTxo3mlE&sid=e4&sni=cdn.shopify.com&encryption=none&type=tcp#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Sandefjord%20vless%20raw%2Freality%2087.120.104.60%3A24443
+# updated 2026-12-05 21:30 UTC, 1 proxies, best first
+vless://e2ea4e27-3497-4174-a085-734d6473f2f2@87.120.104.60:24443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=BdP6J16lFLZtQKwujGOU-EF0sDsKPxM6GREJTxo3mlE&sid=e4&sni=cdn.shopify.com#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Sandefjord%20vless%20raw%2Freality%2087.120.104.60%3A24443
