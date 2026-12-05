@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ0E=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-04 21:31 UTC, 4 proxies, best first
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%2051.222.136.236%3A8882
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20129?encryption=none&flow=xtls-rprx-vision&pbk=UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8&security=reality&sid=0c68c075fb4afb06&sni=betmenvpn.store&type=tcp&fp=edge#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ajax%20vless%20raw%2Freality%20179.255.176.26%3A20129
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20129?encryption=none&flow=xtls-rprx-vision&pbk=UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8&security=reality&sid=0c68c075fb4afb06&sni=betmenvpn.store&type=tcp&fp=safari#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ajax%20vless%20raw%2Freality%20179.255.176.26%3A20129%20%232
+# updated 2026-12-05 03:29 UTC, 4 proxies, best first
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20ss%20184.107.106.78%3A8388
+vless://396c8904-49bf-4d4f-828e-ce86298e19f6@83.166.239.199:2109?flow=xtls-rprx-vision&security=reality&sni=59e3e5.relay-edge.net&fp=qq&pbk=4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI&sid=11f303a9ff001d7c#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20raw%2Freality%2083.166.239.199%3A2109
+vless://2694d829-e345-4e3a-9a46-1d38f894a1f7@45.15.186.145:443?flow=xtls-rprx-vision&security=reality&sni=yeso8s6g6ozz.img-assets.world&fp=firefox&pbk=jFqwGpIrZSPqlvF4XglDWhsuHxljBLeiaMtESLsZsVk&encryption=none&type=tcp#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Quebec%20vless%20raw%2Freality%2045.15.186.145%3A443
+ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%2051.222.136.236%3A8882

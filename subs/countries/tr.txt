@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDQgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-04 21:31 UTC, 2 proxies, best first
-vless://432f1f11-002f-4eb2-ba07-0ae313e4a2fd@185.250.72.155:443?type=xhttp&security=tls&fp=firefox&sni=trky-orng-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir&mode=stream-one&encryption=none#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20xhttp%2Ftls%20185.250.72.155%3A443
-vless://85efb161-05b3-4329-a061-4a9acf11cd0c@62.60.233.117:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=rbabRYUJcimjaFOVs_pJjg4e1iD4q6BcN996YKx6PCM&sid=7a783e55a35f6335&sni=mctr.67resserv67.info&encryption=none&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2062.60.233.117%3A443
+# updated 2026-12-05 03:29 UTC, 3 proxies, best first
+vless://3cc13bc8-add7-451c-bb99-4893734559cd@193.233.250.187:9443?encryption=none&fp=firefox&mode=multi&pbk=iuKPg6MZ3B2Tv_sIfucX4Tu_h6uJLk_frb7mAmS0Di0&security=reality&serviceName=cas-tr&sid=3533adc7&sni=editorial.lindenmark-studio.de&type=grpc#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20grpc%2Freality%20193.233.250.187%3A9443
+vless://2694d829-e345-4e3a-9a46-1d38f894a1f7@168.113.141.92:443?flow=xtls-rprx-vision&security=reality&sni=nf894hmlvr2.edgestore.click&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA&sid=6ba85179e30d4fc2#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20168.113.141.92%3A443
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppVmQ0X2d6U1NSTFRwbHA3Yjd4ZUNYU2w0WHNsdVRpcA==@trtn.fusetea.ir:4050#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20ss%20trtn.fusetea.ir%3A4050

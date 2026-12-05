@@ -1,0 +1,14 @@
+#profile-title: base64:RnJlZSBWUE4gVFc=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-05 03:29 UTC, 4 proxies, best first
+hy2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443/?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Taipei%20hy2%20hysteria%2Ftls%20sky1.tw.fastline0927.com%3A443
+hysteria2://YlijfGmWucFyK7CWFSvhzNw9@103.246.219.152:443?sni=sky1.tw.fastline0927.com#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Taipei%20hy2%20hysteria%2Ftls%20103.246.219.152%3A443
+vless://6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35@sky1.tw.fastline0927.com:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&security=reality&pbk=QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg&sid=5524f861c3b5d537#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Taipei%20vless%20raw%2Freality%20sky1.tw.fastline0927.com%3A443
+vless://027b3aee-845e-4885-a213-f4b3dedf2635@202.160.76.247:51121?type=tcp&headerType=none&security=reality&encryption=none&sni=apple.com&fp=chrome&pbk=m4-SEGMumgfL6cwukmKZsJDg4EGRJfh4I6ZOJ3BL-zg&sid=8a27f139&flow=xtls-rprx-vision#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Taipei%20vless%20raw%2Freality%20202.160.76.247%3A51121
