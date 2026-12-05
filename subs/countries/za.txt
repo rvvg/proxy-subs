@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gWkE=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMDk6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-05 03:29 UTC, 2 proxies, best first
+# updated 2026-12-05 09:34 UTC, 2 proxies, best first
 vless://3cc13bc8-add7-451c-bb99-4893734559cd@193.233.250.187:14443?encryption=none&fp=firefox&mode=multi&pbk=vstJulJ2tWgzrGFT_N9WLCSRNGsHBAGDfczgcLEMHn0&security=reality&serviceName=cas-za&sid=a0168f2a&sni=editorial.lindenmark-studio.de&type=grpc#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Cape%20Town%20vless%20grpc%2Freality%20193.233.250.187%3A14443
 ss://YWVzLTEyOC1nY206elV2VU1EM1A2UXlZRFJCVjRSdkF0a1lZZkxuZGMvdGw@38.54.64.62:17161#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Johannesburg%20ss%2038.54.64.62%3A17161
