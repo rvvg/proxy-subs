@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTVg=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDUgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-05 21:30 UTC, 1 proxies, best first
-hysteria2://6CHcCacDTveNPhjB@130.94.101.25:46001?sni=mx-ln-1.nebulacloud.win#%F0%9F%87%B2%F0%9F%87%BD%20MX%20Mexico%20City%20hy2%20hysteria%2Ftls%20130.94.101.25%3A46001
+# updated 2026-12-06 03:29 UTC, 1 proxies, best first
+vless://b69cf773-da16-486e-afce-a45b94f998b3@216.238.80.148:8443?type=ws&security=tls&fp=chrome&host=senflarelink-node-wj1gsa.pages.dev&encryption=none#%F0%9F%87%B2%F0%9F%87%BD%20MX%20Ezequiel%20Montes%20vless%20ws%2Ftls%20216.238.80.148%3A8443
