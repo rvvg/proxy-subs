@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 15:32 UTC, 4 proxies, best first
-vless://d54a7bcb-8ef0-4048-8098-e1864293880c@155.103.69.122:443?flow=xtls-rprx-vision&security=reality&sni=natashka.vvzzkontaktezzvv.garden&fp=firefox&pbk=W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE&sid=ff776ff77be48b88&encryption=none&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20155.103.69.122%3A443
-vless://b320a94d-a76d-4f0b-b6af-bfb89a6d2a5c@ingress.zhaopn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=mdA5ZBHMErRWnpP0XhRgKHt9vbKLpfVPxkmlHxrPOg4&security=reality&sid=7d9724c85fb9711a&sni=share.zhaopn.xyz&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20ingress.zhaopn.xyz%3A443
-vless://fe77a8e5-93bc-4465-8352-97c5d0631244@38.17.65.244:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=ultratr.scalenot.com&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2038.17.65.244%3A443
+# updated 2026-12-06 21:31 UTC, 5 proxies, best first
+hysteria2://u963PgUQRn@45.144.176.9:4443?security=tls&alpn=h3&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%2045.144.176.9%3A4443
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKVTJxMTZWYnplUHNkYXNaRWJQWFdU@194.87.41.228:443#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20ss%20194.87.41.228%3A443
+vless://5ddcaaec-c8c2-4439-85d7-1b118fe239ec@213.142.149.239:2087?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=61026e86ff8385a4.novarix.ir#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Ftls%20213.142.149.239%3A2087
+vmess://eyJhZGQiOiAidmlkZW8ubWFoYWJhZHRhbmEyLnNob3AiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICJodHRwLzEuMSIsICJmcCI6ICJjaHJvbWUiLCAiaWQiOiAiNDAyMzQ3ZmMtZWYwNS00ZjI2LTk5MjYtN2Q1YWNiZWRmMDBkIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogIjQ0MyIsICJwcyI6ICLwn4e58J+HtyBUUiBJc3RhbmJ1bCB2bWVzcyB3cy90bHMgdmlkZW8ubWFoYWJhZHRhbmEyLnNob3A6NDQzIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ2aWRlby5tYWhhYmFkdGFuYTIuc2hvcCIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==
+vless://fe77a8e5-93bc-4465-8352-97c5d0631244@38.17.65.244:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&security=reality&sid=48900d5e744ad448&sni=ultratr.scalenot.com&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2038.17.65.244%3A443

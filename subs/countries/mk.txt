@@ -1,0 +1,11 @@
+#profile-title: base64:RnJlZSBWUE4gTUs=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-06 21:31 UTC, 1 proxies, best first
+hysteria2://2b6935ab-328e-4689-82b2-5bb7a62e5166@153.52.146.11:443?alpn=h3&fp=firefox&sni=mk-hy2.static-s3.org#%F0%9F%87%B2%F0%9F%87%B0%20MK%20Skopje%20hy2%20hysteria%2Ftls%20153.52.146.11%3A443
