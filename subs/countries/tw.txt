@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFc=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 09:32 UTC, 1 proxies, best first
+# updated 2026-12-06 15:32 UTC, 4 proxies, best first
 vless://2c366360-0333-4738-9423-6d5b378e3594@tww.cf.877774.xyz:443?host=tw1.bbusxxxh.top&path=%2Fimages&security=tls&sni=tw1.bbusxxxh.top&type=ws#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Yuanlin%20vless%20ws%2Ftls%20tww.cf.877774.xyz%3A443
+vless://2c366360-0333-4738-9423-6d5b378e3594@tww.cf.877774.xyz:443?security=tls&type=ws&path=%2Fimages&host=tw1.bbusxxxh.top&sni=tw1.bbusxxxh.top&fp=chrome#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Yuanlin%20vless%20ws%2Ftls%20tww.cf.877774.xyz%3A443%20%232
+trojan://2c366360-0333-4738-9423-6d5b378e3594@zephyr-tw2.bpca2026.top:443?allowInsecure=0&peer=zephyr-tw2.bpca2026.top&sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&host=zephyr-tw2.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%20zephyr-tw2.bpca2026.top%3A443
+trojan://2c366360-0333-4738-9423-6d5b378e3594@zhilegelian2.bpca2026.top:443?allowInsecure=0&peer=zhilegelian2.bpca2026.top&sni=zhilegelian2.bpca2026.top&type=ws&path=%2Fimages&host=zhilegelian2.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Yuanlin%20trojan%20ws%2Ftls%20zhilegelian2.bpca2026.top%3A443

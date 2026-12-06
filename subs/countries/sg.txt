@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gU0c=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDE5LiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDExLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,23 +7,15 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 09:32 UTC, 19 proxies, best first
+# updated 2026-12-06 15:32 UTC, 11 proxies, best first
+hy2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1&sni=off#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20hy2%20hysteria%2Ftls%20138.2.73.238%3A50160
+hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20hy2%20hysteria%2Ftls%20138.2.73.238%3A50160%20%232
 vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31004?flow=xtls-rprx-vision&fp=firefox&pbk=_9Fyv5EnW_bAiKD3_ts9Tg26GDkeyY4AC7AWMWZKyXs&security=reality&sid=c5e4c2396145e553&sni=919c2e654b58.j.cloudfront.hls.ttvnw.net#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20raw%2Freality%2013.143.137.15%3A31004
-hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20hy2%20hysteria%2Ftls%20138.2.73.238%3A50160
-vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?&security=tls&fp=chrome&sni=cloudzy.tvbs747.eu.cc&type=ws&headerType=none&host=cloudzy.tvbs747.eu.cc&path=%2Fvless#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cloudzy.tvbs747.eu.cc%3A443
-vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?fp=firefox&host=cloudzy.tvbs747.eu.cc&path=%2Fvless&security=tls&sni=cloudzy.tvbs747.eu.cc&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cloudzy.tvbs747.eu.cc%3A443%20%232
-vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?path=%2Fvless&security=tls&sni=cloudzy.tvbs747.eu.cc&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cloudzy.tvbs747.eu.cc%3A443%20%233
+vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?path=%2Fvless&security=tls&sni=cloudzy.tvbs747.eu.cc&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cloudzy.tvbs747.eu.cc%3A443
+vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?&security=tls&fp=chrome&sni=cloudzy.tvbs747.eu.cc&type=ws&headerType=none&host=cloudzy.tvbs747.eu.cc&path=%2Fvless#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cloudzy.tvbs747.eu.cc%3A443%20%232
+vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?fp=firefox&host=cloudzy.tvbs747.eu.cc&path=%2Fvless&security=tls&sni=cloudzy.tvbs747.eu.cc&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cloudzy.tvbs747.eu.cc%3A443%20%233
 vless://3efb8794-e226-4e87-a3df-0eddf5f5b17d@cloudzy.tvbs747.eu.cc:443?encryption=none&security=tls&type=ws&sni=cloudzy.tvbs747.eu.cc&host=cloudzy.tvbs747.eu.cc&path=%2fvless#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cloudzy.tvbs747.eu.cc%3A443%20%234
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?encryption=none&security=tls&type=ws&sni=cdn.plumstatic.com&host=cdn.plumstatic.com&path=%2fws#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cdn.plumstatic.com%3A443
-vless://4d37325c-99a8-42d1-8238-0f6ca1fbf9d5@170.114.45.6:443?encryption=none&fp=firefox&security=tls&sni=googleapis.hmacreation.eu.cc&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20170.114.45.6%3A443
-hy2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1&sni=off#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20hy2%20hysteria%2Ftls%20138.2.73.238%3A50160%20%232
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?&security=tls&fp=chrome&sni=cdn.plumstatic.com&type=ws&headerType=none&host=cdn.plumstatic.com&path=%2Fws#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cdn.plumstatic.com%3A443%20%232
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=cdn.plumstatic.com&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cdn.plumstatic.com%3A443%20%233
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?path=%2Fws&security=tls&sni=cdn.plumstatic.com&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cdn.plumstatic.com%3A443%20%234
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?path=%2Fws%23TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI%3Fed%3D2048&security=tls&encryption=none&insecure=0&host=cdn.plumstatic.com&fp=chrome&type=ws&allowInsecure=0&sni=cdn.plumstatic.com#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20cdn.plumstatic.com%3A443%20%235
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuPCfh6wgU0cgU2luZ2Fwb3JlIHZtZXNzIHdzL3RscyAxNDEuMTkzLjIxMy4yMTo4NDQzIiwgImFkZCI6ICIxNDEuMTkzLjIxMy4yMSIsICJwb3J0IjogIjg0NDMiLCAiaWQiOiAiYmQ2N2ZjZDItZWMzNC00MGE2LWFhYzYtNjc3MzFmMmQ3MDExIiwgImFpZCI6ICIwIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJzbmkiOiAibWF0cml4LnBob25pY3NpbmRpYS5tb2JpIiwgInBhdGgiOiAiLyIsICJob3N0IjogIiIsICJzY3kiOiAiYXV0byIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
+vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=firefox#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20170.114.52.2%3A443
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuPCfh6wgU0cgU2luZ2Fwb3JlIHZtZXNzIHdzL3RscyBuZXdzLnpvb20udXM6ODQ0MyIsICJhZGQiOiAibmV3cy56b29tLnVzIiwgInBvcnQiOiAiODQ0MyIsICJpZCI6ICJiZDY3ZmNkMi1lYzM0LTQwYTYtYWFjNi02NzczMWYyZDcwMTEiLCAiYWlkIjogIjAiLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJtYXRyaXgucGhvbmljc2luZGlhLm1vYmkiLCAicGF0aCI6ICIvIiwgImhvc3QiOiAiIiwgInNjeSI6ICJhdXRvIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
-vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?security=tls&sni=matrix.phonicsindia.mobi&type=ws&host=matrix.phonicsindia.mobi&path=%2F&fp=android&allowInsecure=0#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20170.114.52.2%3A443
-vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20170.114.52.2%3A443%20%232
 vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@www.zoom.us:443?host=matrix.phonicsindia.mobi&path=%2F&security=tls&sni=matrix.phonicsindia.mobi&type=ws#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20www.zoom.us%3A443
-vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?security=tls&type=ws&path=%2F&host=matrix.phonicsindia.mobi&sni=matrix.phonicsindia.mobi&fp=firefox#%F0%9F%87%B8%F0%9F%87%AC%20SG%20Singapore%20vless%20ws%2Ftls%20170.114.52.2%3A443%20%233
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuPCfh6wgU0cgU2luZ2Fwb3JlIHZtZXNzIHdzL3RscyAxNDEuMTkzLjIxMy4yMTo4NDQzIiwgImFkZCI6ICIxNDEuMTkzLjIxMy4yMSIsICJwb3J0IjogIjg0NDMiLCAiaWQiOiAiYmQ2N2ZjZDItZWMzNC00MGE2LWFhYzYtNjc3MzFmMmQ3MDExIiwgImFpZCI6ICIwIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJzbmkiOiAibWF0cml4LnBob25pY3NpbmRpYS5tb2JpIiwgInBhdGgiOiAiLyIsICJob3N0IjogIiIsICJzY3kiOiAiYXV0byIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==

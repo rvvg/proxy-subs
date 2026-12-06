@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 09:32 UTC, 4 proxies, best first
-vless://ce937451-35cb-43a5-b8e3-403a5e31b2ca@202.181.148.129:443?security=reality&encryption=none&type=tcp&flow=xtls-rprx-vision&sni=www.yandex.ru&fp=firefox&pbk=QqeVLZKELDC0EDOhDI3raAd6prcb7VJA_ktfsoLsvzQ&sid=b56486244506db77#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20202.181.148.129%3A443
+# updated 2026-12-06 15:32 UTC, 2 proxies, best first
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=s3.plumstatic.com&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=s3.plumstatic.com#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443%20%232
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8551?security=reality&sni=www.nvidia.com&fp=firefox&pbk=NUPs5xx7bM6lOvOG7eCPySmpUnuHTD9w8xzcq6Nqa1A&sid=b584f888#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%2093.77.191.33%3A8551

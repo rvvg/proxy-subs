@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQkc=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,11 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 09:32 UTC, 7 proxies, best first
-trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@185.141.60.248:8443?alpn=h2%2Chttp%2F1.1&fp=safari&security=tls&sni=bg.cloudload.org&type=tcp#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20trojan%20raw%2Ftls%20185.141.60.248%3A8443
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8566?security=reality&sni=www.siemens.com&fp=firefox&pbk=5DOBp9PufEQjX7KLJ3psQ65qkt4wT4zvHusFoL241SQ&sid=d53141e2#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20raw%2Freality%2093.77.191.33%3A8566
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@assets2.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=assets2.plumstatic.com#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20assets2.plumstatic.com%3A443
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@assets2.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=assets2.plumstatic.com#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20assets2.plumstatic.com%3A443%20%232
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@assets2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&packetEncoding=xudp&sni=assets2.plumstatic.com&fp=chrome&encryption=none#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20assets2.plumstatic.com%3A443%20%233
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@assets2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=assets2.plumstatic.com&fp=chrome#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20assets2.plumstatic.com%3A443%20%234
+# updated 2026-12-06 15:32 UTC, 4 proxies, best first
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@assets2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=assets2.plumstatic.com&fp=chrome#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20assets2.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@mirror.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=mirror.plumstatic.com&fp=chrome#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20mirror.plumstatic.com%3A443
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@mirror.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=mirror.plumstatic.com#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20mirror.plumstatic.com%3A443%20%232
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@assets2.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=assets2.plumstatic.com#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20assets2.plumstatic.com%3A443%20%232
