@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSEs=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEyLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,16 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 03:29 UTC, 12 proxies, best first
-hysteria2://2ec58858-976b-11ea-82ef-f23c9164ca5d@219.77.167.228:443?sni=049632fa-tpwo00-tr6hvd-tng5.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Central%20hy2%20hysteria%2Ftls%20219.77.167.228%3A443
-hy2://2ec58858-976b-11ea-82ef-f23c9164ca5d@049632fa-tpwo00-tr6hvd-tng5.hk3.hyhuawei.com:443?insecure=1&sni=049632fa-tpwo00-tr6hvd-tng5.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Central%20hy2%20hysteria%2Ftls%20049632fa-tpwo00-tr6hvd-tng5.hk3.hyhuawei.com%3A443
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSEsgSG9uZyBLb25nIHZtZXNzIHdzL25vbmUgMTU2LjI0NS4yMzIuMjM5OjM1MDQzIiwgImFkZCI6ICIxNTYuMjQ1LjIzMi4yMzkiLCAicG9ydCI6ICIzNTA0MyIsICJpZCI6ICJiMTVlNDgxZC0xN2U0LTQxYTgtODRjMi0yM2Q0ZjA1MTRkOWEiLCAiYWlkIjogIjAiLCAic2N5IjogIm5vbmUiLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIi8iLCAidGxzIjogIiIsICJzbmkiOiAiIiwgImFscG4iOiAiIiwgImZwIjogIiJ9
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@43651efe.cf.877774.xyz:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20trojan%20ws%2Ftls%2043651efe.cf.877774.xyz%3A443
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@92.38.139.72:2053?type=ws&headerType=none&security=tls&encryption=none&sni=hkk-2-8hhh.ccc3cosmo.top&fp=safari&path=%2Fimages&host=hkk-2-8hhh.ccc3cosmo.top#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20trojan%20ws%2Ftls%2092.38.139.72%3A2053
+# updated 2026-12-06 09:32 UTC, 5 proxies, best first
+hysteria2://2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a@103.234.53.60:40000?sni=genshin-v4-hk3.damaoooo.com#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20hy2%20hysteria%2Ftls%20103.234.53.60%3A40000
 vless://2c366360-0333-4738-9423-6d5b378e3594@cdn3.bpcdn.cc:443?host=eeeccc.tkgogocsgo.top&path=%2Fimages&security=tls&sni=eeeccc.tkgogocsgo.top&type=ws#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20ws%2Ftls%20cdn3.bpcdn.cc%3A443
-vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@169.58.204.123:8443?type=ws&headerType=none&security=tls&encryption=none&sni=eeeccc.tkgogocsgo.top&fp=firefox&path=%2Fimages#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20ws%2Ftls%20169.58.204.123%3A8443
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@206.189.151.133:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20trojan%20ws%2Ftls%20206.189.151.133%3A443
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@206.189.151.133:443?security=tls&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&path=%2Fimages#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20trojan%20ws%2Ftls%20206.189.151.133%3A443%20%232
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@179.255.123.150:2053?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20trojan%20ws%2Ftls%20179.255.123.150%3A2053
-vmess://eyJhZGQiOiAiMTU2LjI0NS4yMzIuMjM5IiwgImFpZCI6IDAsICJob3N0IjogIjE1Ni4yNDUuMjMyLjIzOSIsICJpZCI6ICJiMTVlNDgxZC0xN2U0LTQxYTgtODRjMi0yM2Q0ZjA1MTRkOWEiLCAibmV0IjogIndzIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiMzUwNDMiLCAicHMiOiAi8J+HrfCfh7AgSEsgSG9uZyBLb25nIHZtZXNzIHdzL25vbmUgMTU2LjI0NS4yMzIuMjM5OjM1MDQzICMyIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
-vmess://eyJhZGQiOiAiMTU2LjI0NS4yMzIuMjM5IiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICJiMTVlNDgxZC0xN2U0LTQxYTgtODRjMi0yM2Q0ZjA1MTRkOWEiLCAibmV0IjogIndzIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiMzUwNDMiLCAicHMiOiAi8J+HrfCfh7AgSEsgSG9uZyBLb25nIHZtZXNzIHdzL25vbmUgMTU2LjI0NS4yMzIuMjM5OjM1MDQzICMzIiwgInNuaSI6ICIxNTYuMjQ1LjIzMi4yMzkiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
+vmess://eyJhZGQiOiAiMTU2LjI0NS4yMzIuMjM5IiwgImFpZCI6ICIwIiwgImlkIjogImIxNWU0ODFkLTE3ZTQtNDFhOC04NGMyLTIzZDRmMDUxNGQ5YSIsICJuZXQiOiAid3MiLCAicG9ydCI6ICIzNTA0MyIsICJwcyI6ICLwn4et8J+HsCBISyBIb25nIEtvbmcgdm1lc3Mgd3Mvbm9uZSAxNTYuMjQ1LjIzMi4yMzk6MzUwNDMiLCAic25pIjogInd3dy5wdWJnbW9iaWxlLmNvbSIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInNjeSI6ICJhdXRvIiwgInRscyI6ICIiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+vmess://eyJhZGQiOiAiMTU2LjI0NS4yMzIuMjM5IiwgImFpZCI6ICIwIiwgImhvc3QiOiAid3d3LnB1Ymdtb2JpbGUuY29tIiwgImlkIjogImIxNWU0ODFkLTE3ZTQtNDFhOC04NGMyLTIzZDRmMDUxNGQ5YSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIzNTA0MyIsICJwcyI6ICLwn4et8J+HsCBISyBIb25nIEtvbmcgdm1lc3Mgd3Mvbm9uZSAxNTYuMjQ1LjIzMi4yMzk6MzUwNDMgIzIiLCAic25pIjogIiIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAic2N5IjogImF1dG8iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+vmess://eyJhZGQiOiAiMTU2LjI0NS4yMzIuMjM5IiwgImFpZCI6ICIwIiwgImhvc3QiOiAiMTU2LjI0NS4yMzIuMjM5IiwgImlkIjogImIxNWU0ODFkLTE3ZTQtNDFhOC04NGMyLTIzZDRmMDUxNGQ5YSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIzNTA0MyIsICJwcyI6ICLwn4et8J+HsCBISyBIb25nIEtvbmcgdm1lc3Mgd3Mvbm9uZSAxNTYuMjQ1LjIzMi4yMzk6MzUwNDMgIzMiLCAic25pIjogIiIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAic2N5IjogImF1dG8iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=

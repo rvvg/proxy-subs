@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1I=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEyLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,16 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 03:29 UTC, 12 proxies, best first
-hysteria2://N9kW-AdFjlHU9gmKKqGa0bxN@101.55.59.18:443?sni=se1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Suwon%20hy2%20hysteria%2Ftls%20101.55.59.18%3A443
-hysteria2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443/?sni=kd1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%20kd1.kr.fastline0927.com%3A443
-hysteria2://LYJ3SvPxkqdHy1HvgeJcPfFU@27.102.129.91:443?sni=kd1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%2027.102.129.91%3A443
-hy2://N9kW-AdFjlHU9gmKKqGa0bxN@se1.kr.fastline0927.com:443/?sni=se1.kr.fastline0927.com#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Suwon%20hy2%20hysteria%2Ftls%20se1.kr.fastline0927.com%3A443
-hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?headerType=none&encryption=none&sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%2Bsalamander%20193.122.106.29%3A20000
-vless://3904fbb9-6981-4269-9ee3-a05ca187f964@27.102.129.91:443?flow=xtls-rprx-vision&fp=firefox&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&security=reality&sid=0a8811f9c2090394&sni=erp.earsheen.com&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%2027.102.129.91%3A443
-vless://3904fbb9-6981-4269-9ee3-a05ca187f964@kd1.kr.fastline0927.com:443?flow=xtls-rprx-vision&fp=firefox&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&security=reality&sid=0a8811f9c2090394&sni=erp.earsheen.com&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%20kd1.kr.fastline0927.com%3A443
-vless://3904fbb9-6981-4269-9ee3-a05ca187f964@kd1.kr.fastline0927.com:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=erp.earsheen.com&fp=chrome&security=reality&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&sid=0a8811f9c2090394#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%20kd1.kr.fastline0927.com%3A443%20%232
-vless://3904fbb9-6981-4269-9ee3-a05ca187f964@27.102.129.91:443?flow=xtls-rprx-vision&fp=chrome&pbk=Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U&security=reality&sid=0a8811f9c2090394&sni=erp.earsheen.com&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%2027.102.129.91%3A443%20%232
-vless://4f2a8d29-99ad-4775-a7a5-10f56a70414b@se1.kr.fastline0927.com:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&security=reality&pbk=hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M&sid=eae565feb749662c#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Suwon%20vless%20raw%2Freality%20se1.kr.fastline0927.com%3A443
-vless://4f2a8d29-99ad-4775-a7a5-10f56a70414b@101.55.59.18:443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M&sid=eae565feb749662c&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Suwon%20vless%20raw%2Freality%20101.55.59.18%3A443
+# updated 2026-12-06 09:32 UTC, 1 proxies, best first
 hy2://maintell@152.70.237.123:2053?insecure=1&sni=bing.comsocks5%253a%252f%252f152.70.237.238%253a3128#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%20152.70.237.123%3A2053
