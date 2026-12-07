@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQU0=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDk6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 03:32 UTC, 1 proxies, best first
-vless://ec1fe1d0-1f9d-4568-b3e4-c1c77a523df2@194.36.37.206:443?flow=xtls-rprx-vision&security=reality&sni=am-ufo.maxleshax.icu&fp=firefox&pbk=Phkz6QXNlkLU9k5oHL0iixjHnuLvxERtVdFQmGL13xc&sid=02e2863821229dfc&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B2%20AM%20Sevan%20vless%20raw%2Freality%20194.36.37.206%3A443
+# updated 2026-12-07 09:33 UTC, 1 proxies, best first
+vless://ec1fe1d0-1f9d-4568-b3e4-c1c77a523df2@194.36.37.206:443?flow=xtls-rprx-vision&security=reality&sni=am-ufo.maxleshax.icu&fp=firefox&pbk=Phkz6QXNlkLU9k5oHL0iixjHnuLvxERtVdFQmGL13xc&sid=02e2863821229dfc&type=raw#%F0%9F%87%A6%F0%9F%87%B2%20AM%20Sevan%20vless%20raw%2Freality%20194.36.37.206%3A443
