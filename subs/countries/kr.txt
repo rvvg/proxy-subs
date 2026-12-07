@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1I=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDk6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,11 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 09:33 UTC, 7 proxies, best first
-hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=bing.comsocks5%3A%2F%2F152.70.237.238%3A3128#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%20152.70.237.123%3A2053
-hy2://maintell@152.70.237.123:2053?insecure=1&sni=bing.comsocks5%253a%252f%252f152.70.237.238%253a3128#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%20152.70.237.123%3A2053%20%232
-vless://73615ac1-d383-4a53-a362-7de354de74ec@130.94.30.12:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=bCnQVTdTjp58ydQrzzLArbadPt20guVsguns-GA6jSY&sid=112661&sni=kr-v1.sys-api-gateway.net#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%20130.94.30.12%3A443
-vless://73615ac1-d383-4a53-a362-7de354de74ec@kr-v1.sys-api-gateway.net:443?type=tcp&headerType=none&security=reality&encryption=none&sni=kr-v1.sys-api-gateway.net&fp=firefox&pbk=bCnQVTdTjp58ydQrzzLArbadPt20guVsguns-GA6jSY&sid=112661&spx=%2F&flow=xtls-rprx-vision#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%20kr-v1.sys-api-gateway.net%3A443
-ss://YWVzLTI1Ni1nY206TmVrb0NsYXVkZUtvcmVhbjIwMjYh@203.236.144.48:8388#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Sejong%20ss%20203.236.144.48%3A8388
-vless://73615ac1-d383-4a53-a362-7de354de74ec@2.27.24.46:443?security=reality&type=tcp&sni=kr-v2.sys-api-gateway.net&fp=firefox&flow=xtls-rprx-vision&sid=1133&pbk=tSqILw2UzVM-vkow_AqrlPZjx8Zr2dUg28mVv0hFg30#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%202.27.24.46%3A443
-vless://73615ac1-d383-4a53-a362-7de354de74ec@kr-v2.sys-api-gateway.net:443?type=raw&security=reality&sni=kr-v2.sys-api-gateway.net&fp=firefox&pbk=tSqILw2UzVM-vkow_AqrlPZjx8Zr2dUg28mVv0hFg30&sid=1133&spx=%2F&flow=xtls-rprx-vision#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%20kr-v2.sys-api-gateway.net%3A443
+# updated 2026-12-07 15:32 UTC, 1 proxies, best first
+hy2://maintell@152.70.237.123:2053?insecure=1&sni=bing.comsocks5%253a%252f%252f152.70.237.238%253a3128#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%20152.70.237.123%3A2053

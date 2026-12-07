@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDk6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 09:33 UTC, 3 proxies, best first
-vless://98d5c9d0-591f-491d-a2fd-077ba7eb5f53@212.147.235.89:443?flow=xtls-rprx-vision&security=reality&sni=no1.try2hide.shop&fp=edge&pbk=TrrOW4PeXFd82thvwaQJRDSdvUzzPHoSAlGTIzm--S8&sid=f6da84f2&encryption=none&type=tcp#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Stavanger%20vless%20raw%2Freality%20212.147.235.89%3A443
-vless://73615ac1-d383-4a53-a362-7de354de74ec@2.27.24.185:443?flow=xtls-rprx-vision&security=reality&sni=no-kskd.sys-api-gateway.net&fp=firefox&pbk=bd0VK1_TB3sw52NoqfCwoeYnyQPNe-l75vMmhxdR-24&sid=1222#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20raw%2Freality%202.27.24.185%3A443
-vless://73615ac1-d383-4a53-a362-7de354de74ec@no-kskd.sys-api-gateway.net:443?type=tcp&headerType=none&security=reality&encryption=none&sni=no-kskd.sys-api-gateway.net&fp=firefox&pbk=bd0VK1_TB3sw52NoqfCwoeYnyQPNe-l75vMmhxdR-24&sid=1222&spx=%2F&flow=xtls-rprx-vision#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20raw%2Freality%20no-kskd.sys-api-gateway.net%3A443
+# updated 2026-12-07 15:32 UTC, 1 proxies, best first
+vless://e3b6a9f0-29dd-4d5d-9556-027d50e6b4ae@153.76.167.137:2096?security=reality&sni=id.vk.com&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=grpc&serviceName=vless-grpc-reality&mode=gun&encryption=none#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Sandefjord%20vless%20grpc%2Freality%20153.76.167.137%3A2096
