@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQkc=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,12 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 15:32 UTC, 5 proxies, best first
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@assets2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=assets2.plumstatic.com&fp=chrome#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20assets2.plumstatic.com%3A443
+# updated 2026-12-07 21:30 UTC, 8 proxies, best first
+hysteria2://93cd9d9c-5cb8-4377-8604-0c366d424282@131.123.42.245:443?sni=bg.santexsaratov.com&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20hy2%20hysteria%2Ftls%20131.123.42.245%3A443
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@mirror.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=mirror.plumstatic.com#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20mirror.plumstatic.com%3A443
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@assets2.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=assets2.plumstatic.com#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20assets2.plumstatic.com%3A443
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@mirror.plumstatic.com:443?security=tls&type=ws&path=%2Fws&packetEncoding=xudp&sni=mirror.plumstatic.com&fp=chrome#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20mirror.plumstatic.com%3A443%20%232
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@assets2.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=assets2.plumstatic.com&fp=chrome#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20assets2.plumstatic.com%3A443%20%232
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@188.114.98.0:443?security=tls&type=ws&path=%2Fws&sni=assets2.plumstatic.com&fp=unsafe&host=assets2.plumstatic.com&cs=TLS_AES_128_GCM_SHA256%3ATLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3AECDHE-ECDSA-AES128-GCM-SHA256%3AECDHE-RSA-AES128-GCM-SHA256&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22length%22%3A%2210-20%22%2C%22delay%22%3A%2210-20%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22length%22%3A%221-3%22%2C%22delay%22%3A%225%22%7D%7D%5D%7D#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20188.114.98.0%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@188.114.98.0:443?security=tls&type=ws&path=%2Fws&sni=mirror.plumstatic.com&fp=unsafe&packetEncoding=xudp&host=mirror.plumstatic.com&cs=TLS_AES_128_GCM_SHA256%3ATLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3AECDHE-ECDSA-AES128-GCM-SHA256%3AECDHE-RSA-AES128-GCM-SHA256&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22length%22%3A%2210-20%22%2C%22delay%22%3A%2210-20%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22length%22%3A%221-3%22%2C%22delay%22%3A%225%22%7D%7D%5D%7D#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20188.114.98.0%3A443%20%232
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@mirror.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=mirror.plumstatic.com#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20mirror.plumstatic.com%3A443
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@mirror.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=mirror.plumstatic.com&fp=chrome#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20ws%2Ftls%20mirror.plumstatic.com%3A443%20%232
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@194.147.88.91:20116?flow=xtls-rprx-vision&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&security=reality&sid=c8ac2d3510a3907b&sni=betmenvpn.store&type=raw&fp=safari#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20raw%2Freality%20194.147.88.91%3A20116

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 15:32 UTC, 4 proxies, best first
+# updated 2026-12-07 21:30 UTC, 4 proxies, best first
+hysteria2://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@141.98.164.131:443?sni=media.embrofree.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20141.98.164.131%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=s3.plumstatic.com#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=s3.plumstatic.com&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443%20%232
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?mode=stream-one&path=/lv&security=tls&alpn=h2&encryption=none&extra={"xmux":{"hMaxReusableSecs":"1140-1260","maxConnections":3}}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#%F0%9F%87%B1%F0%9F%87%BB%20LV%20vless%20xhttp%2Ftls%20api.ferrin.uk%3A443
-vless://d39eefdc-8e5a-0001-8bde-b333b1f03519@185.178.208.167:443?fp=ios&host=api.14887277.xyz&path=%2Fsession&security=tls&sni=api.14887277.xyz&type=ws#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20185.178.208.167%3A443
+vless://551e21ed-4d28-4482-bbf6-dae134b9abbf@177.3.211.16:7443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=twitch.tv&fp=firefox&pbk=kzhPwgKmXTIwn9kd3tMnqYnfUAVGmybuXgkRFktcrjE&sid=2eed55aa231b90bd#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20177.3.211.16%3A7443

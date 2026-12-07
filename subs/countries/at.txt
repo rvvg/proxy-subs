@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 15:32 UTC, 4 proxies, best first
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@at1.source-open.cc:443?type=xhttp&security=reality&fp=chrome&pbk=3XmnzIhT_mQsyPSZb4hARuxhEsDpj6gY7rD1Hh1BvTw&sni=at1.source-open.cc&path=%2Fat1&host=at1.source-open.cc&mode=stream-up#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Freality%20at1.source-open.cc%3A443
-vless://7a0c67f3-f73d-44a5-a821-0b6c51a128b1@api.mediaroshcha.cc:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=api.donaupfad.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&type=tcp&headerType=none#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20api.mediaroshcha.cc%3A443
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@150.241.72.40:443?type=xhttp&security=reality&fp=firefox&pbk=3XmnzIhT_mQsyPSZb4hARuxhEsDpj6gY7rD1Hh1BvTw&sni=at1.source-open.cc&path=%2Fat1&host=at1.source-open.cc&mode=stream-up#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Freality%20150.241.72.40%3A443
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@at1.source-open.cc:443?encryption=none&type=xhttp&security=reality&path=%2Fat1&host=at1.source-open.cc&mode=stream-up&extra=%7B%22mode%22%3A%22stream-up%22%2C%22path%22%3A%22/at1%22%2C%22extra%22%3A%7B%22noSSEHeader%22%3Atrue%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D%7D&sni=at1.source-open.cc&fp=chrome&pbk=3XmnzIhT_mQsyPSZb4hARuxhEsDpj6gY7rD1Hh1BvTw&spx=%2F#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Freality%20at1.source-open.cc%3A443%20%232
+# updated 2026-12-07 21:30 UTC, 2 proxies, best first
+vless://e56e03db-b61c-4a1c-8efa-fad534260c97@185.86.147.77:10091?flow=xtls-rprx-vision&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091
+vless://77b958fe-a83f-416d-97c6-0db330a0ce01@109.120.152.159:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=h6a3t9wk2p.kaspers.icu&fp=firefox&pbk=hfO1slbI_QXgd5X0k1yK2Ptmdb6p1TgkUEVq8VCQgD8#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20109.120.152.159%3A443

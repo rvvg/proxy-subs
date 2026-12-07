@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 15:32 UTC, 3 proxies, best first
-hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@buch-3.turbo-tunnel.com:443?sni=buch-3.turbo-tunnel.com#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20hy2%20hysteria%2Ftls%20buch-3.turbo-tunnel.com%3A443
-hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@72.5.43.195:443?sni=buch-3.turbo-tunnel.com#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20hy2%20hysteria%2Ftls%2072.5.43.195%3A443
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@103.102.229.107:443?flow=xtls-rprx-vision&security=reality&sni=cdnjs.com&fp=qq&pbk=-JkmtskeFbthODWxFT1s7ljl-803v_t_XfLINDZuPgE&encryption=none&type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20103.102.229.107%3A443
+# updated 2026-12-07 21:30 UTC, 2 proxies, best first
+vless://4747f3ca-f6bb-405b-85f3-e697cd3c1522@5.42.126.25:443?type=xhttp&security=tls&sni=contentx.cpinet.online&path=%2Fvpn%2Fconnect-25542988bb68d547%2Frumunia&host=contentx.cpinet.online&mode=packet-up&fp=edge#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20xhttp%2Ftls%205.42.126.25%3A443
+vless://551e21ed-4d28-4482-bbf6-dae134b9abbf@177.3.211.13:7443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=twitch.tv&fp=firefox&pbk=kzhPwgKmXTIwn9kd3tMnqYnfUAVGmybuXgkRFktcrjE&sid=2eed55aa231b90bd#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20177.3.211.13%3A7443

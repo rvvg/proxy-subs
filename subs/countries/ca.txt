@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ0E=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,12 +7,11 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 15:32 UTC, 8 proxies, best first
+# updated 2026-12-07 21:30 UTC, 7 proxies, best first
 vless://e82fb509-5254-438d-a724-cbc2c8e79adc@kana-up.mycarservhpdd10.ir:23113?mode=gun&security=reality&encryption=mlkem768x25519plus.native.0rtt.o9z68P4wLCBTACHkow4qZdATjELftgOH7bJEaydNoH8&pbk=OwylBoEiTfOrwp2Vac4g3STA0UvSdY1a36dF89tqMFs&fp=chrome&type=grpc&sni=play.google.com&sid=333f6b0c3f775107#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20grpc%2Freality%2Benc%20kana-up.mycarservhpdd10.ir%3A23113
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@192.99.151.230:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%20192.99.151.230%3A8388
 vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@185.194.29.177:2053?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.hornbach.de&fp=chrome&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Burnaby%20vless%20raw%2Freality%20185.194.29.177%3A2053
-vless://e82fb509-5254-438d-a724-cbc2c8e79adc@kana-up.mycarservhpdd10.ir:30248?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.avYr-IyNoAv4n151dPgdy8wYn_It-zW6MJSSYEFSr3E&pbk=W0tyRjzc5rVny0q1Aj7ds0qNMWJxx0EO1V6sR400hFE&fp=chrome&type=xhttp&sni=www.linkedin.com&sid=dc7951877b18e4f8#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20xhttp%2Freality%2Benc%20kana-up.mycarservhpdd10.ir%3A30248
-vless://e82fb509-5254-438d-a724-cbc2c8e79adc@kana-up.mycarservhpdd10.ir:63969?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.JT8OuRFRJgXrh_Oto5CPrvMMMiA7rFuXu62seaSTzF8&pbk=_mUohWR7mC1fMZxmRVEIXanVeJEpMg61JSy2XljtXiQ&fp=chrome&type=xhttp&sni=www.icloud.com&sid=b49d36bc2b688e9a#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20xhttp%2Freality%2Benc%20kana-up.mycarservhpdd10.ir%3A63969
-vless://e82fb509-5254-438d-a724-cbc2c8e79adc@kana-up.mycarservhpdd10.ir:63969?mode=auto&path=%2F&security=reality&encryption=mlkem768x25519plus.native.0rtt.JT8OuRFRJgXrh_Oto5CPrvMMMiA7rFuXu62seaSTzF8&pbk=_mUohWR7mC1fMZxmRVEIXanVeJEpMg61JSy2XljtXiQ&fp=firefox&type=xhttp&sni=www.icloud.com&sid=b49d36bc2b688e9a#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20xhttp%2Freality%2Benc%20kana-up.mycarservhpdd10.ir%3A63969%20%232
+vless://e82fb509-5254-438d-a724-cbc2c8e79adc@kana-up.mycarservhpdd10.ir:63969?mode=auto&path=%2F&security=reality&encryption=mlkem768x25519plus.native.0rtt.JT8OuRFRJgXrh_Oto5CPrvMMMiA7rFuXu62seaSTzF8&pbk=_mUohWR7mC1fMZxmRVEIXanVeJEpMg61JSy2XljtXiQ&fp=firefox&type=xhttp&sni=www.icloud.com&sid=b49d36bc2b688e9a#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20xhttp%2Freality%2Benc%20kana-up.mycarservhpdd10.ir%3A63969
+vless://e82fb509-5254-438d-a724-cbc2c8e79adc@kana-up.mycarservhpdd10.ir:30248?encryption=mlkem768x25519plus.native.0rtt.avYr-IyNoAv4n151dPgdy8wYn_It-zW6MJSSYEFSr3E&security=reality&sni=www.linkedin.com&fp=chrome&pbk=W0tyRjzc5rVny0q1Aj7ds0qNMWJxx0EO1V6sR400hFE&sid=dc7951877b18e4f8&type=xhttp&path=/&mode=auto#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20xhttp%2Freality%2Benc%20kana-up.mycarservhpdd10.ir%3A30248
+vless://e82fb509-5254-438d-a724-cbc2c8e79adc@kana-up.mycarservhpdd10.ir:63969?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.JT8OuRFRJgXrh_Oto5CPrvMMMiA7rFuXu62seaSTzF8&pbk=_mUohWR7mC1fMZxmRVEIXanVeJEpMg61JSy2XljtXiQ&fp=chrome&type=xhttp&sni=www.icloud.com&sid=b49d36bc2b688e9a#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20xhttp%2Freality%2Benc%20kana-up.mycarservhpdd10.ir%3A63969%20%232
 ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%2051.222.136.236%3A8882
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20ss%20184.107.106.78%3A8388
