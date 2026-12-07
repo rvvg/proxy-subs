@@ -1,0 +1,14 @@
+#profile-title: base64:RnJlZSBWUE4gTk8=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-07 03:32 UTC, 4 proxies, best first
+vless://11e4cd70-2201-0019-8813-321820be15ea@88.216.72.174:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4&sid=1c5869a95671bcb0&sni=se-sto1.connect.accessboy.com#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20raw%2Freality%2088.216.72.174%3A443
+vless://73615ac1-d383-4a53-a362-7de354de74ec@no-kskd.sys-api-gateway.net:443?type=tcp&headerType=none&security=reality&encryption=none&sni=no-kskd.sys-api-gateway.net&fp=firefox&pbk=bd0VK1_TB3sw52NoqfCwoeYnyQPNe-l75vMmhxdR-24&sid=1222&spx=%2F&flow=xtls-rprx-vision#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20raw%2Freality%20no-kskd.sys-api-gateway.net%3A443
+vless://73615ac1-d383-4a53-a362-7de354de74ec@2.27.24.185:443?flow=xtls-rprx-vision&security=reality&sni=no-kskd.sys-api-gateway.net&fp=firefox&pbk=bd0VK1_TB3sw52NoqfCwoeYnyQPNe-l75vMmhxdR-24&sid=1222#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20raw%2Freality%202.27.24.185%3A443
+vless://abcd27aa-9d2c-479a-8baf-5fdfeb6f2267@api.tic-tok.xyz:443?alpn=h2&encryption=none&extra=%7B%22seqKey%22%3A%20%22chunk_id%22%2C%20%22headers%22%3A%20%7B%22X-Dozor-Lab-Gzip%22%3A%20%22gzip%22%7D%2C%20%22xPaddingKey%22%3A%20%22hash%22%2C%20%22seqPlacement%22%3A%20%22query%22%2C%20%22sessionIDKey%22%3A%20%22X-Upload-Token%22%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22xPaddingHeader%22%3A%20%22X-Client-Version%22%2C%20%22xPaddingMethod%22%3A%20%22tokenish%22%2C%20%22uplinkChunkSize%22%3A%202048%2C%20%22uplinkHTTPMethod%22%3A%20%22GET%22%2C%20%22xPaddingObfsMode%22%3A%20true%2C%20%22xPaddingPlacement%22%3A%20%22queryInHeader%22%2C%20%22scMaxEachPostBytes%22%3A%202048%2C%20%22sessionIDPlacement%22%3A%20%22header%22%2C%20%22uplinkDataPlacement%22%3A%20%22header%22%7D&fp=chrome&host=api.tic-tok.xyz&mode=packet-up&path=%2Fapi%2Fyidlecheck%2F&security=tls&sni=api.tic-tok.xyz&type=xhttp#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Stavanger%20vless%20xhttp%2Ftls%20api.tic-tok.xyz%3A443

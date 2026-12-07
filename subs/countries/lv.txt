@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDkuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,13 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 21:31 UTC, 4 proxies, best first
+# updated 2026-12-07 03:32 UTC, 9 proxies, best first
+vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@lv1front.alexdevtool.com:8443?fp=firefox&pbk=KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8&security=reality&serviceName=grpc&sid=a7c29e15f40b8d63&sni=lv1front.alexdevtool.com&spx=%2F&type=grpc#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20grpc%2Freality%20lv1front.alexdevtool.com%3A8443
+vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@144.31.18.183:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8&sid=a7c29e15f40b8d63&sni=lv1front.alexdevtool.com#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20144.31.18.183%3A443
+vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@91.108.189.10:443?type=grpc&headerType=none&security=reality&encryption=none&sni=91-108-189-10.sslip.io&fp=chrome&pbk=Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M&sid=cf24c8ef2fb0a005&serviceName=grpc&mode=gun#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20grpc%2Freality%2091.108.189.10%3A443
 vless://3ec22e1b-6a08-452b-96d5-52c7eb35f83b@185.220.223.62:8443?encryption=none&security=tls&sni=185.220.223.62&fp=qq&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Ftls%20185.220.223.62%3A8443
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=s3.plumstatic.com&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=s3.plumstatic.com#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443%20%232
-vless://92d4c312-abe8-4a21-82bd-4d68bc9135d8@kreativ.meadowlaneatelier.com:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fF0Cr6U8RVl0ti1lQn4EQ1fGc7-2PUaBJ-p5odjsM0c&security=reality&sid=3306be60de417551&sni=kreativ.meadowlaneatelier.com&spx=%2F&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20vless%20raw%2Freality%20kreativ.meadowlaneatelier.com%3A443
+vless://4e9c44d1-2bb1-4086-97fd-d9fe83d0ad86@185.81.129.98:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=XjsMuGCU_DqHu55ZG4OnAhbCo1nJi9iZOiJ3SsusORk&sid=1401362d6ee87a84&sni=lv10.conversiyalive.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20185.81.129.98%3A443
+vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@144.31.18.183:8443?type=grpc&security=reality&fp=firefox&pbk=KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8&sid=a7c29e15f40b8d63&sni=lv1front.alexdevtool.com&mode=multi&serviceName=grpc#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20grpc%2Freality%20144.31.18.183%3A8443
+vless://868f8edb-1dad-4ce5-bb3a-57eee507650b@lv1front.alexdevtool.com:8443?encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&mode=multi&pbk=KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8&security=reality&serviceName=grpc&sid=a7c29e15f40b8d63&sni=lv1front.alexdevtool.com&spx=%2F&type=grpc#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20grpc%2Freality%20lv1front.alexdevtool.com%3A8443%20%232
+vless://e619af60-043e-4636-878e-0add35e36791@83.166.244.36:9449?type=xhttp&headerType=none&security=reality&encryption=none&sni=dzen.ru&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&sid=7062de7476118c96&spx=%2F&path=%2Fapi%2Fv3%2Flv&host=83.166.244.36&mode=auto#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%2083.166.244.36%3A9449
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=s3.plumstatic.com#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443

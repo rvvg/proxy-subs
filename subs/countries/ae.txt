@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEwLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,14 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 21:31 UTC, 4 proxies, best first
+# updated 2026-12-07 03:32 UTC, 10 proxies, best first
+vless://fa45096d-bed0-ad80-c773-23c300000018@104.24.255.191:2087?host=xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev&path=%2F&security=tls&sni=xo3ubk-c97eql-n2d4a9.shoameni17.workers.dev&type=ws#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20ws%2Ftls%20104.24.255.191%3A2087
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@45.91.55.234:38812?encryption=none&fp=firefox&mode=gun&pbk=OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk&security=reality&serviceName=8b42df25bd3a&sid=caf16a472b63e11b&sni=ae.jetstoreapp.ru&type=grpc#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20grpc%2Freality%2045.91.55.234%3A38812
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@45.151.182.221:38812?security=reality&sni=ae.jetstoreapp.ru&fp=firefox&pbk=OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk&sid=caf16a472b63e11b&type=grpc&serviceName=8b42df25bd3a&mode=gun#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20grpc%2Freality%2045.151.182.221%3A38812
+vless://11e4cd70-2201-000b-8813-321820be15ea@84.32.108.52:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4&sid=1c5869a95671bcb0&sni=nl-ams1.connect.accessboy.com#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20raw%2Freality%2084.32.108.52%3A443
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@188.114.98.0:443?security=tls&type=ws&path=%2Fws&sni=blob.plumstatic.com&fp=unsafe&host=blob.plumstatic.com&cs=TLS_AES_128_GCM_SHA256%3ATLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3AECDHE-ECDSA-AES128-GCM-SHA256%3AECDHE-RSA-AES128-GCM-SHA256&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22length%22%3A%2210-20%22%2C%22delay%22%3A%2210-20%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22length%22%3A%221-3%22%2C%22delay%22%3A%225%22%7D%7D%5D%7D#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20ws%2Ftls%20188.114.98.0%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=blob.plumstatic.com#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20ws%2Ftls%20blob.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=static.plumstatic.com#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20ws%2Ftls%20static.plumstatic.com%3A443
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=blob.plumstatic.com&fp=chrome#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20ws%2Ftls%20blob.plumstatic.com%3A443%20%232
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=static.plumstatic.com&fp=chrome#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20ws%2Ftls%20static.plumstatic.com%3A443%20%232
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@45.91.55.234:38813?security=reality&sni=ae.jetstoreapp.ru&fp=firefox&pbk=G2aHDXAHF_UIGenxAT3IOqQh8yMKbyEiFt0b_iQtGUs&sid=1e5d194f7725abeb&type=xhttp&path=%2F4a65435f3a1b&mode=auto#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20xhttp%2Freality%2045.91.55.234%3A38813
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@45.151.182.221:38813?security=reality&sni=ae.jetstoreapp.ru&fp=firefox&pbk=G2aHDXAHF_UIGenxAT3IOqQh8yMKbyEiFt0b_iQtGUs&sid=1e5d194f7725abeb&type=xhttp&path=%2F4a65435f3a1b&mode=auto#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Fujairah%20vless%20xhttp%2Freality%2045.151.182.221%3A38813

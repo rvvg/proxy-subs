@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ0E=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEwLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDExLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,14 +7,15 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 21:31 UTC, 10 proxies, best first
+# updated 2026-12-07 03:32 UTC, 11 proxies, best first
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20ss%20184.107.106.78%3A8388
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@192.99.151.230:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%20192.99.151.230%3A8388
-vless://758a3b08-dbf2-4ab6-9f32-92cceafe6d6d@149.248.55.175:8443?type=ws&security=tls&fp=firefox&sni=e6pk0ecg.easyiran.org&host=e6pk0ecg.easyiran.org&encryption=none#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20ws%2Ftls%20149.248.55.175%3A8443
+ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%2051.222.136.236%3A8882
+vless://9acefc01-f649-42f8-a09e-9d62414f140b@31.59.156.105:443?flow=xtls-rprx-vision&security=reality&sni=mfuurxcrlq.blog-forme.ru&fp=firefox&pbk=GphYoSZH8FmeYemt9X-WOj0DTW3q4PSFfwdvD3OH1Aw&sid=15871b5ace083541&encryption=none&type=tcp#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ottawa%20vless%20raw%2Freality%2031.59.156.105%3A443
+vless://9acefc01-f649-42f8-a09e-9d62414f140b@31.59.156.106:443?flow=xtls-rprx-vision&security=reality&sni=ymkipbwgft.blog-forme.ru&fp=firefox&pbk=b15pb55AsGFYbBMo_XIiMj0fLSTJ5q6uqEKIJrJPtSU&sid=444728f30f5a36b2#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ottawa%20vless%20raw%2Freality%2031.59.156.106%3A443
+vless://758a3b08-dbf2-4ab6-9f32-92cceafe6d6d@149.248.55.175:8443?type=ws&security=tls&fp=firefox&sni=e6pk0ecg.easyiran.org&host=e6pk0ecg.easyiran.org#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20ws%2Ftls%20149.248.55.175%3A8443
 vless://285c39ff-a58f-4bd3-b7c7-c1da44396081@wallweb-285c.acq.lat:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-285c.acq.lat&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-285c.acq.lat#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20ws%2Ftls%20wallweb-285c.acq.lat%3A443
 vless://a214d671-56eb-4064-ae03-94f84c1ff1ea@wallweb-a214.acq.lat:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-a214.acq.lat&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-a214.acq.lat#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20ws%2Ftls%20wallweb-a214.acq.lat%3A443
+vless://a4f74ad3-a4b0-469f-8098-4764c59cd876@193.108.58.27:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=SoqnpzUqJFXhA2O5fXFCl8qg_ajnTjjKLtXsL1fszBQ&sid=7e1cddf3&sni=mem-flows.duckdns.org#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Metro%20Vancouver%20Regional%20vless%20raw%2Freality%20193.108.58.27%3A443
+vless://bf4d05cd-d7b3-44c5-96d2-7588d771f6ec@184.107.141.234:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Laval%20vless%20ws%2Ftls%20184.107.141.234%3A443
 vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20129?encryption=none&flow=xtls-rprx-vision&pbk=UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8&security=reality&sid=0c68c075fb4afb06&sni=betmenvpn.store&type=tcp&fp=ios#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ajax%20vless%20raw%2Freality%20179.255.176.26%3A20129
-vless://34828cb8-369c-4aae-8814-24c2e4e60559@184.107.141.234:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-3482-web-9ec8daf9.hosted.cumin.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-3482-web-9ec8daf9.hosted.cumin.dev#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Laval%20vless%20ws%2Ftls%20184.107.141.234%3A443
-vless://bf4d05cd-d7b3-44c5-96d2-7588d771f6ec@184.107.141.234:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Laval%20vless%20ws%2Ftls%20184.107.141.234%3A443%20%232
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%2051.222.136.236%3A8882
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20ss%20184.107.106.78%3A8388
-vless://285c39ff-a58f-4bd3-b7c7-c1da44396081@172.67.143.104:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-285c.acq.lat&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-285c.acq.lat#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Montreal%20vless%20ws%2Ftls%20172.67.143.104%3A443

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,11 +7,12 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 21:31 UTC, 7 proxies, best first
+# updated 2026-12-07 03:32 UTC, 8 proxies, best first
 hysteria2://26a4d668-904e-4fe9-874c-66860c593549@at.alderfield.apruxdomain.xyz:443/?sni=at.alderfield.apruxdomain.xyz#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Gaishorn%20hy2%20hysteria%2Ftls%20at.alderfield.apruxdomain.xyz%3A443
+vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?encryption=none&flow=xtls-rprx-vision&fp=safari&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&security=reality&sid=abcd&sni=185.86.147.77&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091
+vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&security=reality&sid=abcd&sni=185.86.147.77&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091%20%232
+vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&security=reality&sid=abcd&sni=185.86.147.77&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091%20%233
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@150.241.72.40:443?type=xhttp&security=reality&fp=firefox&pbk=3XmnzIhT_mQsyPSZb4hARuxhEsDpj6gY7rD1Hh1BvTw&sni=at1.source-open.cc&path=%2Fat1&host=at1.source-open.cc&mode=stream-up#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Freality%20150.241.72.40%3A443
+vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?flow=xtls-rprx-vision&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&security=reality&sid=abcd&sni=185.86.147.77&type=raw#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091%20%234
 vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@109.120.188.1:443?flow=xtls-rprx-vision&security=reality&sni=at.staticedge.cloud&fp=firefox&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&sid=3019a6f3ed332ef1#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20109.120.188.1%3A443
-vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?flow=xtls-rprx-vision&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&type=raw#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091
-vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?encryption=none&flow=xtls-rprx-vision&fp=safari&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&security=reality&sid=abcd&sni=185.86.147.77&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091%20%232
-vless://311b1981-c22c-4dec-ae47-6ec5c2cafa5a@185.86.147.77:10091?flow=xtls-rprx-vision&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&type=raw#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091%20%233
-vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?encryption=none&flow=xtls-rprx-vision&fp=random&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&security=reality&sid=abcd&sni=185.86.147.77&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091%20%234
-vless://46887939-0fc7-4353-b9b9-f1f97ab0630f@185.86.147.77:10091?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&security=reality&sid=abcd&sni=185.86.147.77&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091%20%235
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@at1.source-open.cc:443?encryption=none&type=xhttp&security=reality&path=%2Fat1&host=at1.source-open.cc&mode=stream-up&extra=%7B%22mode%22%3A%22stream-up%22%2C%22path%22%3A%22%2Fat1%22%2C%22extra%22%3A%7B%22noSSEHeader%22%3Atrue%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D%7D&sni=at1.source-open.cc&fp=chrome&pbk=3XmnzIhT_mQsyPSZb4hARuxhEsDpj6gY7rD1Hh1BvTw&spx=%2F#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Freality%20at1.source-open.cc%3A443

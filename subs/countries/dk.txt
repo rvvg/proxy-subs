@@ -1,0 +1,12 @@
+#profile-title: base64:RnJlZSBWUE4gREs=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-07 03:32 UTC, 2 proxies, best first
+vless://48b4baf5-184c-4ded-84f0-aed211097b86@81.27.110.149:2053?type=xhttp&security=reality&fp=firefox&pbk=nmzlf3OJ3368L71syzaL_RI_ME82dthQ54kluUdyFhU&sid=b67a093c14591948&sni=api.apilibra.xyz&path=%2Fcjgax0w9pxlb&mode=packet-up#%F0%9F%87%A9%F0%9F%87%B0%20DK%20Copenhagen%20vless%20xhttp%2Freality%2081.27.110.149%3A2053
+vless://48b4baf5-184c-4ded-84f0-aed211097b86@81.27.110.149:2053?security=reality&sni=api.apilibra.xyz&fp=firefox&pbk=nmzlf3OJ3368L71syzaL_RI_ME82dthQ54kluUdyFhU&sid=b67a093c14591948&type=xhttp&path=%2Fcjgax0w9pxlb&mode=packet-up&extra=%7B%22scMaxEachPostBytes%22%3A%22300000-500000%22%2C%22xmux%22%3A%7B%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConnections%22%3A3%7D%7D#%F0%9F%87%A9%F0%9F%87%B0%20DK%20Copenhagen%20vless%20xhttp%2Freality%2081.27.110.149%3A2053%20%232

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVUE=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDYgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-06 21:31 UTC, 1 proxies, best first
+# updated 2026-12-07 03:32 UTC, 2 proxies, best first
+vless://11e4cd70-2201-001f-8813-321820be15ea@se-sto1.connect.accessboy.com:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4&sid=1c5869a95671bcb0&sni=se-sto1.connect.accessboy.com#%F0%9F%87%BA%F0%9F%87%A6%20UA%20Kyiv%20vless%20raw%2Freality%20se-sto1.connect.accessboy.com%3A443
 vless://6f34a071-9a87-0082-b01a-4b5a5c95e552@139.100.213.31:443?type=ws&headerType=none&security=tls&encryption=none&sni=shmyak-game.com&fp=firefox&path=%2Fws-d3dce97ffc67ffae781a6122#%F0%9F%87%BA%F0%9F%87%A6%20UA%20Kyiv%20vless%20ws%2Ftls%20139.100.213.31%3A443
