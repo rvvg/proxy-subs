@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMTU6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEwLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,14 +7,12 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-08 15:31 UTC, 10 proxies, best first
-vless://cc2ab5b7-aca2-42a8-a537-f74ee7cb85e0@31.77.138.120:8443?encryption=none&fp=firefox&mode=gun&pbk=eYOvwQkmEKNLG4TY7hYaU1x1i7IUTH6NFPUAQMyCn0Q&security=reality&serviceName=vless-grpc-reality&sid=47fe4c839ccdcbb4&sni=severny-bloknot.duckdns.org&type=grpc#%F0%9F%87%AA%F0%9F%87%AA%20EE%20vless%20grpc%2Freality%2031.77.138.120%3A8443
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.244%3A8443
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.244%3A8443%20%232
+# updated 2026-12-08 21:30 UTC, 8 proxies, best first
+vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@155.212.145.89:2052?flow=xtls-rprx-vision&security=reality&sni=tee1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20155.212.145.89%3A2052
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.244%3A8443
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.213%3A8443
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.244%3A8443%20%232
+vless://f7b106e5-16d8-43e7-99c4-1a36f53a67dd@160.5.219.150:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ee2247.maxleshax.icu&fp=firefox&pbk=E7-12G4vLAzENlMKjTRWbp4wtVJkEHonOx2uNUI87Rk&sid=4bb7d24e7ac4002a#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20160.5.219.150%3A443
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.229:8443?alpn=h2&flow=xtls-rprx-vision&fp=edge&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.229%3A8443
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=edge#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.213%3A8443
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.213%3A8443%20%232
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@84.38.177.178:5443?flow=xtls-rprx-vision&security=reality&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c&type=raw#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%2084.38.177.178%3A5443
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@84.38.177.178:5443?security=reality&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&fp=firefox&spx=%2F&type=raw&flow=xtls-rprx-vision&sni=base.shelter-vpn.site&sid=6fd3615f858c3e4c#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%2084.38.177.178%3A5443%20%232
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@base.shelter-vpn.site:5443?security=reality&flow=xtls-rprx-vision&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20base.shelter-vpn.site%3A5443
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.229:8443?security=tls&flow=xtls-rprx-vision&fp=edge&sni=6b128932-v4.cervantes.org.uk&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.229%3A8443%20%232
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.251:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.251%3A8443
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.237:8443?security=tls&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk&fp=chrome#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.237%3A8443
