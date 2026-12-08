@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSlA=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIwLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDE0LiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,24 +7,18 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-08 03:29 UTC, 20 proxies, best first
-vless://16bf3359-e7d8-4de6-86a0-6d65cf793b56@46.101.46.169:486?host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&path=%2F%40Marisa_kristifp%3Dchrome&security=tls&sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20ws%2Ftls%2046.101.46.169%3A486
-hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=129.225.181.46#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%232
-ss://YWVzLTI1Ni1nY206MTIzNDU2QDQ3Ljc0LjkuMjE6NTU1NQ==#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%2047.74.9.21%3A5555
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.77:5555#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%2047.74.40.77%3A5555
+# updated 2026-12-08 09:31 UTC, 14 proxies, best first
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=129.225.181.46#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443
+hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%232
+hysteria2://ff664ac3-e1e8-4d3a-aa47-b76b89a1930e@tk-006.xiaoxiaobujidao.xyz:443?sni=tk-006.xiaoxiaobujidao.xyz#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Inzai%20hy2%20hysteria%2Ftls%20tk-006.xiaoxiaobujidao.xyz%3A443
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%208.216.17.86%3A6666
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.131.30:5555#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%208.211.131.30%3A5555
 vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Ftls%20172.64.80.1%3A443
-vless://8344360f-0349-4784-a19f-33fd92e89389@104.19.28.32:443?encryption=none&security=tls&type=grpc&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Ftls%20104.19.28.32%3A443
-vless://aff1ffd0-594c-44c9-9f79-4096fde005ea@142.91.101.39:627?host=9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev&path=%2F%40Marisa_kristi&security=tls&sni=9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20ws%2Ftls%20142.91.101.39%3A627
-vless://f46b1020-5a7c-49d7-9b0f-d9a9f3c3b22e@142.91.101.39:627?host=d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev&path=%2F%40Marisa_kristifp%3Dchrome&security=tls&sni=d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20ws%2Ftls%20142.91.101.39%3A627%20%232
-vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@fuji.etherhub.cc:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&sid=bd6f67b6b2152b45&sni=fuji.etherhub.cc#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%20fuji.etherhub.cc%3A443
-vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?encryption=none&security=tls&sni=sync.2ml.bid&type=grpc&authority=&serviceName=v3-direct&mode=gun#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Ftls%20sync.2ml.bid%3A443
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files2.plumstatic.com:443?fp=chrome&path=%2Fws&security=tls&sni=files2.plumstatic.com&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20ws%2Ftls%20files2.plumstatic.com%3A443
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@storage.plumstatic.com:443?type=ws&security=tls&encryption=none&sni=storage.plumstatic.com&path=%2Fws#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20ws%2Ftls%20storage.plumstatic.com%3A443
+vless://7a87d516-058e-495a-bc09-e527178639b4@jp.075661.xyz:46935?flow=xtls-rprx-vision&fp=random&host=yahoo.com&path=%2F&pbk=MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4&security=reality&sid=e582410c5e3ccd68&sni=yahoo.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Inzai%20vless%20raw%2Freality%20jp.075661.xyz%3A46935
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.32.129:5555#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%2047.245.32.129%3A5555
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files2.plumstatic.com:443?path=%2Fws&security=tls&sni=files2.plumstatic.com&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20ws%2Ftls%20files2.plumstatic.com%3A443%20%232
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@storage.plumstatic.com:443?fp=chrome&path=%2Fws&security=tls&sni=storage.plumstatic.com&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20ws%2Ftls%20storage.plumstatic.com%3A443%20%232
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.146:5555#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%208.216.4.146%3A5555
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?encryption=none&type=grpc&security=tls&sni=sync.2ml.bid&fp=firefox&alpn=h2%2Chttp%2F1.1&serviceName=v3-direct#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Ftls%20172.64.80.1%3A443%20%232
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@154.12.53.59:8443?encryption=none&security=tls&type=ws&path=tyxyws&host=jp3.yohototo.top&sni=jp3.yohototo.top&fp=unsafe#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20ws%2Ftls%20154.12.53.59%3A8443
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.222.150:5555#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%208.209.222.150%3A5555
+vless://7072eeba-94fd-4fb3-92f2-a4506dd84cd8@fuji.etherhub.cc:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg&sid=bd6f67b6b2152b45&sni=fuji.etherhub.cc#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%20fuji.etherhub.cc%3A443
+ss://YWVzLTI1Ni1nY206MTIzNDU2QDQ3Ljc0LjkuMjE6NTU1NQ==#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%2047.74.9.21%3A5555
 vless://8344360f-0349-4784-a19f-33fd92e89389@104.18.53.172:8443?encryption=none&security=tls&type=grpc&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid&fp=firefox#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Ftls%20104.18.53.172%3A8443
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.7.48:5555#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%208.216.7.48%3A5555
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.146:5555#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%208.216.4.146%3A5555

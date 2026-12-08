@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRVM=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-08 03:29 UTC, 6 proxies, best first
-vless://e12d6313-f094-484d-9bb7-7d232cc2eea3@45.151.182.38:39812?type=grpc&security=reality&fp=firefox&pbk=xHRSLbpAoxGuWocwmQS1UDl2QygQhffqJX-oyATKiwo&sid=630fc204d6e622b3&sni=es2.jetstoreapp.ru&mode=gun&serviceName=3782f2ee24a9#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20grpc%2Freality%2045.151.182.38%3A39812
-vless://f83188ee-b78d-4a79-8345-692832b9dfc9@164.5.225.126:443?type=grpc&security=reality&fp=firefox&pbk=oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU&sid=a682bd9b1dc20feb&sni=035677g.es10.hopnode.icu&mode=gun&serviceName=fd7b2ebfdde7#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20grpc%2Freality%20164.5.225.126%3A443
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@84.38.177.178:6443?flow=xtls-rprx-vision&security=reality&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2084.38.177.178%3A6443
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20113?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=betmenvpn.store&pbk=zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY&sid=fcfff30694e4a94b#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Hoyo%20de%20Manzanares%20vless%20raw%2Freality%20179.255.176.26%3A20113
-vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@89.34.219.104:2098?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.hornbach.de&fp=firefox&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2089.34.219.104%3A2098
-vless://618f55cd-951d-411e-aa0f-ef8adc64930b@3f06c9x.es17.hopnode.icu:443?type=xhttp&security=reality&fp=firefox&pbk=PdmYe9BevNRmVYsQVnPEGYsXC_AX-vREGluwrhTem34&sid=095e66fc8fd4b8b7&sni=3f06c9x.es17.hopnode.icu&path=%2Feaedf02c67cc&mode=auto&encryption=none#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20xhttp%2Freality%203f06c9x.es17.hopnode.icu%3A443
+# updated 2026-12-08 09:31 UTC, 5 proxies, best first
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20113?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY&security=reality&sid=fcfff30694e4a94b&sni=betmenvpn.store&type=tcp&fp=edge#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Hoyo%20de%20Manzanares%20vless%20raw%2Freality%20179.255.176.26%3A20113
+vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@89.34.219.104:2098?flow=xtls-rprx-vision&security=reality&sni=www.hornbach.de&fp=firefox&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2089.34.219.104%3A2098
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20113?flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=betmenvpn.store&pbk=zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY&sid=fcfff30694e4a94b#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Hoyo%20de%20Manzanares%20vless%20raw%2Freality%20179.255.176.26%3A20113%20%232
+vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@89.34.219.104:2098?flow=xtls-rprx-vision&security=reality&sni=www.hornbach.de&fp=chrome&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab&type=raw#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2089.34.219.104%3A2098%20%232
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@84.38.177.178:6443?flow=xtls-rprx-vision&security=reality&sni=base.shelter-vpn.site&fp=firefox&pbk=no1buWo2tdiPBskMfYNJHHHTMtuSUC1jn2tpTGaZ7RE&sid=6fd3615f858c3e4c&type=raw#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2084.38.177.178%3A6443
