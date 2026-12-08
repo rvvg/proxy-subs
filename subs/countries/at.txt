@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 21:30 UTC, 2 proxies, best first
-vless://e56e03db-b61c-4a1c-8efa-fad534260c97@185.86.147.77:10091?flow=xtls-rprx-vision&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091
-vless://77b958fe-a83f-416d-97c6-0db330a0ce01@109.120.152.159:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=h6a3t9wk2p.kaspers.icu&fp=firefox&pbk=hfO1slbI_QXgd5X0k1yK2Ptmdb6p1TgkUEVq8VCQgD8#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20109.120.152.159%3A443
+# updated 2026-12-08 03:29 UTC, 5 proxies, best first
+vless://81307067-a97f-426b-a777-568bbd9204eb@zykaha44.nexprox.tech:443?encryption=none&type=xhttp&security=reality&sni=zykaha44.tuzvpn-proxy.tech&pbk=du8rQnA08ieINCkSMY7xOWmj4e-3-Ps1dyo7DDwtfHE&sid=bfad5e13b086dfc1&fp=chrome&path=%2Fb1c94211de&host=zykaha44.nexprox.tech&mode=auto#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Freality%20zykaha44.nexprox.tech%3A443
+vless://101fcea0-d221-494a-9d63-cd75c9474a85@189.74.115.13:443?flow=xtls-rprx-vision&security=reality&sni=api.donaupfad.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20189.74.115.13%3A443
+vless://6a54be24-0e4a-4f5d-868e-770485188fb4@api.mediaroshcha.cc:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=api.donaupfad.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20api.mediaroshcha.cc%3A443
+vless://81307067-a97f-426b-a777-568bbd9204eb@h2rgcc1p.nexprox.tech:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=h2rgcc1p.tuzvpn-proxy.tech&fp=firefox&pbk=du8rQnA08ieINCkSMY7xOWmj4e-3-Ps1dyo7DDwtfHE&sid=bfad5e13b086dfc1#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20h2rgcc1p.nexprox.tech%3A443
+vless://81307067-a97f-426b-a777-568bbd9204eb@84.38.188.96:443?flow=xtls-rprx-vision&security=reality&sni=h2rgcc1p.tuzvpn-proxy.tech&fp=firefox&pbk=du8rQnA08ieINCkSMY7xOWmj4e-3-Ps1dyo7DDwtfHE&sid=bfad5e13b086dfc1#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%2084.38.188.96%3A443

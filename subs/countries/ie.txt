@@ -1,0 +1,11 @@
+#profile-title: base64:RnJlZSBWUE4gSUU=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-08 03:29 UTC, 1 proxies, best first
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@5.157.30.3:8443?host=v6-95o.pages.dev&path=%2F&security=tls&sni=v6-95o.pages.dev&type=ws#%F0%9F%87%AE%F0%9F%87%AA%20IE%20Dublin%20vless%20ws%2Ftls%205.157.30.3%3A8443

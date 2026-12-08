@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVk4=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 21:30 UTC, 4 proxies, best first
-vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?fp=random&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&security=reality&sid=99676967e6867063&sni=www.cloudflare.com&type=tcp#%F0%9F%87%BB%F0%9F%87%B3%20VN%20Qu%E1%BA%ADn%20Ba%20vless%20raw%2Freality%20kir3.crackerbinam.org%3A56026
-vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?fp=firefox&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&security=reality&sid=99676967e6867063&sni=www.cloudflare.com&type=tcp&encryption=none#%F0%9F%87%BB%F0%9F%87%B3%20VN%20Qu%E1%BA%ADn%20Ba%20vless%20raw%2Freality%20kir3.crackerbinam.org%3A56026%20%232
-vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?fp=firefox&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&security=reality&sid=99676967e6867063&sni=www.cloudflare.com&spx=%2F&type=tcp#%F0%9F%87%BB%F0%9F%87%B3%20VN%20Qu%E1%BA%ADn%20Ba%20vless%20raw%2Freality%20kir3.crackerbinam.org%3A56026%20%233
-vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?fp=chrome&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&security=reality&sid=99676967e6867063&sni=www.cloudflare.com&spx=%2F&type=tcp#%F0%9F%87%BB%F0%9F%87%B3%20VN%20Qu%E1%BA%ADn%20Ba%20vless%20raw%2Freality%20kir3.crackerbinam.org%3A56026%20%234
+# updated 2026-12-08 03:29 UTC, 4 proxies, best first
+vless://e8c17624-b508-484c-8a7a-8053944a552b@165.99.131.210:39263?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ya.ru&fp=firefox&pbk=ym14IWr9-AWADmwzttdIiPGpOcIvTY-PTiYtnrhQHhk#%F0%9F%87%BB%F0%9F%87%B3%20VN%20Ho%20Chi%20Minh%20City%20vless%20raw%2Freality%20165.99.131.210%3A39263
+vless://e8c17624-b508-484c-8a7a-8053944a552b@165.99.131.210:8443?type=xhttp&security=reality&fp=firefox&pbk=ym14IWr9-AWADmwzttdIiPGpOcIvTY-PTiYtnrhQHhk&sni=ya.ru&path=%2F70bed4c58b1b&mode=auto#%F0%9F%87%BB%F0%9F%87%B3%20VN%20Ho%20Chi%20Minh%20City%20vless%20xhttp%2Freality%20165.99.131.210%3A8443
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?fp=firefox&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&security=reality&sid=99676967e6867063&sni=www.cloudflare.com&type=tcp&encryption=none#%F0%9F%87%BB%F0%9F%87%B3%20VN%20Qu%E1%BA%ADn%20Ba%20vless%20raw%2Freality%20kir3.crackerbinam.org%3A56026
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?fp=random&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&security=reality&sid=99676967e6867063&sni=www.cloudflare.com&type=tcp#%F0%9F%87%BB%F0%9F%87%B3%20VN%20Qu%E1%BA%ADn%20Ba%20vless%20raw%2Freality%20kir3.crackerbinam.org%3A56026%20%232

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDcgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEwLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,14 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-07 21:30 UTC, 4 proxies, best first
-hysteria2://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@141.98.164.131:443?sni=media.embrofree.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20141.98.164.131%3A443
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=s3.plumstatic.com#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=s3.plumstatic.com&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443%20%232
+# updated 2026-12-08 03:29 UTC, 10 proxies, best first
+vless://473dd567-eccc-45c3-8b62-6f3b35bc9840@31.187.73.251:443?flow=xtls-rprx-vision&security=reality&sni=api-stage.nova.nvidia.com&fp=firefox&pbk=t2BtpYZBzR6RPvpq52ywDOvf8f3z0xtJKnS3s5pYCTo&sid=da00&encryption=none&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20vless%20raw%2Freality%2031.187.73.251%3A443
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@131.123.13.211:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&sid=fd68f2d46eb72c06&sni=fi-sn.shelter-vpn.site#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20131.123.13.211%3A443
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@fi-sn.shelter-vpn.site:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fi-sn.shelter-vpn.site&pbk=g8gZlezEPpy5N3ea8Dp8eYqOjqNrlYbMMltuevOMLSk&sid=fd68f2d46eb72c06&fp=firefox#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20fi-sn.shelter-vpn.site%3A443
+vless://87d52d1d-8d0c-431b-9f48-822752d0c5a5@216.173.71.152:8445?type=xhttp&security=reality&fp=firefox&pbk=PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8&sid=0123456789abcdef&sni=gartner.com&mode=auto&encryption=none#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20216.173.71.152%3A8445
 vless://551e21ed-4d28-4482-bbf6-dae134b9abbf@177.3.211.16:7443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=twitch.tv&fp=firefox&pbk=kzhPwgKmXTIwn9kd3tMnqYnfUAVGmybuXgkRFktcrjE&sid=2eed55aa231b90bd#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20177.3.211.16%3A7443
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=s3.plumstatic.com&fp=chrome#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=s3.plumstatic.com#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20ws%2Ftls%20s3.plumstatic.com%3A443%20%232
+hysteria2://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@141.98.164.131:443?sni=media.embrofree.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20141.98.164.131%3A443
+hysteria2://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@141.98.164.138:443?sni=media.embrofree.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20141.98.164.138%3A443
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?type=xhttp&security=tls&fp=firefox&sni=96c7d0b7.ferrin.uk&path=/lv&mode=stream-one&extra=#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Ftls%20api.ferrin.uk%3A443
