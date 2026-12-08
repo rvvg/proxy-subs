@@ -1,0 +1,11 @@
+#profile-title: base64:RnJlZSBWUE4gUlM=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMTU6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-08 15:31 UTC, 1 proxies, best first
+vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@news.cityguide.site:443?alpn=http%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=news.cityguide.site&type=tcp#%F0%9F%87%B7%F0%9F%87%B8%20RS%20Belgrade%20vless%20raw%2Ftls%20news.cityguide.site%3A443

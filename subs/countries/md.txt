@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTUQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMTU6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-08 09:31 UTC, 4 proxies, best first
-vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?encryption=none&extra=%7B%22xmux%22%3A%20%7B%22cMaxReuseTimes%22%3A%200%2C%20%22maxConcurrency%22%3A%200%2C%20%22maxConnections%22%3A%202%2C%20%22hKeepAlivePeriod%22%3A%200%2C%20%22hMaxRequestTimes%22%3A%200%2C%20%22hMaxReusableSecs%22%3A%20%221800-3000%22%7D%2C%20%22scMaxEachPostBytes%22%3A%20%22300000-400000%22%2C%20%22scMinPostsIntervalMs%22%3A%20%2220-50%22%7D&fp=firefox&host=jitsi.cfdatasync.ru&mode=packet-up&path=%2Fxmpp-websocket%2F&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&security=reality&sid=84049cca0dcba66b&sni=jitsi.cfdatasync.ru&type=xhttp#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20xhttp%2Freality%2083.141.79.213%3A443
-vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?encryption=none&security=reality&sni=jitsi.cfdatasync.ru&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&sid=84049cca0dcba66b&fp=chrome&type=xhttp&path=/xmpp-websocket/&host=jitsi.cfdatasync.ru&mode=packet-up#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20xhttp%2Freality%2083.141.79.213%3A443%20%232
+# updated 2026-12-08 15:31 UTC, 4 proxies, best first
+vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?encryption=none&security=reality&sni=jitsi.cfdatasync.ru&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&sid=84049cca0dcba66b&fp=chrome&type=xhttp&path=/xmpp-websocket/&host=jitsi.cfdatasync.ru&mode=packet-up#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20xhttp%2Freality%2083.141.79.213%3A443
+vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?encryption=none&extra=%7B%22xmux%22%3A%20%7B%22cMaxReuseTimes%22%3A%200%2C%20%22maxConcurrency%22%3A%200%2C%20%22maxConnections%22%3A%202%2C%20%22hKeepAlivePeriod%22%3A%200%2C%20%22hMaxRequestTimes%22%3A%200%2C%20%22hMaxReusableSecs%22%3A%20%221800-3000%22%7D%2C%20%22scMaxEachPostBytes%22%3A%20%22300000-400000%22%2C%20%22scMinPostsIntervalMs%22%3A%20%2220-50%22%7D&fp=firefox&host=jitsi.cfdatasync.ru&mode=packet-up&path=%2Fxmpp-websocket%2F&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&security=reality&sid=84049cca0dcba66b&sni=jitsi.cfdatasync.ru&type=xhttp#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20xhttp%2Freality%2083.141.79.213%3A443%20%232
 vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?mode=packet-up&path=%2Fxmpp-websocket%2F&security=reality&encryption=none&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&host=jitsi.cfdatasync.ru&fp=safari&type=xhttp&sni=jitsi.cfdatasync.ru&sid=84049cca0dcba66b#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20xhttp%2Freality%2083.141.79.213%3A443%20%233
 vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?encryption=none&security=reality&sni=jitsi.cfdatasync.ru&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&sid=84049cca0dcba66b&fp=firefox&type=xhttp&path=/xmpp-websocket/&host=jitsi.cfdatasync.ru&mode=packet-up#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20xhttp%2Freality%2083.141.79.213%3A443%20%234

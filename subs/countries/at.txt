@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMTU6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-08 09:31 UTC, 4 proxies, best first
-vless://81307067-a97f-426b-a777-568bbd9204eb@84.38.188.96:443?flow=xtls-rprx-vision&security=reality&sni=h2rgcc1p.tuzvpn-proxy.tech&fp=firefox&pbk=du8rQnA08ieINCkSMY7xOWmj4e-3-Ps1dyo7DDwtfHE&sid=bfad5e13b086dfc1&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%2084.38.188.96%3A443
+# updated 2026-12-08 15:31 UTC, 3 proxies, best first
 vless://81307067-a97f-426b-a777-568bbd9204eb@h2rgcc1p.nexprox.tech:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=h2rgcc1p.tuzvpn-proxy.tech&fp=firefox&pbk=du8rQnA08ieINCkSMY7xOWmj4e-3-Ps1dyo7DDwtfHE&sid=bfad5e13b086dfc1#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20h2rgcc1p.nexprox.tech%3A443
-vless://81307067-a97f-426b-a777-568bbd9204eb@109.107.189.209:443?flow=xtls-rprx-vision&security=reality&sni=h2rgcc1p.tuzvpn-proxy.tech&fp=firefox&pbk=du8rQnA08ieINCkSMY7xOWmj4e-3-Ps1dyo7DDwtfHE&sid=bfad5e13b086dfc1#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20109.107.189.209%3A443
-vless://81307067-a97f-426b-a777-568bbd9204eb@zykaha44.nexprox.tech:443?type=xhttp&security=reality&fp=chrome&pbk=du8rQnA08ieINCkSMY7xOWmj4e-3-Ps1dyo7DDwtfHE&sid=bfad5e13b086dfc1&sni=zykaha44.tuzvpn-proxy.tech&path=%2Fb1c94211de&host=zykaha44.nexprox.tech&mode=auto#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Freality%20zykaha44.nexprox.tech%3A443
+vless://81307067-a97f-426b-a777-568bbd9204eb@zykaha44.nexprox.tech:443?type=xhttp&security=reality&fp=chrome&pbk=du8rQnA08ieINCkSMY7xOWmj4e-3-Ps1dyo7DDwtfHE&sid=bfad5e13b086dfc1&sni=zykaha44.tuzvpn-proxy.tech&path=/b1c94211de&host=zykaha44.nexprox.tech&mode=auto#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Freality%20zykaha44.nexprox.tech%3A443
+vless://81307067-a97f-426b-a777-568bbd9204eb@84.38.188.96:443?flow=xtls-rprx-vision&security=reality&sni=h2rgcc1p.tuzvpn-proxy.tech&fp=firefox&pbk=du8rQnA08ieINCkSMY7xOWmj4e-3-Ps1dyo7DDwtfHE&sid=bfad5e13b086dfc1#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%2084.38.188.96%3A443

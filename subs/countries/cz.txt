@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDggMTU6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-08 09:31 UTC, 4 proxies, best first
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@ams.shelter-vpn.site:2083?flow=xtls-rprx-vision&security=reality&sni=ams.shelter-vpn.site&pbk=y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg&sid=19e7c4a5b3d2f841&fp=firefox&type=raw#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20ams.shelter-vpn.site%3A2083
-vless://d5b9b669-40f8-4cbb-9920-073e63301391@177.1.189.70:2083?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg&sid=19e7c4a5b3d2f841&sni=ams.shelter-vpn.site#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20177.1.189.70%3A2083
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@13.143.234.26:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=cdnjs.com&fp=qq&pbk=Q42RRmSmyw9-VktqWUZnXCPZIPwKTsc1pa3--AhxVA8#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%2013.143.234.26%3A443
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@cz1.baterium.space:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=cdnjs.com&fp=qq&pbk=Q42RRmSmyw9-VktqWUZnXCPZIPwKTsc1pa3--AhxVA8&spx=%2F#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20cz1.baterium.space%3A443
+# updated 2026-12-08 15:31 UTC, 1 proxies, best first
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@cz1.baterium.space:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=Q42RRmSmyw9-VktqWUZnXCPZIPwKTsc1pa3--AhxVA8&security=reality&sni=cdnjs.com&type=tcp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20cz1.baterium.space%3A443
