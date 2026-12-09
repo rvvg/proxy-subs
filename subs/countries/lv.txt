@@ -1,0 +1,15 @@
+#profile-title: base64:RnJlZSBWUE4gTFY=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDM6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-09 03:28 UTC, 5 proxies, best first
+vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9448?encryption=none&type=grpc&security=reality&serviceName=sxlv9448&sni=dzen.ru&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&sid=7062de7476118c96#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20grpc%2Freality%20212.193.162.88%3A9448
+vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9448?encryption=none&fp=firefox&mode=gun&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&security=reality&serviceName=sxlv9448&sid=7062de7476118c96&sni=dzen.ru&spx=%2F&type=grpc#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20grpc%2Freality%20212.193.162.88%3A9448%20%232
+vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9449?encryption=none&type=xhttp&security=reality&path=%2Fapi%2Fv3%2Flv&host=212.193.162.88&mode=auto&sni=dzen.ru&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&sid=7062de7476118c96&spx=%2F#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20212.193.162.88%3A9449
+vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9449?type=xhttp&security=reality&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&sid=7062de7476118c96&sni=dzen.ru&path=%2Fapi%2Fv3%2Flv&mode=auto#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20212.193.162.88%3A9449%20%232
+vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9447?flow=xtls-rprx-vision&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&security=reality&sid=7062de7476118c96&sni=dzen.ru&spx=%2F&type=raw#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20212.193.162.88%3A9447
