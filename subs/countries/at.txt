@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDM6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 03:28 UTC, 4 proxies, best first
+# updated 2026-12-09 09:31 UTC, 4 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@leviko-at4270.shopingggg.ir:19999#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20ss%20leviko-at4270.shopingggg.ir%3A19999
-vless://148eebca-7210-4195-890d-a48a0a8f35b6@api.mediaroshcha.cc:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=api.donaupfad.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20api.mediaroshcha.cc%3A443
-vless://70f1f8b3-ccb0-4b6f-a4b0-74ef7d96bcf7@67.159.17.146:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=download.cdek-network.org&fp=firefox&pbk=Fm3jL0oxq13HOds3WK2gQs_lpvvVsQGuLpjWhB4Y1FM&sid=46f4c4d300cc2a87&type=tcp&headerType=none#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%2067.159.17.146%3A443
-vless://d13c3e3f-52e9-4179-8605-f059cf3d16b1@ru3.a-or-a.com:443?encryption=none&flow=xtls-rprx-vision-udp443&fp=firefox&pbk=87OXhEzIfAHG6lDVTcD6mF1kkKuwltHXZ2J7vXLAHyk&security=reality&sid=679677d1d0b3c632&sni=ru3.a-or-a.com&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20ru3.a-or-a.com%3A443
+vless://e31b930a-6d13-44aa-8694-4402cdd8c060@aus21.enterquality.online:2443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=aus21.enterquality.online&type=raw#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Ftls%20aus21.enterquality.online%3A2443
+vless://ae9dc139-1208-4c31-a029-855f4c0ed296@2rt9-at.cdnpro.online:8443?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xmux%22%3A%20%7B%22cMaxLifetimeMs%22%3A%200%2C%20%22maxConnections%22%3A%20%221%22%2C%20%22hKeepAlivePeriod%22%3A%2015%2C%20%22hMaxRequestTimes%22%3A%20%22600-900%22%2C%20%22hMaxReusableSecs%22%3A%20%221800-3600%22%7D%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22scMaxBufferedPosts%22%3A%20100%2C%20%22scMaxEachPostBytes%22%3A%201000000%2C%20%22scMinPostsIntervalMs%22%3A%200%2C%20%22scStreamUpServerSecs%22%3A%20%2230-90%22%7D&fp=ios&mode=auto&path=%2Fapi%2Fupdate&security=tls&sni=2rt9-at.cdnpro.online&type=xhttp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Ftls%202rt9-at.cdnpro.online%3A8443
+vless://ae9dc139-1208-4c31-a029-855f4c0ed296@93.188.187.70:8443?security=tls&sni=2rt9-at.cdnpro.online&alpn=h2%2Chttp%2F1.1&fp=ios&type=xhttp&path=%2Fapi%2Fupdate&mode=auto#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20xhttp%2Ftls%2093.188.187.70%3A8443

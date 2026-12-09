@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDM6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEwLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEwLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,14 +7,14 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 03:28 UTC, 10 proxies, best first
-hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-01.theunknows.com:444?alpn=h3&fp=chrome&sni=tr-bur-01.theunknows.com#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%20tr-bur-01.theunknows.com%3A444
-vless://a8dffcbf-d83e-4711-8694-3a865c39704f@185.255.94.2:8449?type=grpc&security=reality&encryption=none&sni=www.apple.com&fp=firefox&pbk=QoPrP2BnGABXGo6bYKGsjxY4E_790xIqH3X00BsI7w4&sid=e32546748a3c3970&serviceName=s55ba7ee8&mode=gun#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20grpc%2Freality%20185.255.94.2%3A8449
-hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@185.255.94.2:444?sni=tr-bur-01.theunknows.com&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%20185.255.94.2%3A444
+# updated 2026-12-09 09:31 UTC, 10 proxies, best first
+vless://a8dffcbf-d83e-4711-8694-3a865c39704f@89.45.45.159:8449?security=reality&sni=www.apple.com&fp=firefox&pbk=KdVJiUjB1D1URBgDRmvKWhu19JyZn-UYI_mdVJ5r5Uo&sid=463a784d2485cfe0&type=grpc&serviceName=s742c1d0b&mode=gun#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20grpc%2Freality%2089.45.45.159%3A8449
+hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-02.theunknows.com:444?sni=tr-bur-02.theunknows.com&fp=chrome#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%20tr-bur-02.theunknows.com%3A444
 hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@89.45.45.159:444?sni=tr-bur-02.theunknows.com&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%2089.45.45.159%3A444
-vless://a8dffcbf-d83e-4711-8694-3a865c39704f@89.45.45.159:8449?type=grpc&security=reality&encryption=none&sni=www.apple.com&fp=firefox&pbk=KdVJiUjB1D1URBgDRmvKWhu19JyZn-UYI_mdVJ5r5Uo&sid=463a784d2485cfe0&serviceName=s742c1d0b&mode=gun#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20grpc%2Freality%2089.45.45.159%3A8449
-hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-02.theunknows.com:444?alpn=h3&fp=chrome&sni=tr-bur-02.theunknows.com#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%20tr-bur-02.theunknows.com%3A444
-vless://2807bbe1-112e-4af2-b35b-772b9ab43d61@tr.trapxan.ir:2087?type=raw&security=tls&fp=firefox&sni=tr.trapxan.ir#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Ftls%20tr.trapxan.ir%3A2087
-vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@45.141.76.7:9443?type=raw&security=reality&flow=xtls-rprx-vision&sni=tde1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2045.141.76.7%3A9443
-vless://2807bbe1-112e-4af2-b35b-772b9ab43d61@206.1.103.247:2087?type=tcp&security=tls&encryption=none&sni=tr.trapxan.ir&fp=firefox&alpn=h2%2Ch3%2Chttp%2F1.1#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Ftls%20206.1.103.247%3A2087
-vless://2807bbe1-112e-4af2-b35b-772b9ab43d61@104.16.6.70:2053?encryption=none&security=tls&sni=tr.trapxan.ir&fp=chrome&alpn=h2%2Chttp%2F1.1%2Ch3&type=ws&host=tr.trapxan.ir&path=%2FTelegram---BaleNet---BaleNet---BaleNet---BaleNet#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20ws%2Ftls%20104.16.6.70%3A2053
+hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-01.theunknows.com:444?sni=tr-bur-01.theunknows.com&fp=chrome#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%20tr-bur-01.theunknows.com%3A444
+hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@185.255.94.2:444?sni=tr-bur-01.theunknows.com&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%20185.255.94.2%3A444
+vless://8e28a23c-3fab-42a7-9929-bef6b44565e0@13.143.254.117:8445?fp=chrome&pbk=whxIDBa2rUSXNRt4-4QDFRrek94i9z3nSe9wHXinfzY&security=reality&sid=3f8ad1&sni=www.sony.co.cr&spx=%2Ff83323810ecbeb8&support-x25519mlkem768=true&type=raw#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Ankara%20vless%20raw%2Freality%2013.143.254.117%3A8445
+vless://a8dffcbf-d83e-4711-8694-3a865c39704f@185.255.94.2:8448?type=xhttp&security=reality&fp=firefox&pbk=QoPrP2BnGABXGo6bYKGsjxY4E_790xIqH3X00BsI7w4&sid=e32546748a3c3970&sni=www.apple.com&path=/static/app/v3&mode=stream-one#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20xhttp%2Freality%20185.255.94.2%3A8448
+vless://d3f69409-2298-4d9f-adf1-c90812f0bffa@b2f3fet.tr2.safetunn.shop:443?encryption=none&security=reality&sni=b2f3fet.tr2.safetunn.shop&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&fp=firefox&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20b2f3fet.tr2.safetunn.shop%3A443
+vless://a8dffcbf-d83e-4711-8694-3a865c39704f@89.45.45.159:8448?type=xhttp&security=reality&fp=firefox&pbk=mIZMrE0_Fahhsi4NST4rR6MtCJV2m_0nenSjvDyHORc&sid=395b24678c59e4fc&sni=www.apple.com&path=/static/app/v3&mode=stream-one#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20xhttp%2Freality%2089.45.45.159%3A8448
+vless://4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18@[2a06:98c1:3120::7]:443?security=tls&type=ws&host=direct-turkey.gamecenter-apple.info&path=%2F2PDrNF7CCXQrRUSXflJ1Mw3l&sni=direct-turkey.gamecenter-apple.info&alpn=http%2F1.1&fp=hellochrome_120&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22merge%22%2C%20%22settings%22%3A%20%7B%22times%22%3A%20100%2C%20%22delayMs%22%3A%2030%2C%20%22maxBytes%22%3A%2016384%7D%7D%5D%7D&dialMode=oob.0#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20ws%2Ftls%20%5B2a06%3A98c1%3A3120%3A%3A7%5D%3A443

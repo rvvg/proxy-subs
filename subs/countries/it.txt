@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDM6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDkuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,13 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 03:28 UTC, 9 proxies, best first
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.99%3A19999
+# updated 2026-12-09 09:31 UTC, 5 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.63%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.99%3A19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.45%3A19999
-vless://385773c5-dcda-436f-a271-7226ec6da178@172.213.240.54:443?security=reality&encryption=none&pbk=NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com&sid=8d068b86dc62227f#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20raw%2Freality%20172.213.240.54%3A443
-vless://385773c5-dcda-436f-a271-7226ec6da178@68.210.98.140:443?path=%2Fit2%2Fapi%2Fstream&security=tls&encryption=none&insecure=0&host=wellness-studies-p74b.austriaeast.cloudapp.azure.com&fp=chrome&type=ws&allowInsecure=0&sni=wellness-studies-p74b.austriaeast.cloudapp.azure.com#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20ws%2Ftls%2068.210.98.140%3A443
-vless://385773c5-dcda-436f-a271-7226ec6da178@health-course-hub-b5cef4aphyf0bcdn.z02.azurefd.net:443?path=%2Fit2%2Fapi%2Fstream&security=tls&encryption=none&insecure=0&host=health-course-hub-b5cef4aphyf0bcdn.z02.azurefd.net&fp=chrome&type=ws&allowInsecure=0&sni=health-course-hub-b5cef4aphyf0bcdn.z02.azurefd.net#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20ws%2Ftls%20health-course-hub-b5cef4aphyf0bcdn.z02.azurefd.net%3A443
-vless://8fb02214-05dc-447a-8fa2-5d8285d09024@credit.last-man-app.tokenized.name:7104?encryption=mlkem768x25519plus.native.0rtt.lXMpLI-LCCQcAwGmEUL-XsrmINXrvu3QRABFcwGQzSk&headerType=http&host=amp-api-edge.apps.apple.com&path=%2F&security=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B9%20IT%20vless%20raw%2Fnone%2Benc%20credit.last-man-app.tokenized.name%3A7104
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-it0888.shopingggg.ir:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20leviko-it0888.shopingggg.ir%3A19999
 vless://ace100cb-9a4b-4412-ae3c-92de6d3362ff@104.105.78.166:63409?flow=xtls-rprx-vision&fp=firefox&pbk=U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU&security=reality&sid=1f2519bb96e5589c&sni=www.cloudflare.com&encryption=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20raw%2Freality%20104.105.78.166%3A63409
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-it0888.shopingggg.ir:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20leviko-it0888.shopingggg.ir%3A19999

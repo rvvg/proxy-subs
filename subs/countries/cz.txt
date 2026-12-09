@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDM6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 03:28 UTC, 2 proxies, best first
-vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@cz1.baterium.space:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=Q42RRmSmyw9-VktqWUZnXCPZIPwKTsc1pa3--AhxVA8&security=reality&sni=cdnjs.com&type=tcp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20cz1.baterium.space%3A443
-vless://70f1f8b3-ccb0-4b6f-a4b0-74ef7d96bcf7@67.159.18.103:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=origin.sonyabibboop.com&fp=firefox&pbk=-DL3dMy8tVI6uheqtPCeSX5fLqdyYlLLuhJLbueapUs&sid=0406f33fd0cd9169&type=tcp&headerType=none#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%2067.159.18.103%3A443
+# updated 2026-12-09 09:31 UTC, 4 proxies, best first
+vless://5788c099-b46c-470b-b984-11a31a67ac64@cheh.mtmajestic.space:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=aHFq0S4UJBSUr5it5_mw4JN4sPG6lnHjdYXsWJVVdXk&security=reality&sni=cheh.mtmajestic.space&type=tcp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20cheh.mtmajestic.space%3A443
+vless://d4f09c83-3391-46d8-ab66-0005937cf9c7@docs.mossgate-assets.com:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=eTToSsL9lcblBhremRzECO3hxNt1Hn5NrFnWjhax520&security=reality&sid=d447273a3210d43c&sni=docs.mossgate-assets.com&type=tcp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20docs.mossgate-assets.com%3A443
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@cz1.baterium.space:443?encryption=none&flow=xtls-rprx-vision&fp=qq&headerType=none&pbk=Q42RRmSmyw9-VktqWUZnXCPZIPwKTsc1pa3--AhxVA8&security=reality&sni=cdnjs.com&spx=%2F&type=tcp#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20cz1.baterium.space%3A443
+vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@13.143.234.26:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=qq&pbk=Q42RRmSmyw9-VktqWUZnXCPZIPwKTsc1pa3--AhxVA8&sni=cdnjs.com#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%2013.143.234.26%3A443

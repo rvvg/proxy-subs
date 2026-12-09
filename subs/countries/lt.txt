@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDM6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,12 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 03:28 UTC, 8 proxies, best first
-vless://252d0866-314c-41f9-8d3c-c5382b6b94e2@159.194.237.209:443?encryption=none&extra=%7B%22headers%22%3A%20%7B%7D%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%7D&fp=chrome&mode=auto&path=%2F&pbk=iQHZ8P9dGQ9hEkXJ2HSpKFYi-i8Lr8hIjjNYibFy3Bw&security=reality&sid=ca0a73805e72d57f&sni=ap.recoappl.site&type=xhttp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%20159.194.237.209%3A443
-vless://d4f09c83-3391-46d8-ab66-0005937cf9c7@185.5.54.202:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=wiki.mossgate-assets.com&fp=firefox&pbk=eTToSsL9lcblBhremRzECO3hxNt1Hn5NrFnWjhax520&sid=10187b196b4cc9b3#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20185.5.54.202%3A443
-vless://d4f09c83-3391-46d8-ab66-0005937cf9c7@wiki.mossgate-assets.com:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=eTToSsL9lcblBhremRzECO3hxNt1Hn5NrFnWjhax520&security=reality&sid=10187b196b4cc9b3&sni=wiki.mossgate-assets.com&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20wiki.mossgate-assets.com%3A443
-vless://252d0866-314c-41f9-8d3c-c5382b6b94e2@159.194.237.209:443?type=xhttp&security=reality&fp=firefox&pbk=iQHZ8P9dGQ9hEkXJ2HSpKFYi-i8Lr8hIjjNYibFy3Bw&sid=ca0a73805e72d57f&sni=ap.recoappl.site&mode=auto#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%20159.194.237.209%3A443%20%232
-vless://0605fed5-ce33-0067-9a93-2c72347cb649@135.106.168.125:443?security=tls&sni=edge07.nerpvpn.net&alpn=h2&type=grpc&serviceName=nerp-bridge&mode=gun&fp=firefox#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20grpc%2Ftls%20135.106.168.125%3A443
-vless://0605fed5-ce33-0067-9a93-2c72347cb649@135.106.168.125:443?security=tls&sni=edge07.nerpvpn.net&alpn=h2&type=grpc&serviceName=nerp-bridge&mode=gun&fp=chrome#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20grpc%2Ftls%20135.106.168.125%3A443%20%232
-vless://0605fed5-ce33-0067-9a93-2c72347cb649@178.72.144.169:8443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=store.steampowered.com&fp=firefox&pbk=Q_kP5fLcF_gHae9aI2xR_4RY_83uKsjsIDYrvr8obTI&sid=fe640a786dbb5a80#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20178.72.144.169%3A8443
-vless://0605fed5-ce33-0067-9a93-2c72347cb649@135.106.168.125:443?security=tls&sni=edge07.nerpvpn.net&alpn=h2&type=grpc&serviceName=nerp-bridge&mode=gun&fp=ios#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20grpc%2Ftls%20135.106.168.125%3A443%20%233
+# updated 2026-12-09 09:31 UTC, 2 proxies, best first
+vless://00c68fd3-1cb9-49f6-9804-e729e53a52ee@9eef1ft.lt6.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=9eef1ft.lt6.hopnode.icu&pbk=IIelZMS1p0xdUta52SP3oIscB9Q3rdAoVmbtLauLH1E&sid=d5b1487c3e968ea6&fp=firefox&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%209eef1ft.lt6.hopnode.icu%3A443
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2045.15.179.54%3A443
