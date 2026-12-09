@@ -1,0 +1,12 @@
+#profile-title: base64:RnJlZSBWUE4g0JDRhNGA0LjQutCw
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMjE6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-09 21:29 UTC, 2 proxies, best first
+vless://ea3c32ff-8f23-4cde-b6ff-beed320fba82@45.88.182.198:14443?encryption=none&fp=firefox&mode=multi&pbk=nxEGSPxFS7ep8CnWvRkiQMC5Q0ja60WHNDzEePqe0w4&security=reality&serviceName=cas-za&sid=381520fd&sni=editorial.riverbend-archive.fyi&type=grpc#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Johannesburg%20vless%20grpc%2Freality%2045.88.182.198%3A14443
+vless://ea3c32ff-8f23-4cde-b6ff-beed320fba82@185.12.127.228:13443?security=reality&sni=press.stonebridge-atelier.vip&pbk=2zSEmBB_OPLYs7s-c28sEjx7mjEZLqxKDGFhPK9RvG8&sid=e427eae4&type=grpc&serviceName=cas-za&mode=multi&fp=edge&encryption=none#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Cape%20Town%20vless%20grpc%2Freality%20185.12.127.228%3A13443

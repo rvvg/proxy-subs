@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMjE6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 15:32 UTC, 4 proxies, best first
-hysteria2://f0c92f6b-7531-4d30-9af5-a663a4936ee9@185.236.22.181:443?sni=media.embrofree.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20185.236.22.181%3A443
+# updated 2026-12-09 21:29 UTC, 3 proxies, best first
 vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9448?encryption=none&fp=firefox&mode=gun&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&security=reality&serviceName=sxlv9448&sid=7062de7476118c96&sni=dzen.ru&spx=%2F&type=grpc#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20grpc%2Freality%20212.193.162.88%3A9448
+hysteria2://f0c92f6b-7531-4d30-9af5-a663a4936ee9@185.236.22.181:443?sni=media.embrofree.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20185.236.22.181%3A443
 vless://5900dd04-09b0-418f-ac45-1908ea4b7a49@177.3.211.16:7443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=twitch.tv&fp=firefox&pbk=kzhPwgKmXTIwn9kd3tMnqYnfUAVGmybuXgkRFktcrjE&sid=2eed55aa231b90bd#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20177.3.211.16%3A7443
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.7.2:443?mode=stream-one&path=/lv&security=tls&alpn=h2&encryption=none&extra=%7B%22xmux%22:%7B%22hMaxReusableSecs%22:%221140-1260%22,%22maxConnections%22:3%7D%7D&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Ftls%20196.240.7.2%3A443

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gU0U=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMjE6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,10 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 15:32 UTC, 5 proxies, best first
-vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:8449?fp=chrome&mode=gun&pbk=_nWd7-fiMCQIkexIV9jWzi0bx43uNLcGH_oOVV5N5BI&security=reality&serviceName=s04dbffe7&sid=6b8336509ed43442&sni=ok.ru&type=grpc#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20grpc%2Freality%20109.122.201.190%3A8449
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206WEhiUkIxdU05L3Z0cTZpUGJyYTVZZks4U3V6WnR2T2RmeUpzWXR5Q2crUT06MGl2NGo3RWRQeTgwRVBETlRIMXBoSEVyN25GR0EzQ2l1dzJkaTErRlVSdz0@credit.last-man-app.tokenized.name:21651#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20ss%20credit.last-man-app.tokenized.name%3A21651
-vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:8448?encryption=none&type=xhttp&security=reality&path=%2Fstatic%2Fapp%2Fv3&host=109.122.201.190&mode=stream-one&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&sni=ok.ru&fp=firefox&pbk=_nWd7-fiMCQIkexIV9jWzi0bx43uNLcGH_oOVV5N5BI&sid=6b8336509ed43442#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20xhttp%2Freality%20109.122.201.190%3A8448
+# updated 2026-12-09 21:29 UTC, 6 proxies, best first
+vless://d15522ca-4673-47a8-8b05-fdbb00cc2ab1@samtalsrum.mooo.com:443?type=raw&security=reality&pbk=W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc&sid=&sni=samtalsrum.mooo.com&fp=firefox&flow=xtls-rprx-vision#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20samtalsrum.mooo.com%3A443
+vless://d15522ca-4673-47a8-8b05-fdbb00cc2ab1@136.148.219.215:443?flow=xtls-rprx-vision&security=reality&sni=samtalsrum.mooo.com&fp=firefox&pbk=W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc&encryption=none&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20136.148.219.215%3A443
 vless://8fb02214-05dc-447a-8fa2-5d8285d09024@credit.last-man-app.tokenized.name:7101?security=&encryption=mlkem768x25519plus.native.0rtt.xon_HRYE5H1Ix_TJ5puDVCPB-JSZl213rbvoQSUYnEA&host=amp-api-edge.apps.apple.com&headerType=http&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Fnone%2Benc%20credit.last-man-app.tokenized.name%3A7101
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206WEhiUkIxdU05L3Z0cTZpUGJyYTVZZks4U3V6WnR2T2RmeUpzWXR5Q2crUT06MGl2NGo3RWRQeTgwRVBETlRIMXBoSEVyN25GR0EzQ2l1dzJkaTErRlVSdz0@credit.last-man-app.tokenized.name:21651#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20ss%20credit.last-man-app.tokenized.name%3A21651
 vless://8fb02214-05dc-447a-8fa2-5d8285d09024@credit.last-man-app.tokenized.name:8101?security=reality&encryption=mlkem768x25519plus.random.0rtt.ul03zbJcA6UMVtsdb6Hj83HwknAVZWFjl0wMOC_c9GY&pbk=_GBzVARYlZjTHRR2lgu_BpH1_5ZQjCdoz2c19usD9GI&headerType=none&fp=chrome&spx=/88e19a42154e6a8&type=tcp&sni=sribsrch.ecom.samsung.com&sid=1967563518ccdbb9#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%2Benc%20credit.last-man-app.tokenized.name%3A8101
+vless://3d20f6cb-a995-4655-8590-8fd122f69b20@rigainsweden.stopurban.ru:65447?flow=xtls-rprx-vision&fp=firefox&pbk=3PQgsVYMWisVVfYMOvaZXdWH9VaTM8Up05ZhD_Gcdzs&security=reality&sid=6fbb7889d79d0359&sni=rigainsweden.stopurban.ru&spx=%2F157a4638d4c5c94&support-x25519mlkem768=true&type=raw#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20rigainsweden.stopurban.ru%3A65447
