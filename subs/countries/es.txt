@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRVM=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,12 +7,11 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 09:31 UTC, 8 proxies, best first
-vless://4b4c75c8-d676-5215-e937-512446a5638b@172.67.207.3:2087?type=xhttp&security=tls&fp=chrome&sni=demsnp.welnax.ir&path=/945746c7d0&host=demsnp.welnax.ir#%F0%9F%87%AA%F0%9F%87%B8%20ES%20San%20Sebastian%20de%20los%20Reyes%20vless%20xhttp%2Ftls%20172.67.207.3%3A2087
-vless://cf333cda-0935-5b11-3b59-2617f7f59afd@demsnp.welnax.ir:2087?type=xhttp&security=tls&path=/945746c7d0&sni=demsnp.welnax.ir&fp=chrome#%F0%9F%87%AA%F0%9F%87%B8%20ES%20San%20Sebastian%20de%20los%20Reyes%20vless%20xhttp%2Ftls%20demsnp.welnax.ir%3A2087
-vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@b.webcraft-lab.org:9447?security=reality&type=raw&path=&host=b.webcraft-lab.org&sni=b.webcraft-lab.org&fp=firefox&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Hoyo%20de%20Manzanares%20vless%20raw%2Freality%20b.webcraft-lab.org%3A9447
-vless://4b4c75c8-d676-5215-e937-512446a5638b@104.21.50.146:2087?security=tls&sni=demsnp.welnax.ir&type=xhttp&host=demsnp.welnax.ir&path=%2F945746c7d0&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AA%F0%9F%87%B8%20ES%20San%20Sebastian%20de%20los%20Reyes%20vless%20xhttp%2Ftls%20104.21.50.146%3A2087
-vless://cf333cda-0935-5b11-3b59-2617f7f59afd@104.21.50.146:2087?security=tls&sni=demsnp.welnax.ir&type=xhttp&host=demsnp.welnax.ir&path=%2F945746c7d0&fp=chrome&alpn=h2%2Chttp%2F1.1&allowInsecure=0#%F0%9F%87%AA%F0%9F%87%B8%20ES%20San%20Sebastian%20de%20los%20Reyes%20vless%20xhttp%2Ftls%20104.21.50.146%3A2087%20%232
+# updated 2026-12-09 15:32 UTC, 7 proxies, best first
 vless://e12d6313-f094-484d-9bb7-7d232cc2eea3@45.151.182.38:39812?encryption=none&security=reality&sni=es2.jetstoreapp.ru&fp=firefox&pbk=xHRSLbpAoxGuWocwmQS1UDl2QygQhffqJX-oyATKiwo&sid=630fc204d6e622b3&type=grpc&authority=&serviceName=3782f2ee24a9&mode=gun#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20grpc%2Freality%2045.151.182.38%3A39812
-vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@89.34.219.104:2098?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.hornbach.de&fp=chrome&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2089.34.219.104%3A2098
-vless://f2075382-3d59-4f91-8e39-4f4b182a59f1@91.210.168.241:443?encryption=none&flow=xtls-rprx-vision&pbk=rIdNHXmSPNmJTmtQnY5TwaQL2IcJgqD5z-VSWTDFBHo&security=reality&sid=ba72496a1e23e1bc&sni=ru1.rupanel.top&type=tcp&fp=ios#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2091.210.168.241%3A443
+vless://c0e61190-d8be-49e5-ac13-d8b321110774@83.147.242.230:443?flow=xtls-rprx-vision&security=reality&sni=h8wfq9h89fqwhq8wf9.datahubfiles.com&fp=firefox&pbk=mg2URd06-rc-sNNFMNjJDtihZS8mKWMkEjvBsIw_1hA&sid=496ec87bcb686a66&type=raw#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2083.147.242.230%3A443
+vless://cf333cda-0935-5b11-3b59-2617f7f59afd@172.67.207.3:2087?security=tls&sni=demsnp.welnax.ir&type=xhttp&host=demsnp.welnax.ir&path=%2F945746c7d0&fp=chrome&alpn=h2%2Chttp%2F1.1&allowInsecure=0#%F0%9F%87%AA%F0%9F%87%B8%20ES%20San%20Sebastian%20de%20los%20Reyes%20vless%20xhttp%2Ftls%20172.67.207.3%3A2087
+vless://cf333cda-0935-5b11-3b59-2617f7f59afd@demsnp.welnax.ir:2087?type=xhttp&security=tls&path=/945746c7d0&sni=demsnp.welnax.ir&fp=chrome#%F0%9F%87%AA%F0%9F%87%B8%20ES%20San%20Sebastian%20de%20los%20Reyes%20vless%20xhttp%2Ftls%20demsnp.welnax.ir%3A2087
+vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@b.webcraft-lab.org:9447?security=reality&encryption=none&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&host=b.webcraft-lab.org&headerType=none&fp=firefox&type=tcp&sni=b.webcraft-lab.org&sid=cd02457b7409923f#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Hoyo%20de%20Manzanares%20vless%20raw%2Freality%20b.webcraft-lab.org%3A9447
+vless://cf333cda-0935-5b11-3b59-2617f7f59afd@104.21.50.146:2087?security=tls&sni=demsnp.welnax.ir&type=xhttp&host=demsnp.welnax.ir&path=%2F945746c7d0&fp=chrome&alpn=h2%2Chttp%2F1.1&allowInsecure=0#%F0%9F%87%AA%F0%9F%87%B8%20ES%20San%20Sebastian%20de%20los%20Reyes%20vless%20xhttp%2Ftls%20104.21.50.146%3A2087
+vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.22.224:9447?fp=chrome&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&security=reality&sid=cd02457b7409923f&sni=b.webcraft-lab.org&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Hoyo%20de%20Manzanares%20vless%20raw%2Freality%2062.109.22.224%3A9447

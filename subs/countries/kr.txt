@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1I=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,11 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 09:31 UTC, 6 proxies, best first
-hy2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=off#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Chuncheon%20hy2%20hysteria%2Ftls%20152.69.231.175%3A50160
-hy2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=off%2Ckr#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Chuncheon%20hy2%20hysteria%2Ftls%20152.69.231.175%3A50160%20%232
-hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=off,KR#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Chuncheon%20hy2%20hysteria%2Ftls%20152.69.231.175%3A50160%20%233
+# updated 2026-12-09 15:32 UTC, 7 proxies, best first
+hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=off,KR#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Chuncheon%20hy2%20hysteria%2Ftls%20152.69.231.175%3A50160
+hy2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=off#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Chuncheon%20hy2%20hysteria%2Ftls%20152.69.231.175%3A50160%20%232
+hy2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=off%2Ckr#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Chuncheon%20hy2%20hysteria%2Ftls%20152.69.231.175%3A50160%20%233
 hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=152.69.231.175,KR#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Chuncheon%20hy2%20hysteria%2Ftls%20152.69.231.175%3A50160%20%234
-hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?headerType=none&encryption=none&sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%2Bsalamander%20193.122.106.29%3A20000
-hy2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com%2Ckr#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%20132.226.226.189%3A50160
+vless://7e68e32f-8015-4f37-9082-70e8b0b58043@54.180.248.86:443?security=reality&flow=xtls-rprx-vision&pbk=DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE&sid=e04a526b0b09c765&fp=chrome&sni=api.ftpx.dev&type=tcp&headerType=none&host=api.ftpx.dev&path=%2F&encryption=none#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Incheon%20vless%20raw%2Freality%2054.180.248.86%3A443
+vless://a816c16c-e49c-4504-b57c-8b984ba79c65@203.227.191.97:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w&security=reality&sid=48a23b8e56c6a285&sni=www.apple.com&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Sejong%20vless%20raw%2Freality%20203.227.191.97%3A443
+vless://8d425d5f-d958-5733-aa62-d65a75ce593c@113.20.5.153:443?flow=xtls-rprx-vision&security=reality&sni=d.bsbb.cc&fp=firefox&pbk=Dvsg3U5Y-4WA3J4mKLAs8azAnUeJYgwC3u6ydyiCXzQ&sid=d6c90c927056fa89&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Gwangju%20vless%20raw%2Freality%20113.20.5.153%3A443

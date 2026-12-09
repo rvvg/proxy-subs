@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQkc=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 09:31 UTC, 6 proxies, best first
-hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@bg-sof-01.theunknows.com:444?sni=bg-sof-01.theunknows.com&fp=chrome#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20hy2%20hysteria%2Ftls%20bg-sof-01.theunknows.com%3A444
-hysteria2://a8dffcbf-d83e-4711-8694-3a865c39704f@108.165.233.156:444?sni=bg-sof-01.theunknows.com&fp=firefox#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20hy2%20hysteria%2Ftls%20108.165.233.156%3A444
-vless://a8dffcbf-d83e-4711-8694-3a865c39704f@108.165.233.156:8448?type=xhttp&security=reality&fp=firefox&pbk=eNGIvJdmdvkyjTjjOCrImYxCMoEh-DwuXpJ8tM3i8iE&sid=d023&sni=www.apple.com&path=/static/app/v3&mode=stream-one#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20xhttp%2Freality%20108.165.233.156%3A8448
-vless://645b4b57-d18c-4695-88b2-230e5cfef014@bru3.piggy-videos.art:443?encryption=none&type=grpc&serviceName=api&mode=gun&security=reality&sni=bru3.piggy-videos.art&fp=chrome&pbk=hP6TpELD9Xi87i-kRvw_Im-bWl9F_noOH0mD1PGrq2s&sid=f3f55ffc6e64e4c5#%F0%9F%87%A7%F0%9F%87%AC%20BG%20vless%20grpc%2Freality%20bru3.piggy-videos.art%3A443
-vless://06285b43-b428-4512-9e49-715154406d4a@bl2-mwscloud.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4&security=reality&sid=165392389d994467&sni=bl2-mwscloud.msemse.ru&type=tcp#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20raw%2Freality%20bl2-mwscloud.msemse.ru%3A443
-vless://645b4b57-d18c-4695-88b2-230e5cfef014@159.194.255.208:443?security=reality&sni=bru3.piggy-videos.art&fp=firefox&pbk=hP6TpELD9Xi87i-kRvw_Im-bWl9F_noOH0mD1PGrq2s&sid=f3f55ffc6e64e4c5&type=grpc&serviceName=api&mode=gun&encryption=none#%F0%9F%87%A7%F0%9F%87%AC%20BG%20vless%20grpc%2Freality%20159.194.255.208%3A443
+# updated 2026-12-09 15:32 UTC, 2 proxies, best first
+vless://06285b43-b428-4512-9e49-715154406d4a@45.137.201.93:443?flow=xtls-rprx-vision&security=reality&sni=bl3-mwscloud.msemse.ru&fp=firefox&pbk=yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM&sid=bf1e9d96359b4450&encryption=none&type=tcp#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20raw%2Freality%2045.137.201.93%3A443
+vless://06285b43-b428-4512-9e49-715154406d4a@bl3-mwscloud.msemse.ru:443?flow=xtls-rprx-vision&fp=firefox&pbk=yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM&security=reality&sid=bf1e9d96359b4450&sni=bl3-mwscloud.msemse.ru&type=raw#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20raw%2Freality%20bl3-mwscloud.msemse.ru%3A443
