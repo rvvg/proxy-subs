@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 15:33 UTC, 3 proxies, best first
-hysteria2://trial_8347589144.-2CLvTX2Bkp3nq9EchamMGqo@104.171.133.50:443?sni=www.samsung.com&pinSHA256=a481889b8f6e30b2eba807d9ff4d13c128ea1490c86eb4d8231e6a73dbf99308#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20104.171.133.50%3A443
-hysteria2://f0c92f6b-7531-4d30-9af5-a663a4936ee9@185.236.22.181:443?sni=media.embrofree.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20185.236.22.181%3A443
+# updated 2026-12-10 21:30 UTC, 2 proxies, best first
+vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9449?type=xhttp&security=reality&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&sid=7062de7476118c96&sni=dzen.ru&path=%2Fapi%2Fv3%2Flv&mode=auto#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20212.193.162.88%3A9449
 vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9448?encryption=none&fp=firefox&mode=gun&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&security=reality&serviceName=sxlv9448&sid=7062de7476118c96&sni=dzen.ru&spx=%2F&type=grpc#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20grpc%2Freality%20212.193.162.88%3A9448

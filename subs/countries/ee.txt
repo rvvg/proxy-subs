@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,12 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 15:33 UTC, 8 proxies, best first
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.244%3A8443
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.244%3A8443%20%232
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.213%3A8443
-vless://c08b5740-a41e-443e-b01e-03546fa3778e@nlne57.skiki.pro:2443?security=reality&encryption=none&pbk=-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=esta2.skiki.pro&sid=9fc3bd7cfb5bf8ff#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20nlne57.skiki.pro%3A2443
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=edge#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.213%3A8443%20%232
-vless://c08b5740-a41e-443e-b01e-03546fa3778e@201.8.64.237:2443?flow=xtls-rprx-vision&security=reality&sni=esta2.skiki.pro&fp=firefox&pbk=-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q&sid=9fc3bd7cfb5bf8ff#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20201.8.64.237%3A2443
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.236:8443?allowInsecure=1&insecure=1&type=tcp&security=tls&sni=6b128932-v4.cervantes.org.uk&flow=xtls-rprx-vision#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Ftls%20196.198.111.236%3A8443
-vless://106a7dd1-8701-4016-82fb-eb75226390ff@31.77.236.201:443?flow=xtls-rprx-vision&security=reality&sni=static.akinveef.top&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%2031.77.236.201%3A443
+# updated 2026-12-10 21:30 UTC, 2 proxies, best first
+hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@168.113.142.28:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20hy2%20hysteria%2Ftls%20168.113.142.28%3A443
+vless://e8a2d53f-82e9-4f80-ba5b-9157e2e57184@95.85.245.229:20443?flow=xtls-rprx-vision&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&pbk=SsNQIMWI5AXVCtuvf82MZasG3GjGRCC2urtoPxw4NAc&security=reality&sid=683045b97427396a&sni=ee.rawivpn.com&type=raw#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%2095.85.245.229%3A20443

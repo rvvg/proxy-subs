@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 15:33 UTC, 2 proxies, best first
+# updated 2026-12-10 21:30 UTC, 4 proxies, best first
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?encryption=none&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&security=reality&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt4.h1clayd.click&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2045.15.179.54%3A443
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2045.15.179.54%3A443%20%232
+vless://2cd5c435-01be-0067-aad5-b0e7b2835640@178.72.144.169:8443?flow=xtls-rprx-vision&security=reality&sni=store.steampowered.com&fp=firefox&pbk=Q_kP5fLcF_gHae9aI2xR_4RY_83uKsjsIDYrvr8obTI&sid=fe640a786dbb5a80&encryption=none&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20178.72.144.169%3A8443
+vless://2cd5c435-01be-0067-aad5-b0e7b2835640@95.129.234.114:8443?type=grpc&security=tls&encryption=none&sni=edge08.nerpvpn.net&fp=chrome&alpn=h2&serviceName=nerp-bridge&mode=gun#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20grpc%2Ftls%2095.129.234.114%3A8443

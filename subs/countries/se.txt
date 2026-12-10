@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gU0U=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 15:33 UTC, 4 proxies, best first
-vless://910cf755-375a-4267-b711-22ddf509c005@subgift2.gcorecdn.com:443?path=/t.me-SubGift&security=tls&encryption=mlkem768x25519plus.native.0rtt.akSjofdKlYOGikwg9mLebADYefVsD4ONpod8kMs4Vhk&insecure=0&host=subgift2.gcorecdn.com&type=ws&allowInsecure=0&sni=subgift2.gcorecdn.com#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20ws%2Ftls%2Benc%20subgift2.gcorecdn.com%3A443
-vless://910cf755-375a-4267-b711-22ddf509c005@subgift2.gcorecdn.com:443?security=tls&type=ws&path=%2Ft.me-SubGift&host=subgift2.gcorecdn.com&sni=subgift2.gcorecdn.com&fp=chrome&encryption=mlkem768x25519plus.native.0rtt.akSjofdKlYOGikwg9mLebADYefVsD4ONpod8kMs4Vhk#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20ws%2Ftls%2Benc%20subgift2.gcorecdn.com%3A443%20%232
+# updated 2026-12-10 21:30 UTC, 1 proxies, best first
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206WEhiUkIxdU05L3Z0cTZpUGJyYTVZZks4U3V6WnR2T2RmeUpzWXR5Q2crUT06MGl2NGo3RWRQeTgwRVBETlRIMXBoSEVyN25GR0EzQ2l1dzJkaTErRlVSdz0=@16.192.160.83:21651#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20ss%2016.192.160.83%3A21651
-vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@0ec80ag.se2.hopnode.icu:443?fp=firefox&mode=gun&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&security=reality&serviceName=cc7ad600b3af&sid=95f0026670f74aee&sni=0ec80ag.se2.hopnode.icu&type=grpc#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20grpc%2Freality%200ec80ag.se2.hopnode.icu%3A443

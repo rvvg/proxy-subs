@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRVM=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 15:33 UTC, 3 proxies, best first
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@136.234.20.136:25661?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=drive-spain.peregrine-sub.net&fp=edge&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20136.234.20.136%3A25661
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.199.122.3:25661?security=reality&encryption=none&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=drive-spain.peregrine-sub.net&sid=515609a16c7e755d#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20196.199.122.3%3A25661
-vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.199.122.3:25661?flow=xtls-rprx-vision&security=reality&sni=drive-spain.peregrine-sub.net&fp=firefox&pbk=6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4&sid=515609a16c7e755d#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20196.199.122.3%3A25661%20%232
+# updated 2026-12-10 21:30 UTC, 3 proxies, best first
+vless://8dc029b8-5e7b-45a6-b13c-cc167da1e541@84.75.64.245:443?type=grpc&security=reality&fp=firefox&pbk=oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU&sid=a682bd9b1dc20feb&sni=035677g.es10.hopnode.icu&serviceName=fd7b2ebfdde7#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20grpc%2Freality%2084.75.64.245%3A443
+vless://8dc029b8-5e7b-45a6-b13c-cc167da1e541@03e488t.es10.hopnode.icu:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=03e488t.es10.hopnode.icu&pbk=F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo&sid=bd35558b17a4930b&fp=firefox#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2003e488t.es10.hopnode.icu%3A443
+vless://8dc029b8-5e7b-45a6-b13c-cc167da1e541@035677g.es10.hopnode.icu:443?fp=firefox&mode=gun&pbk=oPz8AWPIEHou9NjoZJhQRNLTwqOSronH0BxdUHqXlVU&security=reality&serviceName=fd7b2ebfdde7&sid=a682bd9b1dc20feb&sni=035677g.es10.hopnode.icu&type=grpc#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20grpc%2Freality%20035677g.es10.hopnode.icu%3A443
