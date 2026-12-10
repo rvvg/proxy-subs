@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMjE6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 21:29 UTC, 2 proxies, best first
-vless://43285e66-636d-46cb-bd61-99d84b8a211c@cz-next.mediastvor.cc:443?type=grpc&security=tls&encryption=none&sni=api.vltavapath.top&fp=firefox&alpn=h2&serviceName=r7Kp4mN9tQ2v&mode=gun#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20grpc%2Ftls%20cz-next.mediastvor.cc%3A443
-vless://1f43201f-a694-0004-bf02-7403987c198b@179.253.173.237:443?flow=xtls-rprx-vision&security=reality&sni=ru12.yard-tg-bot.online&fp=firefox&pbk=WccqP4wTQ6XneYCviFOu9-ifRtyPTXZixbv982Rbzw0&sid=0761d5fb#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20179.253.173.237%3A443
+# updated 2026-12-10 03:29 UTC, 4 proxies, best first
+vless://e64dc2be-2400-4c84-a416-4791c37d0a39@pluton.grayhole.ru:443?flow=xtls-rprx-vision&fp=chrome&pbk=AVDQL--T1NPD8VHM3m2jGq4debHT7GU0EDqKRE6u6xQ&security=reality&sid=7346d79bb2471825&sni=pluton.grayhole.ru&type=raw#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20pluton.grayhole.ru%3A443
+vless://e64dc2be-2400-4c84-a416-4791c37d0a39@blenda.grayhole.online:443?encryption=none&flow=xtls-rprx-vision&pbk=GKTN_J10hkwOJujmWSzvg3bMnz_IJi7sF_i5jtBKIEM&security=reality&sid=8723f6281de824e7&sni=blenda.grayhole.online&type=tcp&fp=chrome#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20blenda.grayhole.online%3A443
+vless://e64dc2be-2400-4c84-a416-4791c37d0a39@blenda.grayhole.online:443?encryption=none&flow=xtls-rprx-vision&pbk=GKTN_J10hkwOJujmWSzvg3bMnz_IJi7sF_i5jtBKIEM&security=reality&sid=8723f6281de824e7&sni=blenda.grayhole.online&type=tcp&fp=qq#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20blenda.grayhole.online%3A443%20%232
+vless://e64dc2be-2400-4c84-a416-4791c37d0a39@blenda.grayhole.online:443?encryption=none&flow=xtls-rprx-vision&pbk=GKTN_J10hkwOJujmWSzvg3bMnz_IJi7sF_i5jtBKIEM&security=reality&sid=8723f6281de824e7&sni=blenda.grayhole.online&type=tcp&fp=edge#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20blenda.grayhole.online%3A443%20%233

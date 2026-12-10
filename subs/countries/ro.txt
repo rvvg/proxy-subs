@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMDkgMjE6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-09 21:29 UTC, 1 proxies, best first
-vless://5900dd04-09b0-418f-ac45-1908ea4b7a49@177.3.211.13:7443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=twitch.tv&fp=firefox&pbk=kzhPwgKmXTIwn9kd3tMnqYnfUAVGmybuXgkRFktcrjE&sid=2eed55aa231b90bd#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20177.3.211.13%3A7443
+# updated 2026-12-10 03:29 UTC, 4 proxies, best first
+vless://c86adbe2-1bf6-4dd1-9a63-2808b897cc78@187.54.7.227:443?encryption=none&flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&sni=ro.static-s3.org&fp=firefox&pbk=b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg&sid=1fc0086b06f0c819&spx=%2F#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20187.54.7.227%3A443
+vless://328e0f4d-3068-4a08-9275-1b5007a415f9@rond.vpsmvp.ru:6789?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw&security=reality&sni=orvexe.app&type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20rond.vpsmvp.ru%3A6789
+vless://328e0f4d-3068-4a08-9275-1b5007a415f9@151.242.191.118:8443?security=reality&sni=orvexe.app&fp=firefox&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw&type=xhttp&path=%2Fapi%2Fv1%2Fxhttp&mode=auto#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20xhttp%2Freality%20151.242.191.118%3A8443
+vless://328e0f4d-3068-4a08-9275-1b5007a415f9@rond.vpsmvp.ru:8443?fp=firefox&mode=auto&path=%2Fapi%2Fv1%2Fxhttp&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw&security=reality&sni=orvexe.app&type=xhttp#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20xhttp%2Freality%20rond.vpsmvp.ru%3A8443
