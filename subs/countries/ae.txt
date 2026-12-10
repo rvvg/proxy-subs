@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 09:31 UTC, 2 proxies, best first
-vless://1e9a865f-db9c-0001-b314-500867424c7f@185.178.208.167:443?security=tls&sni=bioton-trade.ru&alpn=http%2F1.1&type=ws&host=fade.api.14887277.xyz&path=%2Fsession-ws&fp=android#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20ws%2Ftls%20185.178.208.167%3A443
-vless://1e9a865f-db9c-0001-b314-500867424c7f@185.178.208.167:443?security=tls&sni=bioton-trade.ru&alpn=http%2F1.1&type=ws&host=fade.api.14887277.xyz&path=%2Fsession-ws&fp=firefox#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20ws%2Ftls%20185.178.208.167%3A443%20%232
+# updated 2026-12-10 15:33 UTC, 2 proxies, best first
+vless://1e9a865f-db9c-0001-b314-500867424c7f@185.178.208.167:443?security=tls&sni=bioton-trade.ru&alpn=http%2F1.1&type=ws&host=fade.api.14887277.xyz&path=%2Fsession-ws&fp=firefox#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20ws%2Ftls%20185.178.208.167%3A443
+vless://1e9a865f-db9c-0001-b314-500867424c7f@185.178.208.167:443?security=tls&sni=bioton-trade.ru&alpn=http%2F1.1&type=ws&host=fade.api.14887277.xyz&path=%2Fsession-ws&fp=android#%F0%9F%87%A6%F0%9F%87%AA%20AE%20Dubai%20vless%20ws%2Ftls%20185.178.208.167%3A443%20%232
