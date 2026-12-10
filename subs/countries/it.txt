@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,10 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 03:29 UTC, 6 proxies, best first
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.63%3A19999
+# updated 2026-12-10 09:31 UTC, 6 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.99%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.63%3A19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.45%3A19999
+vless://8fb02214-05dc-447a-8fa2-5d8285d09024@credit.last-man-app.tokenized.name:7104?encryption=mlkem768x25519plus.native.0rtt.lXMpLI-LCCQcAwGmEUL-XsrmINXrvu3QRABFcwGQzSk&headerType=http&host=amp-api-edge.apps.apple.com&path=%2F&security=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B9%20IT%20vless%20raw%2Fnone%2Benc%20credit.last-man-app.tokenized.name%3A7104
 vless://106a7dd1-8701-4016-82fb-eb75226390ff@emotionalsupportbrick.space:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&sni=emotionalsupportbrick.space&type=tcp#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20raw%2Freality%20emotionalsupportbrick.space%3A443
-vless://8fb02214-05dc-447a-8fa2-5d8285d09024@credit.last-man-app.tokenized.name:7104?security=&encryption=mlkem768x25519plus.native.0rtt.lXMpLI-LCCQcAwGmEUL-XsrmINXrvu3QRABFcwGQzSk&host=amp-api-edge.apps.apple.com&headerType=http&type=tcp#%F0%9F%87%AE%F0%9F%87%B9%20IT%20vless%20raw%2Fnone%2Benc%20credit.last-man-app.tokenized.name%3A7104
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206MkoxVnNmS2JPOVltUW0rU3NQN2Uza2F6NDBCa2ZZUGE5UkRidmFNTThUdz06MGl2NGo3RWRQeTgwRVBETlRIMXBoSEVyN25GR0EzQ2l1dzJkaTErRlVSdz0@credit.last-man-app.tokenized.name:21654#%F0%9F%87%AE%F0%9F%87%B9%20IT%20ss%20credit.last-man-app.tokenized.name%3A21654

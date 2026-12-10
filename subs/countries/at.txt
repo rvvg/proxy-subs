@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 03:29 UTC, 4 proxies, best first
+# updated 2026-12-10 09:31 UTC, 3 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AbGV2aWtvLWF0NDI3MC5zaG9waW5nZ2dnLmlyOjE5OTk5#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20ss%20leviko-at4270.shopingggg.ir%3A19999
-vless://8cc7c300-af70-4428-b11e-7fea3b018e21@185.86.147.77:10091?flow=xtls-rprx-vision&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091
-vless://067bd81b-628d-4163-abfc-43b208a47ef5@185.86.147.77:10091?flow=xtls-rprx-vision&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091%20%232
-vless://3fd25ede-2a62-4f5b-998b-94b0f548cb02@189.74.115.13:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&sni=api.donaupfad.top#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20189.74.115.13%3A443
+vless://067bd81b-628d-4163-abfc-43b208a47ef5@185.86.147.77:10091?flow=xtls-rprx-vision&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091
+vless://8cc7c300-af70-4428-b11e-7fea3b018e21@185.86.147.77:10091?flow=xtls-rprx-vision&security=reality&sni=185.86.147.77&fp=firefox&pbk=fpAoJ_4IHyRsIOo7KDxBNA6of11EJlOQ-pmjIWRTJBg&sid=abcd&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20vless%20raw%2Freality%20185.86.147.77%3A10091%20%232

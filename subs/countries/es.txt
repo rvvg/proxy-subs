@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRVM=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 03:29 UTC, 3 proxies, best first
-vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@84.75.64.224:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=335475t.es15.hopnode.icu&pbk=kWIjC9-XXVprgFmzV3muKlq3v-OsjOxg6GqiW-DTdkU&sid=4d563053e7dbfdd1&fp=firefox#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2084.75.64.224%3A443
-vless://c0e61190-d8be-49e5-ac13-d8b321110774@img-f9q8w7h-0qw9ef8.datahubfiles.com:443?type=raw&flow=xtls-rprx-vision&sni=img-f9q8w7h-0qw9ef8.datahubfiles.com&fp=firefox&security=reality&pbk=DRl1xoiklTtkIqb--rx3PUJSmQTOUkS7idY7uF02XVc&sid=538a4190e54e8b5f#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%20img-f9q8w7h-0qw9ef8.datahubfiles.com%3A443
-vless://c0e61190-d8be-49e5-ac13-d8b321110774@83.147.242.230:443?flow=xtls-rprx-vision&security=reality&sni=h8wfq9h89fqwhq8wf9.datahubfiles.com&fp=firefox&pbk=mg2URd06-rc-sNNFMNjJDtihZS8mKWMkEjvBsIw_1hA&sid=496ec87bcb686a66#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2083.147.242.230%3A443
+# updated 2026-12-10 09:31 UTC, 1 proxies, best first
+vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@84.75.64.224:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=kWIjC9-XXVprgFmzV3muKlq3v-OsjOxg6GqiW-DTdkU&sid=4d563053e7dbfdd1&sni=335475t.es15.hopnode.icu#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20raw%2Freality%2084.75.64.224%3A443
