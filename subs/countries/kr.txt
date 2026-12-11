@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1I=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-11 03:29 UTC, 3 proxies, best first
+# updated 2026-12-11 09:31 UTC, 3 proxies, best first
 hy2://maintell@152.70.237.123:2053?insecure=1&sni=bing.comsocks5%253a%252f%252f152.70.237.238%253a3128#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%20152.70.237.123%3A2053
-ss://YWVzLTI1Ni1nY206TmVrb0NsYXVkZUtvcmVhbjIwMjYh@203.236.144.48:8388#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Sejong%20ss%20203.236.144.48%3A8388
-vless://a816c16c-e49c-4504-b57c-8b984ba79c65@203.227.191.97:443?flow=xtls-rprx-vision&fp=random&pbk=Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w&security=reality&sid=48a23b8e56c6a285&sni=www.apple.com&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20KR%20vless%20raw%2Freality%20203.227.191.97%3A443
+hy2://maintell@152.70.237.123:2053?insecure=1&sni=bing.comsocks5%3A%2F%2F152.70.237.238%3A3128%2Ckr#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20hy2%20hysteria%2Ftls%20152.70.237.123%3A2053%20%232
+vless://9954bea0-c285-466a-a202-56be02073c0a@kr-01.xinghang.org:443?security=reality&type=tcp&sni=kr-01.xinghang.org&fp=chrome&flow=xtls-rprx-vision&sid=b6f9e7430416ca39&pbk=4kShguIFjYaPg1bP4YFDYohLNrvHVSeikcSNi6v1P3U#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Incheon%20vless%20raw%2Freality%20kr-01.xinghang.org%3A443

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-11 03:29 UTC, 3 proxies, best first
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@194.55.245.93:443?flow=xtls-rprx-vision&security=reality&sni=lv-forward-test.chick-chirik.com&fp=firefox&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&sid=14cb261561314187&encryption=none&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20194.55.245.93%3A443
+# updated 2026-12-11 09:31 UTC, 3 proxies, best first
+vless://e619af60-043e-4636-878e-0add35e36791@151.248.116.172:9449?type=xhttp&security=reality&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&sid=7062de7476118c96&sni=dzen.ru&path=%2Fapi%2Fv3%2Flv&mode=auto#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20151.248.116.172%3A9449
 vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9449?type=xhttp&security=reality&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&sid=7062de7476118c96&sni=dzen.ru&path=%2Fapi%2Fv3%2Flv&mode=auto#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20212.193.162.88%3A9449
-vless://e619af60-043e-4636-878e-0add35e36791@151.248.116.172:9447?flow=xtls-rprx-vision&security=reality&sni=dzen.ru&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&sid=7062de7476118c96&encryption=none&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20151.248.116.172%3A9447
+vless://e619af60-043e-4636-878e-0add35e36791@151.248.116.172:9449?fp=firefox&mode=auto&path=%2Fapi%2Fv3%2Flv&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&security=reality&sid=7062de7476118c96&sni=dzen.ru&spx=%2F&type=xhttp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20151.248.116.172%3A9449%20%232

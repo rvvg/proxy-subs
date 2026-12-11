@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ0g=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-11 03:29 UTC, 1 proxies, best first
+# updated 2026-12-11 09:31 UTC, 2 proxies, best first
 vless://1b0ea26b-baa8-48c2-852b-075e2f29fb67@ch1.huananconn.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ch1.huananconn.xyz&pbk=V8B7mK7AvyfNBrgjypfrzbTQ2JuR08_yhPrcAHuLfjI&sid=f4d4728be18a&fp=firefox#%F0%9F%87%A8%F0%9F%87%AD%20CH%20vless%20raw%2Freality%20ch1.huananconn.xyz%3A443
+vless://bde87cc5-27ba-41e6-81c7-2ce464dac3c0@185.86.145.166:12411?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw&security=reality&sid=bd989ea279a85b8f&sni=passport.yandex.ru&type=raw#%F0%9F%87%A8%F0%9F%87%AD%20CH%20Sumiswald%20vless%20raw%2Freality%20185.86.145.166%3A12411

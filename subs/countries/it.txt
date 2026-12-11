@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-11 03:29 UTC, 6 proxies, best first
-vless://c236a44e-ba27-402a-a9dd-42568f2a0317@31.59.180.170:443?alpn=h2&encryption=none&fp=firefox&mode=multi&security=tls&serviceName=%2Fv1%2Fsegment%2F8a3f1c5be24d2854%2FTun%7CFetch&sni=itw-1.avito.business&type=grpc#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20grpc%2Ftls%2031.59.180.170%3A443
-vless://c236a44e-ba27-402a-a9dd-42568f2a0317@31.59.180.169:443?alpn=h2&encryption=none&fp=firefox&mode=multi&security=tls&serviceName=%2Fv1%2Fsegment%2F8a3f1c5be24d2854%2FTun%7CFetch&sni=itw-1.avito.business&type=grpc#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20vless%20grpc%2Ftls%2031.59.180.169%3A443
+# updated 2026-12-11 09:31 UTC, 3 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.99:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.99%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.63%3A19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.45:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.45%3A19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.63:19999#%F0%9F%87%AE%F0%9F%87%B9%20IT%20Milan%20ss%20202.50.253.63%3A19999
-vless://8fb02214-05dc-447a-8fa2-5d8285d09024@credit.last-man-app.tokenized.name:7104?encryption=mlkem768x25519plus.native.0rtt.lXMpLI-LCCQcAwGmEUL-XsrmINXrvu3QRABFcwGQzSk&headerType=http&host=amp-api-edge.apps.apple.com&path=%2F&security=none&type=tcp#%F0%9F%87%AE%F0%9F%87%B9%20IT%20vless%20raw%2Fnone%2Benc%20credit.last-man-app.tokenized.name%3A7104
