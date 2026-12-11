@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMjE6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-11 15:32 UTC, 1 proxies, best first
+# updated 2026-12-11 21:28 UTC, 2 proxies, best first
 vless://a9326747-fcd9-466d-b451-9495457edfae@206.1.96.90:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ultratr.scalenot.com&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20206.1.96.90%3A443
+vless://a9326747-fcd9-466d-b451-9495457edfae@ultratr.scalenot.com:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=ultratr.scalenot.com&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20ultratr.scalenot.com%3A443
