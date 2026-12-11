@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ1k=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 21:30 UTC, 1 proxies, best first
-vless://d5e99617-9ced-4ce6-b245-b29fbde535da@185.177.73.146:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg&sid=288eaa92&sni=www.apple.com&encryption=none&type=tcp#%F0%9F%87%A8%F0%9F%87%BE%20CY%20Larnaca%20vless%20raw%2Freality%20185.177.73.146%3A443
+# updated 2026-12-11 03:29 UTC, 1 proxies, best first
+vless://d5e99617-9ced-4ce6-b245-b29fbde535da@185.177.73.146:443?security=reality&encryption=none&pbk=1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=288eaa92#%F0%9F%87%A8%F0%9F%87%BE%20CY%20Larnaca%20vless%20raw%2Freality%20185.177.73.146%3A443

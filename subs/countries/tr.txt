@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 21:30 UTC, 5 proxies, best first
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&fp=safari#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2090.156.218.126%3A18563
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&fp=chrome#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2090.156.218.126%3A18563%20%232
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.26.19:18563?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&fp=ios#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20185.147.26.19%3A18563
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2090.156.218.126%3A18563%20%233
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?flow=xtls-rprx-vision&security=reality&sni=www.oracle.com&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&fp=ios#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2090.156.218.126%3A18563%20%234
+# updated 2026-12-11 03:29 UTC, 5 proxies, best first
+vless://5d6d00c7-04b0-44f4-9393-15ccf1b1eb21@5.182.4.113:2119?security=reality&encryption=none&pbk=_LgAz-bBWD_29-D-EUSTAoVT9nQaS0VPLMHScBJrnlo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=s3-msk.storage.bymsystems.uk&sid=9141cf074f5a8f54#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%205.182.4.113%3A2119
+vless://5d6d00c7-04b0-44f4-9393-15ccf1b1eb21@5.182.4.113:2119?flow=xtls-rprx-vision&security=reality&sni=s3-msk.storage.bymsystems.uk&pbk=_LgAz-bBWD_29-D-EUSTAoVT9nQaS0VPLMHScBJrnlo&sid=9141cf074f5a8f54&fp=edge#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%205.182.4.113%3A2119%20%232
+vless://5d6d00c7-04b0-44f4-9393-15ccf1b1eb21@5.182.4.113:2119?flow=xtls-rprx-vision&security=reality&sni=s3-msk.storage.bymsystems.uk&pbk=_LgAz-bBWD_29-D-EUSTAoVT9nQaS0VPLMHScBJrnlo&sid=9141cf074f5a8f54&fp=safari#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%205.182.4.113%3A2119%20%233
+vless://42ae0ad9-6eb3-4550-9d2f-48574c8ce543@212.64.211.55:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=xMXQaFROvc1d-CLdfjX4uWI7APVlDQJFsVWQjqi_GH4&security=reality&sid=3e30b5106c9ff973&sni=cdnrhkgfkkpupuotntfj.svc.cdn.yandex.net&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20212.64.211.55%3A443
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@90.156.218.126:18563?type=raw&security=reality&flow=xtls-rprx-vision&pbk=aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc&sid=89e0494514ec&sni=www.oracle.com&fp=safari#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2090.156.218.126%3A18563

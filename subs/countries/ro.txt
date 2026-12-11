@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 21:30 UTC, 3 proxies, best first
-vless://c46844ba-1ee9-4592-8a40-dd220390f597@187.54.9.36:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ro.static-s3.org&fp=firefox&pbk=b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg&sid=1fc0086b06f0c819#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20187.54.9.36%3A443
-vless://c46844ba-1ee9-4592-8a40-dd220390f597@187.54.9.35:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=ro.static-s3.org&fp=firefox&pbk=b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg&sid=1fc0086b06f0c819&spx=%2F&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22delays%22%3A%5B%220%22%5D%2C%22length%22%3A%2220-30%22%2C%22lengths%22%3A%5B%2220-30%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%7D#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20187.54.9.35%3A443
+# updated 2026-12-11 03:29 UTC, 3 proxies, best first
+vless://c46844ba-1ee9-4592-8a40-dd220390f597@187.54.9.38:443?flow=xtls-rprx-vision&security=reality&sni=ro.static-s3.org&fp=firefox&pbk=b7LoNCPHVQSt6ZXHMDasUiZDQGaxem1_0JR832Fisyg&sid=1fc0086b06f0c819&encryption=none&type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20187.54.9.38%3A443
+vless://50414e45-4c5f-5a45-5553-548f3d923efa@62.72.166.255:443?path=%2Fstream%2FPANEL_ZEUS%2F548f3d923efa%2Floc-0&security=tls&host=j8zyajexutxs.gdzliieyu01s.workers.dev&type=ws&fp=unsafe&sni=j8zyajexutxs.gdzliieyu01s.workers.dev&encryption=none#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Timisoara%20vless%20ws%2Ftls%2062.72.166.255%3A443
 vless://de02bfef-0033-45f7-88a9-80528bc3d826@177.3.211.13:7443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=twitch.tv&fp=firefox&pbk=kzhPwgKmXTIwn9kd3tMnqYnfUAVGmybuXgkRFktcrjE&sid=2eed55aa231b90bd#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%20177.3.211.13%3A7443

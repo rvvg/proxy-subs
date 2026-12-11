@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ0g=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-10 21:30 UTC, 3 proxies, best first
-vless://04bceda2-98aa-4de4-bdf5-868773e552bb@91.92.155.128:443?flow=xtls-rprx-vision&security=reality&sni=cdn.external.exit69.eclipsecore.is&pbk=yTEiEJGOb-Bq3rrT22utICzGBGM1DTe9uxjGqJYrAF8&sid=dbbdce4571ac9856&fp=ios&type=raw#%F0%9F%87%A8%F0%9F%87%AD%20CH%20Zurich%20vless%20raw%2Freality%2091.92.155.128%3A443
-vless://a977ab8a-d9a9-44b1-b884-28abf6555f02@ch.offertube.space:443?security=reality&type=tcp&host=www.yahoo.com&sni=www.yahoo.com&fp=firefox&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&encryption=none#%F0%9F%87%A8%F0%9F%87%AD%20CH%20Dickbuch%20vless%20raw%2Freality%20ch.offertube.space%3A443
-vless://a977ab8a-d9a9-44b1-b884-28abf6555f02@130.49.57.20:443?type=tcp&security=reality&encryption=none&sni=www.yahoo.com&fp=firefox&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f#%F0%9F%87%A8%F0%9F%87%AD%20CH%20Elgg%20vless%20raw%2Freality%20130.49.57.20%3A443
+# updated 2026-12-11 03:29 UTC, 1 proxies, best first
+vless://1b0ea26b-baa8-48c2-852b-075e2f29fb67@ch1.huananconn.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ch1.huananconn.xyz&pbk=V8B7mK7AvyfNBrgjypfrzbTQ2JuR08_yhPrcAHuLfjI&sid=f4d4728be18a&fp=firefox#%F0%9F%87%A8%F0%9F%87%AD%20CH%20vless%20raw%2Freality%20ch1.huananconn.xyz%3A443
