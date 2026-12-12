@@ -1,0 +1,13 @@
+#profile-title: base64:RnJlZSBWUE4gUk8=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMDM6MjcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-12 03:27 UTC, 3 proxies, best first
+vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d1vz8dy683j0c3.cloudfront.net:443?type=ws&security=tls&fp=chrome&sni=d1vz8dy683j0c3.cloudfront.net#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20ws%2Ftls%20d1vz8dy683j0c3.cloudfront.net%3A443
+vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@d1vz8dy683j0c3.cloudfront.net:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=d1vz8dy683j0c3.cloudfront.net#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20ws%2Ftls%20d1vz8dy683j0c3.cloudfront.net%3A443%20%232
+vless://2647a7d7-a909-44b4-a670-684620df1c3a@d1vz8dy683j0c3.cloudfront.net:443?security=tls&sni=d1vz8dy683j0c3.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20ws%2Ftls%20d1vz8dy683j0c3.cloudfront.net%3A443%20%233

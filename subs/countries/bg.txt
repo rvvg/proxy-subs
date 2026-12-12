@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQkc=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMjE6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMDM6MjcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-11 21:28 UTC, 1 proxies, best first
+# updated 2026-12-12 03:27 UTC, 3 proxies, best first
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.26.190:31569?security=reality&flow=xtls-rprx-vision&fp=edge&pbk=6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY&sid=67ce41457763df90&sni=bg.chick-chirik.com#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20raw%2Freality%20185.147.26.190%3A31569
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@wqybut3g.edgecdn.pro:443?type=xhttp&security=tls&sni=hotgrain.com&fp=firefox&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=hotgrain.com&mode=auto#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20xhttp%2Ftls%20wqybut3g.edgecdn.pro%3A443
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@185.147.26.190:31569?security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=6E5mOchF1kE3xeVVZmdJhmOG1K6zlrovSCvJKmCUxzY&sid=67ce41457763df90&sni=bg.chick-chirik.com#%F0%9F%87%A7%F0%9F%87%AC%20BG%20Sofia%20vless%20raw%2Freality%20185.147.26.190%3A31569%20%232

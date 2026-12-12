@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMjE6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMDM6MjcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-11 21:28 UTC, 2 proxies, best first
+# updated 2026-12-12 03:27 UTC, 4 proxies, best first
 hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20hy2%20hysteria%2Ftls%20ee.chick-chirik.com%3A443
+hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@168.113.142.28:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20hy2%20hysteria%2Ftls%20168.113.142.28%3A443
 vless://212c375f-ec72-4d3d-8676-5d73824347df@brba.onlinevsegda.com:443?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22seqKey%22%3A%20%22seq%22%2C%20%22seqPlacement%22%3A%20%22query%22%2C%20%22sessionIDKey%22%3A%20%22session_id%22%2C%20%22uplinkDataKey%22%3A%20%22X-Data%22%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22uplinkChunkSize%22%3A%202048%2C%20%22uplinkHTTPMethod%22%3A%20%22GET%22%2C%20%22scMaxEachPostBytes%22%3A%208192%2C%20%22sessionIDPlacement%22%3A%20%22cookie%22%2C%20%22uplinkDataPlacement%22%3A%20%22header%22%2C%20%22serverMaxHeaderBytes%22%3A%2065536%7D&fp=firefox&host=brba.onlinevsegda.com&mode=packet-up&path=%2Fassets%2Ftransport%2F&security=tls&sni=brba.onlinevsegda.com&type=xhttp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20xhttp%2Ftls%20brba.onlinevsegda.com%3A443
+vless://be03195d-b65a-4e1a-b2b9-a046365b3116@164.37.206.3:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=vexlum.columbpal.ru&fp=firefox&pbk=ocBBxRqpWdvUTfd6hRdEcOq7TtiHdQi65s5thInXjkw&sid=a503308602b56095#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20164.37.206.3%3A443

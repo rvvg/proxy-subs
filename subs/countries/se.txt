@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gU0U=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMjE6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMDM6MjcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-11 21:28 UTC, 1 proxies, best first
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@45.139.27.238:443?flow=xtls-rprx-vision&security=reality&sni=fi.chick-chirik.com&pbk=2v1vd2gw3A9Sw6w36s63QaSeMYnY4DrkEPUdKAbBPzE&sid=25f11b01338a8963&fp=edge#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%2045.139.27.238%3A443
+# updated 2026-12-12 03:27 UTC, 5 proxies, best first
+vless://3b091901-a07f-408a-9cd8-f7d785b90f77@200.165.234.74:8457?type=xhttp&security=reality&fp=firefox&pbk=NoLIbCssob6T9HvprXBoNoYsZyDN650OViyAMePwp1c&sid=54cd1667f48828f9&sni=addons.mozilla.org&path=%2Fapi&mode=auto#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20xhttp%2Freality%20200.165.234.74%3A8457
+vless://c34ad6c6-d029-4b76-a055-2c27127af9bc@95.85.241.141:2083?encryption=none&type=grpc&security=reality&sni=login.vk.com&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f&fp=chrome&serviceName=grpc-health-check#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20grpc%2Freality%2095.85.241.141%3A2083
+vless://e9ea043b-983d-40f7-b20f-401044d8d487@thunder.676767676767.ru:443?encryption=none&type=xhttp&security=reality&sni=thunder.676767676767.ru&pbk=ouO0CybQsKxcL78Di9xxYyeh-03Zkx6vRqROQdbJHxM&fp=firefox&path=%2Fassets%2Fv3%2Fthunder&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scStreamUpServerSecs%22%3A%2220-80%22%7D#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20xhttp%2Freality%20thunder.676767676767.ru%3A443
+vless://c8c6fe07-319c-4acd-932f-a039a0c2a5d8@z5xa-geo-se.cdnvideo.network:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=geo-se.cdnvideo.network&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20vless%20raw%2Ftls%20z5xa-geo-se.cdnvideo.network%3A443
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@45.139.27.238:443?flow=xtls-rprx-vision&security=reality&sni=fi.chick-chirik.com&fp=edge&pbk=2v1vd2gw3A9Sw6w36s63QaSeMYnY4DrkEPUdKAbBPzE&sid=25f11b01338a8963#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%2045.139.27.238%3A443

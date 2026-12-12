@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSEs=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTEgMjE6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMDM6MjcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-11 21:28 UTC, 3 proxies, best first
-vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?security=tls&serviceName=grpc&sni=it.amplik.net&type=grpc#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20grpc%2Ftls%2087.242.127.127%3A15297
-vless://a9326747-fcd9-466d-b451-9495457edfae@139.28.168.188:443?flow=xtls-rprx-vision&security=reality&sni=ultrahk.scalenot.com&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448&encryption=none&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20139.28.168.188%3A443
+# updated 2026-12-12 03:27 UTC, 3 proxies, best first
 vless://a9326747-fcd9-466d-b451-9495457edfae@ultrahk.scalenot.com:443?type=tcp&security=reality&sni=ultrahk.scalenot.com&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448&encryption=none&flow=xtls-rprx-vision#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20ultrahk.scalenot.com%3A443
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSEsgSG9uZyBLb25nIHZtZXNzIHdzL3RscyBsb2NhdGlvbi1maXJld2lyZS1hcml6b25hLWNhcGFiaWxpdGllcy50cnljbG91ZGZsYXJlLmNvbTo0NDMiLCAiYWRkIjogImxvY2F0aW9uLWZpcmV3aXJlLWFyaXpvbmEtY2FwYWJpbGl0aWVzLnRyeWNsb3VkZmxhcmUuY29tIiwgInBvcnQiOiAiNDQzIiwgImlkIjogIjJhNGQyNGJmLTM2N2EtNDk1MS1iZmU2LTUwYzdhMGJkYjVlYSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAid3MiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAibG9jYXRpb24tZmlyZXdpcmUtYXJpem9uYS1jYXBhYmlsaXRpZXMudHJ5Y2xvdWRmbGFyZS5jb20iLCAicGF0aCI6ICIvMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhLXZtIiwgInRscyI6ICJ0bHMiLCAic25pIjogImxvY2F0aW9uLWZpcmV3aXJlLWFyaXpvbmEtY2FwYWJpbGl0aWVzLnRyeWNsb3VkZmxhcmUuY29tIn0=
+vless://a9326747-fcd9-466d-b451-9495457edfae@139.28.168.188:443?flow=xtls-rprx-vision&security=reality&sni=ultrahk.scalenot.com&fp=firefox&pbk=KG_bLNMYG1O7yES8_6mAhZjjv8f5u759ZP86i5hIETo&sid=48900d5e744ad448&encryption=none&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20139.28.168.188%3A443
