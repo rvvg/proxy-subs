@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSlA=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMTU6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDE1LiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMjE6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDE4LiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,19 +7,22 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-12 15:30 UTC, 15 proxies, best first
+# updated 2026-12-12 21:29 UTC, 18 proxies, best first
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com,JP#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%232
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off,JP#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%232
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%233
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%2Cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%234
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%235
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%25252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%236
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=129.225.181.46#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%237
-hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%238
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%2Cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%239
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off,JP#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%2310
-vless://8344360f-0349-4784-a19f-33fd92e89389@104.19.28.32:443?encryption=none&security=tls&type=grpc&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Ftls%20104.19.28.32%3A443
+hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%234
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%235
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%2Cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%236
+hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%25252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%237
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%2Cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%238
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=129.225.181.46#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%239
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%2310
+vless://e12d6313-f094-484d-9bb7-7d232cc2eea3@103.112.70.144:35812?encryption=none&security=reality&sni=jp.jetstoreapp.ru&pbk=cSal9XsBbuRdzgFIfn75nnoFZJTWmzEj3mYb1E8msEk&sid=9323df4cb9e0842a&fp=firefox&type=grpc&serviceName=5eb5c18502f0#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Freality%20103.112.70.144%3A35812
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20ss%2047.74.18.249%3A5555
-vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:35812?type=grpc&security=reality&fp=firefox&pbk=cSal9XsBbuRdzgFIfn75nnoFZJTWmzEj3mYb1E8msEk&sid=9323df4cb9e0842a&sni=jp.jetstoreapp.ru&serviceName=5eb5c18502f0#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Freality%20103.112.70.144%3A35812
+vless://8344360f-0349-4784-a19f-33fd92e89389@104.19.28.32:443?encryption=none&security=tls&type=grpc&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Ftls%20104.19.28.32%3A443
+hy2://Qgzr9bt3Mk1I7JBPePZa1Q%3D%3D@8.209.253.145:16888?insecure=1&sni=8.209.253.145#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20hy2%20hysteria%2Ftls%208.209.253.145%3A16888
+trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1&sni=logical-kodiak.otter826.click&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20trojan%20raw%2Ftls%20logical-kodiak.otter826.click%3A443
+vless://7a87d516-058e-495a-bc09-e527178639b4@jp.075661.xyz:46935?flow=xtls-rprx-vision&fp=random&host=yahoo.com&path=%2F&pbk=MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4&security=reality&sid=e582410c5e3ccd68&sni=yahoo.com&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Inzai%20vless%20raw%2Freality%20jp.075661.xyz%3A46935
+vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:35812?type=grpc&security=reality&fp=firefox&pbk=cSal9XsBbuRdzgFIfn75nnoFZJTWmzEj3mYb1E8msEk&sid=9323df4cb9e0842a&sni=jp.jetstoreapp.ru&serviceName=5eb5c18502f0#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Freality%20103.112.70.144%3A35812%20%232
 vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:35813?encryption=none&security=reality&sni=jp.jetstoreapp.ru&pbk=g9rvM3MGbs4dddt1ubj3KsjRcqqU2aknJU3bArFooyE&sid=890d6e860def038e&fp=firefox&type=xhttp&path=/8f389f2531b4&host=103.112.70.144&mode=auto#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20xhttp%2Freality%20103.112.70.144%3A35813
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@154.12.53.59:8443?host=jp3.yohototo.top&path=%2Ftyxyws&security=tls&sni=jp3.yohototo.top&type=ws#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20ws%2Ftls%20154.12.53.59%3A8443

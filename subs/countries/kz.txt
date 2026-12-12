@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMTU6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMjE6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-12 15:30 UTC, 2 proxies, best first
+# updated 2026-12-12 21:29 UTC, 2 proxies, best first
 vless://e8469823-d77b-40b0-987c-1056795bf925@31.76.6.6:8443?encryption=none&type=xhttp&security=tls&sni=ed-ru3.dotinfo.cfd&fp=firefox&path=%2Fstream&mode=stream-one#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Ftls%2031.76.6.6%3A8443
-vless://f61d2439-e111-4311-832c-2f73e03b6b7e@179.254.175.165:8443?encryption=none&type=xhttp&security=tls&sni=ed-ru2.dotinfo.cfd&fp=firefox&path=%2Fstream&mode=stream-one#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Ftls%20179.254.175.165%3A8443
+vless://680d1a4f-1e37-474a-a5fb-5baf26b177ce@48.102.216.65:8443?encryption=none&type=xhttp&security=tls&sni=ed-ru48.edgehubnet.com&fp=firefox&path=%2Fstream&mode=stream-one#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Ftls%2048.102.216.65%3A8443
