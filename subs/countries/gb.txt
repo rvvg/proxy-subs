@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gR0I=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMTU6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,11 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-12 09:31 UTC, 6 proxies, best first
+# updated 2026-12-12 15:30 UTC, 7 proxies, best first
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.206.9:19999#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Dunfermline%20ss%20185.176.206.9%3A19999
+vless://97fe77ea-4682-4270-851f-ae6333849bc8@87.228.92.117:25043?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fba8d3r.nl17.h1clayd.click&pbk=veni_kUqmnuF4yApR7fYfmcwd9B4nAbmbyRuvhGAPho&sid=697836082b527ecb&fp=chrome#%F0%9F%87%AC%F0%9F%87%A7%20GB%20vless%20raw%2Freality%2087.228.92.117%3A25043
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20h1.werfad.online%3A443
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@185.178.208.140:443?security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20185.178.208.140%3A443
 hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443/?sni=hy2.u-xo.ru#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20hy2%20hysteria%2Ftls%20hy2.u-xo.ru%3A25443
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.206.9:19999#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Dunfermline%20ss%20185.176.206.9%3A19999
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20h1.werfad.online%3A443
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@uk1.connectsuite.org:443?path=%2Fcdn-cgi%2Fws&security=tls&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20uk1.connectsuite.org%3A443
 vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&security=tls&sni=uk1.connectsuite.org&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%2051.38.71.147%3A443
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@uk1.connectsuite.org:443?path=%2Fcdn-cgi%2Fws&security=tls&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20uk1.connectsuite.org%3A443

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMTU6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-12 09:31 UTC, 5 proxies, best first
+# updated 2026-12-12 15:30 UTC, 1 proxies, best first
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@82.202.136.113:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=no2.starmy.store&fp=edge&pbk=dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM&sid=a4c2be605c7f4bcc&spx=%2F#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Sandefjord%20vless%20raw%2Freality%2082.202.136.113%3A443
-vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@dgmhuqm87ko3p.cloudfront.net:443?path=%2F&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&type=ws#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20ws%2Ftls%20dgmhuqm87ko3p.cloudfront.net%3A443
-vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@dgmhuqm87ko3p.cloudfront.net:443?host=dgmhuqm87ko3p.cloudfront.net&path=%2F&security=tls&sni=dgmhuqm87ko3p.cloudfront.net&type=ws#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20ws%2Ftls%20dgmhuqm87ko3p.cloudfront.net%3A443%20%232
-vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@dgmhuqm87ko3p.cloudfront.net:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=dgmhuqm87ko3p.cloudfront.net#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20ws%2Ftls%20dgmhuqm87ko3p.cloudfront.net%3A443%20%233
-vless://c3a8fe3a-5203-44dd-b301-28815e71dcf6@dgmhuqm87ko3p.cloudfront.net:443?&security=tls&fp=chrome&alpn=http%2F1.1&sni=dgmhuqm87ko3p.cloudfront.net&type=ws&headerType=none&host=dgmhuqm87ko3p.cloudfront.net&path=%2F#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20ws%2Ftls%20dgmhuqm87ko3p.cloudfront.net%3A443%20%234

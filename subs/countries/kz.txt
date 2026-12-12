@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMTU6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-12 09:31 UTC, 4 proxies, best first
-vless://e34ed832-f27a-4533-8958-43e44a1af0ca@taiwinlanizter.rullerofthework.tattoo:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=taiwinlanizter.rullerofthework.tattoo&pbk=AQvd3i3V4g-Im7Oaq4xKGxWszTSXZLgsPPtiIlN_kRk&sid=01a71fb3926ba422&fp=firefox&spx=%2F#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20taiwinlanizter.rullerofthework.tattoo%3A443
+# updated 2026-12-12 15:30 UTC, 2 proxies, best first
+vless://e8469823-d77b-40b0-987c-1056795bf925@31.76.6.6:8443?encryption=none&type=xhttp&security=tls&sni=ed-ru3.dotinfo.cfd&fp=firefox&path=%2Fstream&mode=stream-one#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Ftls%2031.76.6.6%3A8443
 vless://f61d2439-e111-4311-832c-2f73e03b6b7e@179.254.175.165:8443?encryption=none&type=xhttp&security=tls&sni=ed-ru2.dotinfo.cfd&fp=firefox&path=%2Fstream&mode=stream-one#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Ftls%20179.254.175.165%3A8443
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@155.212.145.107:28565?security=reality&flow=xtls-rprx-vision&pbk=93924LbE6cwVVF6kCIT1Z0hoKmWJu_0RmnKzQsTz_SM&sid=f9f1d5f7fa9ce307&fp=firefox&sni=kz.chick-team.ru&type=tcp&headerType=none&host=kz.chick-team.ru&path=%2F&encryption=none#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20155.212.145.107%3A28565
-vless://27eeaed8-5dec-4da3-81b2-977d3c1b9f70@stream-east.livemusic.ac:8446?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=portal.gifmems.com&pbk=32eua16pKE179lLHv-VNZGrX287qQFMXA3n0VgEzNTQ&sid=b3a633bc754b648d&fp=qq#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20stream-east.livemusic.ac%3A8446
