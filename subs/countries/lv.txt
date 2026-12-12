@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMDM6MjcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTIgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-12 03:27 UTC, 2 proxies, best first
-vless://8ace3c13-a135-4857-bf6a-433a41e8aa28@wdgmw.falsemirrov.com:49000?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=wdgmw.falsemirrov.com&pbk=WZacf2ZjwNJc5jcsTpcoCzbvy67kAeW8k-zP--jq-UY&sid=688036691c9a54a9&fp=firefox&spx=%2F#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20wdgmw.falsemirrov.com%3A49000
+# updated 2026-12-12 09:31 UTC, 1 proxies, best first
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@194.55.245.93:443?flow=xtls-rprx-vision&security=reality&sni=lv-forward-test.chick-chirik.com&fp=chrome&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&sid=14cb261561314187#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20194.55.245.93%3A443
