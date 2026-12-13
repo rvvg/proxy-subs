@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ0E=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTMgMTU6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTMgMjE6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-13 15:31 UTC, 2 proxies, best first
+# updated 2026-12-13 21:28 UTC, 4 proxies, best first
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@192.99.151.230:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%20192.99.151.230%3A8388
 ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%2051.222.136.236%3A8882
+vless://60343188-66d1-4007-b846-3c7c2597c97d@170.168.5.136:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=edge-7e4c2b.cdn-edge-cache.art&fp=firefox&pbk=GrED8Vo5CSIlLl6-QaFmLVBaBj6Jbi0wdgpD-CEA8Fg&sid=0d4d9c9f56c86573#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ajax%20vless%20raw%2Freality%20170.168.5.136%3A443
+vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@d0.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc:443?security=tls&type=xhttp&path=%2FqushTEG9wvrns80TjdM5D57&host=d0.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc&packetEncoding=xudp&alpn=h2&sni=d0.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc&fp=chrome&mode=auto&encryption=none#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ottawa%20vless%20xhttp%2Ftls%20d0.20260721-39c4-42b7-a359-df96c5678129.ccwu.cc%3A443
