@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSEs=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTMgMDM6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTMgMDk6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-13 03:28 UTC, 3 proxies, best first
-vless://3b091901-a07f-408a-9cd8-f7d785b90f77@204.115.18.149:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=hk01.static-s3.org&fp=firefox&pbk=l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI&sid=2fa9b0474b689aff#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20204.115.18.149%3A443
+# updated 2026-12-13 09:30 UTC, 3 proxies, best first
+vless://b4f9985b-2809-4e20-89d0-9255107ee4a1@vl.004.node-for-bigairport.com:443?security=reality&flow=xtls-rprx-vision&pbk=rAxzB1FhfxBO9ijh5FLVmo21nVVrkGxnH9ZUaORZgQA&sid=e34bd35bf4&fp=firefox&sni=ap-east-1.console.aws.amazon.com&type=raw&host=ap-east-1.console.aws.amazon.com&path=%2F#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20vl.004.node-for-bigairport.com%3A443
+vless://b4f9985b-2809-4e20-89d0-9255107ee4a1@vl.029.node-for-bigairport.com:443?security=reality&flow=xtls-rprx-vision&pbk=_XY1RYJy7ldESRspFIlpYz-Y5cE0aaqURVzst77Bw10&sid=33b081c5437fe4&fp=firefox&sni=ap-east-1.console.aws.amazon.com&type=tcp&headerType=none&host=ap-east-1.console.aws.amazon.com&path=%2F&encryption=none#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20vl.029.node-for-bigairport.com%3A443
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3b0hzTkQ4Z1Jub25va3lydzlHME5qZk92bWQ1SVdwc0VaWldLZkhZMmpN@38.207.142.92:3443#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20ss%2038.207.142.92%3A3443
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSEsgSG9uZyBLb25nIHZtZXNzIHdzL3RscyBiZWxraW4tdGVjaG5pcXVlcy1oYW5kZWQtZ2RwLnRyeWNsb3VkZmxhcmUuY29tOjQ0MyIsICJhZGQiOiAiYmVsa2luLXRlY2huaXF1ZXMtaGFuZGVkLWdkcC50cnljbG91ZGZsYXJlLmNvbSIsICJwb3J0IjogIjQ0MyIsICJpZCI6ICIyYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogImJlbGtpbi10ZWNobmlxdWVzLWhhbmRlZC1nZHAudHJ5Y2xvdWRmbGFyZS5jb20iLCAicGF0aCI6ICIvMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhLXZtIiwgInRscyI6ICJ0bHMiLCAic25pIjogImJlbGtpbi10ZWNobmlxdWVzLWhhbmRlZC1nZHAudHJ5Y2xvdWRmbGFyZS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=

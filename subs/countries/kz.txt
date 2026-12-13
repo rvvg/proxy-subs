@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTMgMDM6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDkuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTMgMDk6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,13 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-13 03:28 UTC, 9 proxies, best first
-vless://680d1a4f-1e37-474a-a5fb-5baf26b177ce@48.102.216.65:8443?encryption=none&type=xhttp&security=tls&sni=ed-ru48.edgehubnet.com&fp=firefox&path=%2Fstream&mode=stream-one#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Ftls%2048.102.216.65%3A8443
-vless://e8469823-d77b-40b0-987c-1056795bf925@31.76.6.6:8443?encryption=none&type=xhttp&security=tls&sni=ed-ru3.dotinfo.cfd&fp=firefox&path=%2Fstream&mode=stream-one#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Ftls%2031.76.6.6%3A8443
+# updated 2026-12-13 09:30 UTC, 4 proxies, best first
+vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@194.87.138.206:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=kz4.nfnpx.online&pbk=dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418&sid=c47eebaddf019503&fp=firefox&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20194.87.138.206%3A443
 vless://2af842e7-67c2-4a83-bf5a-b15562c2432e@mediakz-1cdn.cdcult.ru:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=mediakz-1cdn.cdcult.ru&pbk=7CXK1PD8zAqU4jAD2hn4CyaLWQOutA76_WR3tdwQQno&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Astana%20vless%20raw%2Freality%20mediakz-1cdn.cdcult.ru%3A443
-vless://4357e691-611d-4293-b8c7-892b2561bc9e@94.247.134.140:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=kz.aether-runet.top&fp=firefox&pbk=D5whLSfpx0Lwl-1BS0XtYSw9gAXTtX8yJfp3NA-Sxno&sid=529c7c2cb6159266#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%2094.247.134.140%3A443
-vless://4357e691-611d-4293-b8c7-892b2561bc9e@kz.aether-runet.top:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=kz.aether-runet.top&pbk=D5whLSfpx0Lwl-1BS0XtYSw9gAXTtX8yJfp3NA-Sxno&sid=529c7c2cb6159266&fp=chrome&spx=%2F&encryption=none#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20kz.aether-runet.top%3A443
-vless://4357e691-611d-4293-b8c7-892b2561bc9e@kz.aether-runet.top:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=D5whLSfpx0Lwl-1BS0XtYSw9gAXTtX8yJfp3NA-Sxno&sid=529c7c2cb6159266&sni=kz.aether-runet.top#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20kz.aether-runet.top%3A443%20%232
+vless://24abfa5d-3b0f-4058-bca1-128f41c9a132@5.180.54.96:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=1kz3vk.virtual-network.lol&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Ftls%205.180.54.96%3A443
 vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@176.108.255.7:443?type=raw&security=reality&flow=xtls-rprx-vision&pbk=if1tUCGOslh60ZU0LF1OxjdcN-PzifjL0AIg2DwA7WQ&sid=c47eebaddf019503&sni=kz2.nfnpx.online&fp=chrome#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20176.108.255.7%3A443
-vless://2c503dae-01ce-48f3-9cca-2bfd360d0e5a@176.108.255.7:443?type=raw&security=reality&flow=xtls-rprx-vision&pbk=if1tUCGOslh60ZU0LF1OxjdcN-PzifjL0AIg2DwA7WQ&sid=c47eebaddf019503&sni=kz2.nfnpx.online&fp=safari#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20176.108.255.7%3A443%20%232
-vless://47c4e217-d4f5-401a-b59c-f267dbe4cbfd@91.84.120.222:443?type=xhttp&security=tls&fp=edge&sni=38.180.36.175&path=%2Fy64dg77dnk7xzr5k&host=38.180.36.175&mode=auto#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Ftls%2091.84.120.222%3A443

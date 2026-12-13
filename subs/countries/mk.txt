@@ -1,0 +1,12 @@
+#profile-title: base64:RnJlZSBWUE4gTUs=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTMgMDk6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-13 09:30 UTC, 2 proxies, best first
+vless://0c59913e-780c-433b-932a-f737a7a26006@chanel-1000-xy2.whitenetwork.cloud:7450?flow=xtls-rprx-vision&type=raw&security=reality&sni=mk25.static-s3.org&pbk=2VTg5fXW6ds_SfF18_22khlcjPWMyhf3pFk_seP0rRY&sid=78681bacc1932af6&fp=edge&spx=%2F#%F0%9F%87%B2%F0%9F%87%B0%20MK%20Skopje%20vless%20raw%2Freality%20chanel-1000-xy2.whitenetwork.cloud%3A7450
+vless://0c59913e-780c-433b-932a-f737a7a26006@185.86.145.50:7450?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=2VTg5fXW6ds_SfF18_22khlcjPWMyhf3pFk_seP0rRY&security=reality&sid=78681bacc1932af6&sni=mk25.static-s3.org&type=raw#%F0%9F%87%B2%F0%9F%87%B0%20MK%20Skopje%20vless%20raw%2Freality%20185.86.145.50%3A7450
