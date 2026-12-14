@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gR0I=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEzLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMDk6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDExLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,17 +7,15 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-14 03:29 UTC, 13 proxies, best first
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.206.9:19999#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Dunfermline%20ss%20185.176.206.9%3A19999
-vless://f2a73750-3087-48ff-a763-1348c15dce68@medium.com:443?host=rayan-007.maxima.dpdns.org&path=%2F%3Fed%3D2560&security=tls&sni=rayan-007.maxima.dpdns.org&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20vless%20ws%2Ftls%20medium.com%3A443
-vless://95c71453-1108-45af-a1cf-f9842430ae7a@217.154.43.149:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=photo.grani-gaming.shop&pbk=3gx_0j_d4QYjJ8frtLk7fS0nJ6Bf87dKDIBtFvB6vXA&sid=91b7c3a4e6d2f058&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20raw%2Freality%20217.154.43.149%3A443
+# updated 2026-12-14 09:33 UTC, 11 proxies, best first
+vless://b8318808-1193-4879-b2c2-6fc638e4101d@uk.nuvio.ink:2444?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=settings.dev-yandex.sbs&pbk=eIwe5pSZs414JJDSuBA3R4-ikllq0oITezzVIdUkACI&sid=ad7dab462a323acb&fp=firefox#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20raw%2Freality%20uk.nuvio.ink%3A2444
+vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20h1.werfad.online%3A443
+vless://003be168-dcbe-4039-84c3-4af09cf9935e@46.202.82.139:8443?security=reality&flow=xtls-rprx-vision&fp=safari&pbk=CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM&sid=c9aeca4f&sni=v1-dy.ixigua.com#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Newcastle%20upon%20Tyne%20vless%20raw%2Freality%2046.202.82.139%3A8443
 vless://ada7e824-5efe-46f9-bbe9-0568f7798800@185.178.208.140:443?security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20185.178.208.140%3A443
-vless://80d28ffe-b740-43cf-afb5-ed81bc67ef44@109.66.98.234:443?security=reality&type=raw&packetEncoding=xudp&sni=0bc585t.nl14.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=880a58547b9d2908&pbk=KgB6-yQIke7GAT3ff88xCnaiTRko2D3OteXtHGka4Sc#%F0%9F%87%AC%F0%9F%87%A7%20GB%20vless%20raw%2Freality%20109.66.98.234%3A443
-vless://eb49d7c0-b97f-470a-86eb-323587467980@se2.h1cloud.net:25197?security=reality&pbk=-QaVWObsnxBPIZ1FGPjg1dytH4SX1mmN9u3zfNTvcAI&fp=chrome&type=raw&flow=xtls-rprx-vision&sni=cdn-se.floweb.club&sid=0e42f92eaceaebd1#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20raw%2Freality%20se2.h1cloud.net%3A25197
-vless://f2a73750-3087-48ff-a763-1348c15dce68@162.159.153.4:443?fp=chrome&host=rayan-007.maxima.dpdns.org&path=%2F%3Fed%3D2560&security=tls&sni=rayan-007.maxima.dpdns.org&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20162.159.153.4%3A443
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@h1.werfad.online:443?encryption=none&security=tls&sni=h1.werfad.online&type=ws&path=%2Fws%2Fek7Qp2mZ#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20h1.werfad.online%3A443
-vless://5a41360b-2bb7-4343-8cf1-10571e234052@95.129.236.117:443?encryption=none&fp=qq&path=%2Fedge%2Fnode8%2Fpush&security=tls&sni=static.stream.dash.gearmonster.org&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Slough%20vless%20ws%2Ftls%2095.129.236.117%3A443
+vless://80d28ffe-b740-43cf-afb5-ed81bc67ef44@109.66.98.234:443?flow=xtls-rprx-vision&fp=firefox&pbk=KgB6-yQIke7GAT3ff88xCnaiTRko2D3OteXtHGka4Sc&security=reality&sid=880a58547b9d2908&sni=0bc585t.nl14.hopnode.icu&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20GB%20vless%20raw%2Freality%20109.66.98.234%3A443
+vless://e76ae55a-8118-452f-86c9-abe0a39e8232@dddz-3-z.473221.xyz:33168?encryption=none&type=tcp&security=reality&pbk=rNF_E6-GAuxSQzys8LNOLY-plrZIJx5Zp5TxWMT0qhA&sid=3904de161f7d0a21&sni=updates.cdn-apple.com&fp=edge&flow=xtls-rprx-vision#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Solihull%20vless%20raw%2Freality%20dddz-3-z.473221.xyz%3A33168
+vless://e76ae55a-8118-452f-86c9-abe0a39e8232@dddz-3-z.473221.xyz:33168?encryption=none&type=tcp&security=reality&pbk=rNF_E6-GAuxSQzys8LNOLY-plrZIJx5Zp5TxWMT0qhA&sid=3904de161f7d0a21&sni=updates.cdn-apple.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Solihull%20vless%20raw%2Freality%20dddz-3-z.473221.xyz%3A33168%20%232
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.206.9:19999#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Dunfermline%20ss%20185.176.206.9%3A19999
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?fp=chrome&path=%2Fcdn-cgi%2Fws&security=tls&sni=uk1.connectsuite.org&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%2051.38.71.147%3A443
 vless://eaeb11df-db7e-48e1-8083-2f8550cca695@uk5c.0a0.uk:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo&security=reality&sid=4a1fc9b79d8314d4&sni=www.apple.com&type=tcp#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20raw%2Freality%20uk5c.0a0.uk%3A443
-vless://e76ae55a-8118-452f-86c9-abe0a39e8232@dddz-3-z.473221.xyz:33168?encryption=none&type=tcp&security=reality&pbk=rNF_E6-GAuxSQzys8LNOLY-plrZIJx5Zp5TxWMT0qhA&sid=3904de161f7d0a21&sni=updates.cdn-apple.com&fp=chrome&flow=xtls-rprx-vision#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Solihull%20vless%20raw%2Freality%20dddz-3-z.473221.xyz%3A33168
-vless://e76ae55a-8118-452f-86c9-abe0a39e8232@dddz-3-z.473221.xyz:33168?encryption=none&type=tcp&security=reality&pbk=rNF_E6-GAuxSQzys8LNOLY-plrZIJx5Zp5TxWMT0qhA&sid=3904de161f7d0a21&sni=updates.cdn-apple.com&fp=edge&flow=xtls-rprx-vision#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Solihull%20vless%20raw%2Freality%20dddz-3-z.473221.xyz%3A33168%20%232
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.38.71.147:443?host=uk1.connectsuite.org&path=%2Fcdn-cgi%2Fws&security=tls&sni=uk1.connectsuite.org&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%2051.38.71.147%3A443
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@uk1.connectsuite.org:443?fp=firefox&path=%2Fcdn-cgi%2Fws&security=tls&sni=uk1.connectsuite.org&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20uk1.connectsuite.org%3A443
