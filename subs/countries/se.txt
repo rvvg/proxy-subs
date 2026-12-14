@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gU0U=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMTU6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMjE6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-14 15:34 UTC, 3 proxies, best first
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@saas.sin.fan:443?host=v1-24z.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=v1-24z.pages.dev&type=ws#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20saas.sin.fan%3A443
-vless://eb49d7c0-b97f-470a-86eb-323587467980@se2.h1cloud.net:25197?security=reality&encryption=none&pbk=-QaVWObsnxBPIZ1FGPjg1dytH4SX1mmN9u3zfNTvcAI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-se.floweb.club&sid=0e42f92eaceaebd1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20se2.h1cloud.net%3A25197
-vless://11ac7798-38f8-460c-adb4-b56f1192ebcf@thunder.676767676767.ru:443?mode=auto&path=%2Fassets%2Fv3%2Fthunder&security=reality&encryption=none&pbk=ouO0CybQsKxcL78Di9xxYyeh-03Zkx6vRqROQdbJHxM&fp=firefox&type=xhttp&sni=thunder.676767676767.ru#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20xhttp%2Freality%20thunder.676767676767.ru%3A443
+# updated 2026-12-14 21:28 UTC, 4 proxies, best first
+vless://eb49d7c0-b97f-470a-86eb-323587467980@se2.h1cloud.net:25197?type=raw&security=reality&sni=cdn-se.floweb.club&fp=chrome&flow=xtls-rprx-vision&pbk=-QaVWObsnxBPIZ1FGPjg1dytH4SX1mmN9u3zfNTvcAI&sid=0e42f92eaceaebd1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20se2.h1cloud.net%3A25197
+vless://6f5d3854-6509-4f10-8518-5df553058f2c@109.66.98.59:443?flow=xtls-rprx-vision&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&security=reality&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu&type=tcp#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20109.66.98.59%3A443
+vless://6253f178-38bc-4fee-b90a-0a9363be4807@179.254.130.245:2053/?type=xhttp&encryption=none&host=stream.flagman.click&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto&security=tls&sni=179.254.130.245&alpn=h2&fp=chrome#%F0%9F%87%B8%F0%9F%87%AA%20SE%20vless%20xhttp%2Ftls%20179.254.130.245%3A2053
+vless://90b92c89-a06d-4e83-8ea9-75f95bdb3824@109.66.98.59:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc&sid=174f04d72624a174&sni=e9cc2et.se-p1.hopnode.icu#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20109.66.98.59%3A443%20%232
