@@ -1,0 +1,12 @@
+#profile-title: base64:RnJlZSBWUE4gSEs=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-14 03:29 UTC, 2 proxies, best first
+vless://57551bb5-f879-46aa-842a-f3601269b195@191.223.39.187:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.17173.com&fp=chrome&security=reality&pbk=pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM&sid=c6b71ca78e0b8edf&packetEncoding=xudp#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20191.223.39.187%3A443
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSEsgSG9uZyBLb25nIHZtZXNzIHdzL3RscyBleGFtcy1iZWhhdmlvci1zYWxhcmllcy1kYW5jZS50cnljbG91ZGZsYXJlLmNvbTo0NDMiLCAiYWRkIjogImV4YW1zLWJlaGF2aW9yLXNhbGFyaWVzLWRhbmNlLnRyeWNsb3VkZmxhcmUuY29tIiwgInBvcnQiOiAiNDQzIiwgImlkIjogIjJhNGQyNGJmLTM2N2EtNDk1MS1iZmU2LTUwYzdhMGJkYjVlYSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAid3MiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiZXhhbXMtYmVoYXZpb3Itc2FsYXJpZXMtZGFuY2UudHJ5Y2xvdWRmbGFyZS5jb20iLCAicGF0aCI6ICIvMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhLXZtIiwgInRscyI6ICJ0bHMiLCAic25pIjogImV4YW1zLWJlaGF2aW9yLXNhbGFyaWVzLWRhbmNlLnRyeWNsb3VkZmxhcmUuY29tIn0=

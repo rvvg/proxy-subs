@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTMgMjE6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-13 21:28 UTC, 3 proxies, best first
-vless://b6bb120a-b681-43a4-a454-f9e2dcb435e2@turk-04.file-rkat.online:443?type=xhttp&security=reality&pbk=FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI&sid=c662ca5c26ebe0cc&sni=turk-04.file-rkat.online&path=%2Fpublic%2F7457e26e&mode=packet-up&fp=safari#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20xhttp%2Freality%20turk-04.file-rkat.online%3A443
-vless://b6bb120a-b681-43a4-a454-f9e2dcb435e2@turk-04.file-rkat.online:443?type=xhttp&security=reality&pbk=FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI&sid=c662ca5c26ebe0cc&sni=turk-04.file-rkat.online&path=%2Fpublic%2F7457e26e&mode=packet-up&fp=edge#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20xhttp%2Freality%20turk-04.file-rkat.online%3A443%20%232
+# updated 2026-12-14 03:29 UTC, 4 proxies, best first
+vless://b6bb120a-b681-43a4-a454-f9e2dcb435e2@turk-04.file-rkat.online:443?type=xhttp&security=reality&pbk=FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI&sid=c662ca5c26ebe0cc&sni=turk-04.file-rkat.online&path=%2Fpublic%2F7457e26e&mode=packet-up&fp=edge#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20xhttp%2Freality%20turk-04.file-rkat.online%3A443
+vless://b6bb120a-b681-43a4-a454-f9e2dcb435e2@turk-04.file-rkat.online:443?type=xhttp&security=reality&pbk=FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI&sid=c662ca5c26ebe0cc&sni=turk-04.file-rkat.online&path=%2Fpublic%2F7457e26e&mode=packet-up&fp=safari#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20xhttp%2Freality%20turk-04.file-rkat.online%3A443%20%232
 vless://b6bb120a-b681-43a4-a454-f9e2dcb435e2@turk-04.file-rkat.online:443?type=xhttp&security=reality&pbk=FxpBoFph9_zDrPXaJbHb-DF8Z2dfA1Yiz6_NGSpLUiI&sid=c662ca5c26ebe0cc&sni=turk-04.file-rkat.online&path=%2Fpublic%2F7457e26e&mode=packet-up&fp=ios#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20xhttp%2Freality%20turk-04.file-rkat.online%3A443%20%233
+vless://0a7b0365-cf6e-4f19-8938-ec7cf8d1330c@01--ir.napsternetx.ir:1014?mode=stream-up&path=/assets&security=none&encryption=mlkem768x25519plus.native.0rtt.R9j5g75DV8zcpqID3zCuG7yb1frQjYlt0UC5a_fwTRA&extra={"sessionIDKey":"100-1000"}&host=skyroom.online&type=xhttp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20xhttp%2Fnone%2Benc%2001--ir.napsternetx.ir%3A1014

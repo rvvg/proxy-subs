@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gU0U=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTMgMjE6MjggVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-13 21:28 UTC, 4 proxies, best first
-trojan://YrWCbRBJFwGbvr0dZPozW-pxMsa9e9zQ@se-1.telecomconnect.org:448?type=grpc&security=tls&sni=se-1.telecomconnect.org&fp=safari&alpn=h2&serviceName=TrojanGRPC#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20trojan%20grpc%2Ftls%20se-1.telecomconnect.org%3A448
+# updated 2026-12-14 03:29 UTC, 4 proxies, best first
+vless://f293c0fd-08eb-ea60-97f2-3d6f09d6dea7@wifi-se.pinkworld.online:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=eh.vk.com&pbk=8MsnbzzhOSrPRzuOZ93WoH9dpTMaMu0g5MC99eaGLTA&sid=f9577fd72143e7db&fp=chrome#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20wifi-se.pinkworld.online%3A443
+vless://2db59737-1954-4c83-83a3-d093a05731e5@assets.nyakawai.shop:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=assets.nyakawai.shop&pbk=Z3_tLvDtWVRRtD4BtmIoFjlKe7GhsWFx9CRcER3EmXI&sid=f8acaeba13c7b24d&fp=firefox#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20assets.nyakawai.shop%3A443
 vless://de524ff2-56a8-4854-b0d5-a0e531979510@179.254.130.158:2053?encryption=none&type=xhttp&security=tls&sni=179.254.130.158&fp=chrome&alpn=h2&path=%2Fassets%2Fstream-7e92c4%2F&host=stream.flagman.click&mode=auto#%F0%9F%87%B8%F0%9F%87%AA%20SE%20vless%20xhttp%2Ftls%20179.254.130.158%3A2053
-vless://c3d5e795-ecee-4263-a014-fd1ef7daa33a@179.254.130.59:2053?type=xhttp&security=tls&fp=firefox&sni=179.254.130.59&path=%2Fassets%2Fstream-7e92c4%2F&host=stream.flagman.click&mode=auto&encryption=none#%F0%9F%87%B8%F0%9F%87%AA%20SE%20vless%20xhttp%2Ftls%20179.254.130.59%3A2053
 vless://34c54270-9f99-4b87-9a84-6967430ea396@109.71.245.128:41006?flow=xtls-rprx-vision&security=reality&sni=wf3.sondore.com&fp=edge&pbk=6wEcjCOgl-LIN9otQ_UJgRQYLFlnKTEjdYnnqjj5cRY&sid=911debda80e7b51b&type=raw#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20109.71.245.128%3A41006
