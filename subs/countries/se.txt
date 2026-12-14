@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gU0U=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMDk6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMTU6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-14 09:33 UTC, 6 proxies, best first
-vless://06e1172f-2bf8-4cb6-8a4e-7f690c2d2fc7@bug.ladybug.su:80?type=grpc&security=tls&sni=cdn.juk.su&fp=firefox&alpn=h2&serviceName=grpc#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20grpc%2Ftls%20bug.ladybug.su%3A80
-vless://11ac7798-38f8-460c-adb4-b56f1192ebcf@thunder.676767676767.ru:443?type=xhttp&security=reality&sni=thunder.676767676767.ru&pbk=ouO0CybQsKxcL78Di9xxYyeh-03Zkx6vRqROQdbJHxM&fp=firefox&path=%2Fassets%2Fv3%2Fthunder&mode=auto#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20xhttp%2Freality%20thunder.676767676767.ru%3A443
-vless://50414e45-4c5f-5a45-5553-64fa4cf9e334@104.17.116.71:8443?path=%2Fstream%2FPANEL_ZEUS%2F64fa4cf9e334%2Floc-1&security=tls&host=ztzo10e1uczs.pasargad7.workers.dev&type=ws&sni=ztzo10e1uczs.pasargad7.workers.dev#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20ws%2Ftls%20104.17.116.71%3A8443
+# updated 2026-12-14 15:34 UTC, 3 proxies, best first
 vless://bf14dc50-e9f2-49fd-8642-620446edeafb@saas.sin.fan:443?host=v1-24z.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=v1-24z.pages.dev&type=ws#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20saas.sin.fan%3A443
-vless://43da38b6-16fa-47ee-a872-c225f6d7121c@172.66.0.118:443?fp=chrome&host=senflarelink-node-zg8qg8.pages.dev&path=%2F&security=tls&sni=senflarelink-node-zg8qg8.pages.dev&type=ws#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20172.66.0.118%3A443
-vless://43da38b6-16fa-47ee-a872-c225f6d7121c@saas.sin.fan:443?fp=chrome&host=senflarelink-node-arfoc4.pages.dev&path=%2F&security=tls&sni=senflarelink-node-arfoc4.pages.dev&type=ws#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20saas.sin.fan%3A443%20%232
+vless://eb49d7c0-b97f-470a-86eb-323587467980@se2.h1cloud.net:25197?security=reality&encryption=none&pbk=-QaVWObsnxBPIZ1FGPjg1dytH4SX1mmN9u3zfNTvcAI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn-se.floweb.club&sid=0e42f92eaceaebd1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20raw%2Freality%20se2.h1cloud.net%3A25197
+vless://11ac7798-38f8-460c-adb4-b56f1192ebcf@thunder.676767676767.ru:443?mode=auto&path=%2Fassets%2Fv3%2Fthunder&security=reality&encryption=none&pbk=ouO0CybQsKxcL78Di9xxYyeh-03Zkx6vRqROQdbJHxM&fp=firefox&type=xhttp&sni=thunder.676767676767.ru#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20xhttp%2Freality%20thunder.676767676767.ru%3A443

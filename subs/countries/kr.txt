@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1I=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMDk6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTQgMTU6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-14 09:33 UTC, 1 proxies, best first
+# updated 2026-12-14 15:34 UTC, 3 proxies, best first
+vless://43da38b6-16fa-47ee-a872-c225f6d7121c@218.158.12.192:12229?security=tls&fp=chrome&sni=senflarelink-node-ks438z.pages.dev&type=ws&headerType=none&host=senflarelink-node-ks438z.pages.dev&path=%2F&encryption=none#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Incheon%20vless%20ws%2Ftls%20218.158.12.192%3A12229
+vless://43da38b6-16fa-47ee-a872-c225f6d7121c@14.53.223.159:12238?security=tls&fp=chrome&sni=senflarelink-node-bwi392.pages.dev&type=ws&headerType=none&host=senflarelink-node-bwi392.pages.dev&path=%2F&encryption=none#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Incheon%20vless%20ws%2Ftls%2014.53.223.159%3A12238
 ss://YWVzLTI1Ni1nY206TmVrb0NsYXVkZUtvcmVhbjIwMjYh@203.236.144.48:8388#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Sejong%20ss%20203.236.144.48%3A8388
