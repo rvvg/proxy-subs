@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ0E=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTUgMTU6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTUgMjE6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-15 15:31 UTC, 4 proxies, best first
+# updated 2026-12-15 21:29 UTC, 4 proxies, best first
 ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@192.99.151.230:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%20192.99.151.230%3A8388
+vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@b3.j-7.de5.net:443?type=grpc&serviceName=VyNWTp6dx5EIQoWFFzoPYaU1&security=tls&sni=b3.j-7.de5.net&fp=chrome#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ottawa%20vless%20grpc%2Ftls%20b3.j-7.de5.net%3A443
+vless://3d67e89a-d1ec-4c9d-b177-f67356190a44@b9.j-7.de5.net:443?encryption=none&security=tls&sni=b9.j-7.de5.net&fp=chrome&alpn=h2%2Chttp%2F1.1&type=grpc&authority=b9.j-7.de5.net&serviceName=VyNWTp6dx5EIQoWFFzoPYaU1&mode=gun#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ottawa%20vless%20grpc%2Ftls%20b9.j-7.de5.net%3A443
 ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.222.136.236:8882#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%2051.222.136.236%3A8882
-vless://1be81e37-1c56-443f-a4b1-74fa9e9eea6c@g3.0000999.kdns.fr:443?security=tls&type=xhttp&path=%2Fehf7e9IoiN0MaEwU2IJ0Tclq17&host=g3.0000999.kdns.fr&packetEncoding=xudp&alpn=h3&sni=g3.0000999.kdns.fr&fp=chrome&mode=auto&encryption=none#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ottawa%20vless%20xhttp%2Ftls%20g3.0000999.kdns.fr%3A443
-vless://08e0fcf7-5509-4bc8-8dce-d491bf1739f2@ch2-0.00000065.kdns.fr:443?type=xhttp&security=tls&fp=chrome&sni=ch2-0.00000065.kdns.fr&path=/5hmT4XJHgIToJ8bEG&host=ch2-0.00000065.kdns.fr&mode=auto#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ottawa%20vless%20xhttp%2Ftls%20ch2-0.00000065.kdns.fr%3A443
