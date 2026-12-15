@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQUw=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTUgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTUgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-15 03:29 UTC, 2 proxies, best first
-vless://98ee4378-7ea1-4578-ba6d-c3bbe1d615bb@153.80.254.12:443?security=reality&sni=53bd85t.al4.hopnode.icu&fp=firefox&pbk=R7pi3cUmUp7dVWrB5oYLYTXgRgsU9S1LkOOcBJBHLkc&sid=fef8d77b3ad5bf0b&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20raw%2Freality%20153.80.254.12%3A443
-vless://98ee4378-7ea1-4578-ba6d-c3bbe1d615bb@53bd85t.al4.hopnode.icu:443?type=raw&security=reality&sni=53bd85t.al4.hopnode.icu&pbk=R7pi3cUmUp7dVWrB5oYLYTXgRgsU9S1LkOOcBJBHLkc&sid=fef8d77b3ad5bf0b&fp=chrome&spx=%2F#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20raw%2Freality%2053bd85t.al4.hopnode.icu%3A443
+# updated 2026-12-15 09:31 UTC, 3 proxies, best first
+vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?type=grpc&security=reality&encryption=none&sni=dji.com&fp=firefox&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&sid=09487e55&serviceName=grpc&mode=gun#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20grpc%2Freality%20130.49.189.27%3A443
+vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@130.49.189.27:443?mode=gun&security=reality&encryption=none&pbk=Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0&fp=chrome&type=grpc&serviceName=grpc&sni=dji.com&sid=09487e55#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20grpc%2Freality%20130.49.189.27%3A443%20%232
+vless://e777327e-b885-4aba-9a4f-e0d0fc0986fb@153.80.254.12:443?security=reality&sni=f776ae32.al4.hopnode.icu&fp=firefox&pbk=Py-w6Mv3rwwqYnpFKkK76dKCM_3v_fZQhSF5zmRnJik&sid=dc05dd1014774457#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20raw%2Freality%20153.80.254.12%3A443

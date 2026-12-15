@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gU0U=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTUgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTUgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEwLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,11 +7,14 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-15 03:29 UTC, 7 proxies, best first
+# updated 2026-12-15 09:31 UTC, 10 proxies, best first
 hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20hy2%20hysteria%2Ftls%2Bsalamander%2048.102.166.185%3A443
-vless://3fb10202-7a7c-43e9-90f3-26d4189e0eda@82.24.145.179:443?type=xhttp&security=reality&sni=22c463t.se4.safetunn.shop&pbk=NaLAisz_Ors9yE4swv3u3fDbhzNPJ2x77MHnIEJhSlM&sid=58bc94bb7f0aa13e&fp=firefox&path=%2F&mode=auto#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20xhttp%2Freality%2082.24.145.179%3A443
-vless://3fb10202-7a7c-43e9-90f3-26d4189e0eda@22c463t.se4.safetunn.shop:443?type=xhttp&security=reality&fp=firefox&pbk=NaLAisz_Ors9yE4swv3u3fDbhzNPJ2x77MHnIEJhSlM&sid=58bc94bb7f0aa13e&sni=22c463t.se4.safetunn.shop&mode=auto#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20xhttp%2Freality%2022c463t.se4.safetunn.shop%3A443
-vless://50414e45-4c5f-5a45-5553-64fa4cf9e334@104.17.116.71:443?encryption=none&security=tls&sni=ztzo10e1uczs.pasargad7.workers.dev&type=ws&host=ztzo10e1uczs.pasargad7.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F64fa4cf9e334%2Floc-1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20vless%20ws%2Ftls%20104.17.116.71%3A443
-vless://50414e45-4c5f-5a45-5553-548f3d923efa@92.53.189.245:443?path=%2Fstream%2FPANEL_ZEUS%2F548f3d923efa%2Floc-1&security=tls&host=j8zyajexutxs.gdzliieyu01s.workers.dev&type=ws&sni=j8zyajexutxs.gdzliieyu01s.workers.dev#%F0%9F%87%B8%F0%9F%87%AA%20SE%20vless%20ws%2Ftls%2092.53.189.245%3A443
-vless://ed2221a0-8ffa-4e83-bd7e-d196f0f18bae@179.254.130.106:2053?encryption=none&type=xhttp&security=tls&sni=179.254.130.106&fp=chrome&alpn=h2&path=%2Fassets%2Fstream-7e92c4%2F&host=stream.flagman.click&mode=auto#%F0%9F%87%B8%F0%9F%87%AA%20SE%20vless%20xhttp%2Ftls%20179.254.130.106%3A2053
-vless://6253f178-38bc-4fee-b90a-0a9363be4807@179.254.130.245:2053?encryption=none&type=xhttp&security=tls&sni=179.254.130.245&fp=chrome&alpn=h2&path=%2Fassets%2Fstream-7e92c4%2F&host=stream.flagman.click&mode=auto#%F0%9F%87%B8%F0%9F%87%AA%20SE%20vless%20xhttp%2Ftls%20179.254.130.245%3A2053
+vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@saas.sin.fan:2053?type=ws&security=tls&fp=android&sni=vp21.1145678.xyz&host=vp21.1145678.xyz#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Steninge%20vless%20ws%2Ftls%20saas.sin.fan%3A2053
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@saas.sin.fan:443?host=v1-24z.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=v1-24z.pages.dev&type=ws#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20saas.sin.fan%3A443
+vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.240.35:443?&security=tls&fp=chrome&sni=senflarelink-node-p6rbgp.pages.dev&type=ws&headerType=none&host=senflarelink-node-p6rbgp.pages.dev&path=%2F#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20104.16.240.35%3A443
+vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.249.207:443?fp=chrome&host=senflarelink-node-7353ek.pages.dev&path=%2F&security=tls&sni=senflarelink-node-7353ek.pages.dev&type=ws#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20104.16.249.207%3A443
+vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.240.59:443?&security=tls&fp=chrome&sni=senflarelink-node-6kmkbc.pages.dev&type=ws&headerType=none&host=senflarelink-node-6kmkbc.pages.dev&path=%2F#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20104.16.240.59%3A443
+vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.240.57:443?&security=tls&fp=chrome&sni=senflarelink-node-8cgpqq.pages.dev&type=ws&headerType=none&host=senflarelink-node-8cgpqq.pages.dev&path=%2F#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20104.16.240.57%3A443
+vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@saas.sin.fan:443?type=ws&security=tls&fp=chrome&sni=vp7.1145678.xyz&host=vp7.1145678.xyz#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20saas.sin.fan%3A443%20%232
+vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@104.16.243.52:443?&security=tls&fp=chrome&sni=senflarelink-node-muy1en.pages.dev&type=ws&headerType=none&host=senflarelink-node-muy1en.pages.dev&path=%2F#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20104.16.243.52%3A443
+vless://a4e9d95f-1b2a-4495-aea7-23b35b750643@xin.usfox.qzz.io:443?&security=tls&fp=chrome&sni=senflarelink-node-nkgd6c.pages.dev&type=ws&headerType=none&host=senflarelink-node-nkgd6c.pages.dev&path=%2F#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Sigtuna%20vless%20ws%2Ftls%20xin.usfox.qzz.io%3A443
