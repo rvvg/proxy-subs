@@ -1,0 +1,14 @@
+#profile-title: base64:RnJlZSBWUE4gQ0g=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTUgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-15 03:29 UTC, 4 proxies, best first
+vless://6ea4aaa2-644d-46b1-bafe-d28c08cf3f98@349cb6t.ch3.hopnode.icu:443?encryption=none&type=tcp&security=reality&sni=349cb6t.ch3.hopnode.icu&pbk=UHrATE6TeSYwfOuVDqL-ez1LfXK31xm0XLzNEekzvjM&sid=ccf043064a1ed439&fp=firefox&spx=/#%F0%9F%87%A8%F0%9F%87%AD%20CH%20Lugano%20vless%20raw%2Freality%20349cb6t.ch3.hopnode.icu%3A443
+vless://6ea4aaa2-644d-46b1-bafe-d28c08cf3f98@349cb6t.ch3.hopnode.icu:443?type=raw&security=reality&fp=firefox&pbk=UHrATE6TeSYwfOuVDqL-ez1LfXK31xm0XLzNEekzvjM&sid=ccf043064a1ed439&sni=349cb6t.ch3.hopnode.icu#%F0%9F%87%A8%F0%9F%87%AD%20CH%20Lugano%20vless%20raw%2Freality%20349cb6t.ch3.hopnode.icu%3A443%20%232
+vless://b6bb120a-b681-43a4-a454-f9e2dcb435e2@torr-01.file-rkat.online:443/?type=raw&encryption=none&flow=xtls-rprx-vision&sni=torr-01.file-rkat.online&fp=firefox&security=reality&pbk=DBQ6reEwiaD6tsJabyDDOh1LXn2-O14QeGdgLh1S008&sid=025da50467f65f4d#%F0%9F%87%A8%F0%9F%87%AD%20CH%20Zurich%20vless%20raw%2Freality%20torr-01.file-rkat.online%3A443
+vless://b6bb120a-b681-43a4-a454-f9e2dcb435e2@132.243.162.162:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=torr-01.file-rkat.online&fp=firefox&pbk=DBQ6reEwiaD6tsJabyDDOh1LXn2-O14QeGdgLh1S008&sid=025da50467f65f4d#%F0%9F%87%A8%F0%9F%87%AD%20CH%20Zurich%20vless%20raw%2Freality%20132.243.162.162%3A443
