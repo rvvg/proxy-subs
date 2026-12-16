@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTYgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTYgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-16 03:29 UTC, 2 proxies, best first
-vless://946b94a9-0aad-4054-950d-f5033179698d@ee-node.usel.pro:9443?type=xhttp&security=reality&sni=online.leo-school.uk&pbk=PFfhjDg-4jiO_H11eF1hprxDMR0CQj1vOoSS-DOKEAA&sid=e36102d239fb42de&fp=firefox&path=%2Fpoll%2F&host=online.leo-school.uk&mode=auto#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20xhttp%2Freality%20ee-node.usel.pro%3A9443
+# updated 2026-12-16 09:31 UTC, 3 proxies, best first
+vless://97d77144-5d92-41dd-994c-c4a3004fe4f0@185.12.127.163:443?security=reality&encryption=none&sni=orbit884.quorven.org&fp=firefox&pbk=1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI&sid=e6ceaacce552a2fc&flow=xtls-rprx-vision#%F0%9F%87%AA%F0%9F%87%AA%20EE%20vless%20raw%2Freality%20185.12.127.163%3A443
+vless://97d77144-5d92-41dd-994c-c4a3004fe4f0@orbit884.quorven.org:443?security=reality&encryption=none&sni=orbit884.quorven.org&fp=firefox&pbk=1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI&sid=e6ceaacce552a2fc&flow=xtls-rprx-vision&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20vless%20raw%2Freality%20orbit884.quorven.org%3A443
 vless://55bd4521-3f45-4749-9855-6f37d0140984@83.171.241.164:443?flow=xtls-rprx-vision&security=reality&sni=da1c91t.es2.hopnode.icu&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&sid=495b02e4ce9bacd3#%F0%9F%87%AA%F0%9F%87%AA%20EE%20vless%20raw%2Freality%2083.171.241.164%3A443

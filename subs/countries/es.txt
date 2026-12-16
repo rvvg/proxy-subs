@@ -1,0 +1,13 @@
+#profile-title: base64:RnJlZSBWUE4gRVM=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTYgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-16 09:31 UTC, 3 proxies, best first
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HqvCfh7ggRVMgSWxsZXNjYXMgdm1lc3MgcmF3L3RscyA4MC4xNzQuMTIwLjE3OjEyNzAiLCAiYWRkIjogIjgwLjE3NC4xMjAuMTciLCAicG9ydCI6ICIxMjcwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIn0=
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?encryption=none&security=tls&sni=es1.efv.me&fp=chrome&type=xhttp&path=/api/v2/upload/3fbb8f8682ada65ff65a0ae3&host=es1.efv.me&mode=stream-one#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20xhttp%2Ftls%20es1.efv.me%3A443
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?encryption=none&type=xhttp&security=tls&sni=es1.efv.me&fp=chrome&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&mode=stream-one#%F0%9F%87%AA%F0%9F%87%B8%20ES%20Madrid%20vless%20xhttp%2Ftls%20es1.efv.me%3A443%20%232

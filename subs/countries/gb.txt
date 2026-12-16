@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gR0I=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTYgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTYgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,10 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-16 03:29 UTC, 6 proxies, best first
-vless://f2a73750-3087-48ff-a763-1348c15dce68@medium.com:443?host=rayan-007.maxima.dpdns.org&path=%2F%3Fed%3D2560&security=tls&sni=rayan-007.maxima.dpdns.org&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20vless%20ws%2Ftls%20medium.com%3A443
-vless://ada7e824-5efe-46f9-bbe9-0568f7798800@185.178.208.140:443?security=tls&sni=h1.werfad.online&fp=firefox&type=ws&path=%2Fws%2Fek7Qp2mZ#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20185.178.208.140%3A443
-vless://a3203ef6-5937-4591-9152-5dbfacd4363e@yc-usa.usel.pro:18443?encryption=none&type=xhttp&security=tls&sni=yc-origin-usa.usel.pro&fp=chrome&path=%2Fmedia%2Flibrary%2Fobjects%2F&host=yc-origin-usa.usel.pro&mode=packet-up&extra=%7B%22seqKey%22%3A%22chunk_id%22%2C%22sessionKey%22%3A%22auth%22%2C%22noSSEHeader%22%3Atrue%2C%22xPaddingKey%22%3A%22x_padding%22%2C%22noGRPCHeader%22%3Atrue%2C%22seqPlacement%22%3A%22query%22%2C%22sessionIDKey%22%3A%22auth%22%2C%22xPaddingBytes%22%3A%2250-150%22%2C%22xPaddingHeader%22%3A%22X-Padding%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22sessionIDLength%22%3A%2216-32%22%2C%22sessionPlacement%22%3A%22query%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingPlacement%22%3A%22header%22%2C%22scMaxBufferedPosts%22%3A100%2C%22scMaxEachPostBytes%22%3A3000000%2C%22sessionIDPlacement%22%3A%22query%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22serverMaxHeaderBytes%22%3A32768%7D#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Manchester%20vless%20xhttp%2Ftls%20yc-usa.usel.pro%3A18443
+# updated 2026-12-16 09:31 UTC, 6 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.206.9:19999#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Dunfermline%20ss%20185.176.206.9%3A19999
-vless://24467efb-63b5-4b2c-88d7-33b322b72250@82.24.145.89:443?encryption=none&security=reality&sni=7d75f6x.uk1.hopnode.icu&pbk=aHgDK6nEQqVwG1jg9kw23L0z0_tRJA4pmhNdR8mi8XY&sid=41afb70dce84e1e1&fp=firefox&type=xhttp&path=/e1e26fd0b615&host=7d75f6x.uk1.hopnode.icu&mode=auto#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20xhttp%2Freality%2082.24.145.89%3A443
 vless://24467efb-63b5-4b2c-88d7-33b322b72250@7d75f6x.uk1.hopnode.icu:443?type=xhttp&security=reality&fp=firefox&pbk=aHgDK6nEQqVwG1jg9kw23L0z0_tRJA4pmhNdR8mi8XY&sid=41afb70dce84e1e1&sni=7d75f6x.uk1.hopnode.icu&path=%2Fe1e26fd0b615&mode=auto#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20xhttp%2Freality%207d75f6x.uk1.hopnode.icu%3A443
+vless://24467efb-63b5-4b2c-88d7-33b322b72250@82.24.145.89:443?encryption=none&security=reality&sni=7d75f6x.uk1.hopnode.icu&pbk=aHgDK6nEQqVwG1jg9kw23L0z0_tRJA4pmhNdR8mi8XY&sid=41afb70dce84e1e1&fp=firefox&type=xhttp&path=/e1e26fd0b615&host=7d75f6x.uk1.hopnode.icu&mode=auto#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20xhttp%2Freality%2082.24.145.89%3A443
+vless://f268ab14-c507-48f9-80e6-4ea6f2d0517f@s3-waw3.storage.bymsystems.uk:8443?mode=auto&path=/s3/objects&security=reality&pbk=8c9yGH4Lo6n-B7OO2nvWcNt1_VKEgRHxPL2qdmBEYnc&fp=chrome&type=xhttp&sni=s3-waw3.storage.bymsystems.uk&sid=052c5e9bbb2d3fd5#%F0%9F%87%AC%F0%9F%87%A7%20GB%20Slough%20vless%20xhttp%2Freality%20s3-waw3.storage.bymsystems.uk%3A8443
+vless://41ec94ff-d613-43e7-8dbd-ecafa037e74a@5.104.74.56:8443?security=reality&encryption=none&pbk=puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=forum-nl3-p1.ovchinkasp.ru&sid=6ae2164ee00388c7#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20raw%2Freality%205.104.74.56%3A8443
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@uk1.connectsuite.org:443?path=%2Fcdn-cgi%2Fws&security=tls&type=ws#%F0%9F%87%AC%F0%9F%87%A7%20GB%20London%20vless%20ws%2Ftls%20uk1.connectsuite.org%3A443
