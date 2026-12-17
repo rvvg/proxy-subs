@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTcgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTcgMTU6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-17 09:31 UTC, 4 proxies, best first
-vless://878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed@4a5b77g.lt2.hopnode.icu:443?type=grpc&security=reality&sni=4a5b77g.lt2.hopnode.icu&pbk=9xYwAcECgoarIUROUQfchU4uPC6a0_kyIJIbFWkFv38&sid=f3ce76012350ee61&fp=firefox&spx=%2F&serviceName=5d370734886d#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20grpc%2Freality%204a5b77g.lt2.hopnode.icu%3A443
-vless://878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed@a17580t.lt2.hopnode.icu:443?type=raw&security=reality&sni=a17580t.lt2.hopnode.icu&pbk=zPyfpkPfyJKD_FFBhIvk1Myr3PtXy5myAJ9V7MzCkV8&sid=49c191df0ef63885&fp=firefox&spx=%2F#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20a17580t.lt2.hopnode.icu%3A443
-vless://878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed@4bc6a5x.lt2.hopnode.icu:443?type=xhttp&security=reality&sni=4bc6a5x.lt2.hopnode.icu&pbk=tfg0cPHXpJZf6P5YmHJM2lIbPxsRq_6X2Dt6wKdEDVE&sid=76ea0dc6fc9eeaac&fp=firefox&spx=%2F&path=%2Fac5c89143e45&mode=auto#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%204bc6a5x.lt2.hopnode.icu%3A443
-vless://b18db0e7-ade6-404b-95fa-c6c6f8dab79f@lt-node.usel.pro:443?type=xhttp&security=reality&fp=firefox&pbk=1kC9OqBCnFx66PHX6raCKBy_GBowovAKXUn2ZlKMF1I&sid=5d0c2c3d51e6d1&sni=eec-entertainment.com&path=%2Fmedia%2Flibrary%2Fobjects%2F&host=eec-entertainment.com&mode=auto#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%20lt-node.usel.pro%3A443
+# updated 2026-12-17 15:31 UTC, 1 proxies, best first
+vless://b18db0e7-ade6-404b-95fa-c6c6f8dab79f@lt-node.usel.pro:443?mode=auto&path=%2Fmedia%2Flibrary%2Fobjects%2F&security=reality&encryption=none&pbk=1kC9OqBCnFx66PHX6raCKBy_GBowovAKXUn2ZlKMF1I&host=eec-entertainment.com&fp=firefox&type=xhttp&sni=eec-entertainment.com&sid=5d0c2c3d51e6d1#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%20lt-node.usel.pro%3A443

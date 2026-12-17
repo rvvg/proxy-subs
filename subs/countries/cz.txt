@@ -1,0 +1,11 @@
+#profile-title: base64:RnJlZSBWUE4gQ1o=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTcgMTU6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-17 15:31 UTC, 1 proxies, best first
+vless://be54f849-d393-45c5-beaf-1da20e88ab54@bohemiarelay.top:443?type=grpc&security=tls&sni=bohemiarelay.top&fp=firefox&alpn=h2&serviceName=r7Kp4mN9tQ2v&mode=gun&encryption=none#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20grpc%2Ftls%20bohemiarelay.top%3A443
