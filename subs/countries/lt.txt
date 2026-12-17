@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTYgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTcgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-16 21:30 UTC, 3 proxies, best first
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?encryption=none&security=reality&sni=bdc5a0t.lt4.h1clayd.click&fp=firefox&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2045.15.179.54%3A443
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2045.15.179.54%3A443%20%232
+# updated 2026-12-17 03:29 UTC, 4 proxies, best first
+vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@84.32.215.106:443?type=tcp&security=tls&encryption=none&flow=xtls-rprx-vision&sni=app.streamru19.net&fp=firefox#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20vless%20raw%2Ftls%2084.32.215.106%3A443
+vless://98ee4378-7ea1-4578-ba6d-c3bbe1d615bb@ac41bet.lt1.hopnode.icu:443?type=raw&security=reality&fp=firefox&pbk=6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI&sid=392a64e80208ccbf&sni=ac41bet.lt1.hopnode.icu#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20ac41bet.lt1.hopnode.icu%3A443
 vless://b18db0e7-ade6-404b-95fa-c6c6f8dab79f@lt-node.usel.pro:443?mode=auto&path=%2Fmedia%2Flibrary%2Fobjects%2F&security=reality&encryption=none&pbk=1kC9OqBCnFx66PHX6raCKBy_GBowovAKXUn2ZlKMF1I&host=eec-entertainment.com&fp=firefox&type=xhttp&sni=eec-entertainment.com&sid=5d0c2c3d51e6d1#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%20lt-node.usel.pro%3A443
+vless://98ee4378-7ea1-4578-ba6d-c3bbe1d615bb@109.66.98.77:443?security=reality&fp=firefox&pbk=6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI&sid=392a64e80208ccbf&sni=ac41bet.lt1.hopnode.icu#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20109.66.98.77%3A443
