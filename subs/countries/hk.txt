@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSEs=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTcgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-17 21:31 UTC, 4 proxies, best first
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplYjZjZDRiYy04NjM2LTQzMjYtYmI1Ni0wMGJiYzEzMjBkZTU@hk.juzivpn.icu:2096#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20ss%20hk.juzivpn.icu%3A2096
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.18:19999#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20ss%20151.247.44.18%3A19999
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSEsgSG9uZyBLb25nIHZtZXNzIHJhdy90bHMgMTUxLjI0Ny40NC4xNToxMTM3MSIsICJhZGQiOiAiMTUxLjI0Ny40NC4xNSIsICJwb3J0IjogIjExMzcxIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgInR5cGUiOiAibm9uZSIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIifQ==
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.247.44.16:52014/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&packetEncoding=xudp#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20151.247.44.16%3A52014
+# updated 2026-12-18 03:31 UTC, 3 proxies, best first
+vless://003be168-dcbe-4039-84c3-4af09cf9935e@87.83.105.68:443?security=reality&flow=xtls-rprx-vision&fp=edge&pbk=6xlfoa6iSWENBzvPi1Ia6ye4aPlY0PerAcdYT46GBTM&sid=25a7c4da&sni=v1-dy.ixigua.com#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%2087.83.105.68%3A443
+vless://003be168-dcbe-4039-84c3-4af09cf9935e@112.118.4.76:8443?security=reality&flow=xtls-rprx-vision&fp=edge&pbk=V2rCKOhFBpmJ-ZACA9O9EUB8dQNw5b0QEnykRmHzUj8&sid=744248d1&sni=v1-dy.ixigua.com#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Victoria%20vless%20raw%2Freality%20112.118.4.76%3A8443
+vmess://eyJhZGQiOiAiMTU2LjI0NS4yMzIuMjM5IiwgImlkIjogImIxNWU0ODFkLTE3ZTQtNDFhOC04NGMyLTIzZDRmMDUxNGQ5YSIsICJwb3J0IjogIjM1MDQzIiwgInNjeSI6ICJhdXRvIiwgInYiOiAiMiIsICJuZXQiOiAid3MiLCAiaG9zdCI6ICJ3d3cucHViZ21vYmlsZS5jb20iLCAicGF0aCI6ICIvIiwgInRscyI6ICJub25lIiwgInBzIjogIvCfh63wn4ewIEhLIEhvbmcgS29uZyB2bWVzcyB3cy9ub25lIDE1Ni4yNDUuMjMyLjIzOTozNTA0MyJ9
