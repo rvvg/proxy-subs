@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTVk=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-18 09:32 UTC, 1 proxies, best first
+# updated 2026-12-18 15:33 UTC, 2 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.3.33:19999#%F0%9F%87%B2%F0%9F%87%BE%20MY%20Kuala%20Lumpur%20ss%20152.233.3.33%3A19999
+vless://b0651b2b-9e49-490e-9581-14d0ae09fe1e@my001.dw.sh-cloudflare.sbs:18801?security=reality&flow=xtls-rprx-vision&pbk=9XRImNf-7SIGZXJjckt4rGguanU9znNokQrlHnsaG10&sid=bfe244f6&fp=chrome&sni=cdn-dynmedia-1.microsoft.com&type=raw&host=cdn-dynmedia-1.microsoft.com&path=%2F#%F0%9F%87%B2%F0%9F%87%BE%20MY%20Kuala%20Lumpur%20vless%20raw%2Freality%20my001.dw.sh-cloudflare.sbs%3A18801

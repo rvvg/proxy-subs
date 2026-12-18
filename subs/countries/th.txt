@@ -1,0 +1,12 @@
+#profile-title: base64:RnJlZSBWUE4gVEg=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-18 15:33 UTC, 2 proxies, best first
+vless://b0651b2b-9e49-490e-9581-14d0ae09fe1e@th001.dw.sh-cloudflare.sbs:16609?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cdn-dynmedia-1.microsoft.com&fp=chrome&pbk=Va-mLZT99TK4YqNOWM0aqoqz81EOMGqgWiV5U723dXw&sid=4bfeb91e#%F0%9F%87%B9%F0%9F%87%AD%20TH%20Pak%20Kret%20vless%20raw%2Freality%20th001.dw.sh-cloudflare.sbs%3A16609
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HufCfh60gVEggQmFuZ2tvayB2bWVzcyB3cy9ub25lIDguMjEzLjIxNS42OTo1MzYxMiIsICJhZGQiOiAiOC4yMTMuMjE1LjY5IiwgInBvcnQiOiAiNTM2MTIiLCAiaWQiOiAiNzEyOGY2YzgtNzg1Yi00YjZlLWVhMTktYzU0MzM0ZTM2MzQxIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIiIsICJ0bHMiOiAiIiwgImFscG4iOiAiIiwgInBhdGgiOiAiLzExMSJ9

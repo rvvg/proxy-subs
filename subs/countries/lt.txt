@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-18 09:32 UTC, 2 proxies, best first
-vless://b18db0e7-ade6-404b-95fa-c6c6f8dab79f@187.124.133.134:443?security=reality&sni=eec-entertainment.com&fp=firefox&pbk=1kC9OqBCnFx66PHX6raCKBy_GBowovAKXUn2ZlKMF1I&sid=5d0c2c3d51e6d1&type=xhttp&host=eec-entertainment.com&path=%2Fmedia%2Flibrary%2Fobjects%2F&mode=auto&encryption=none#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%20187.124.133.134%3A443
-vless://b18db0e7-ade6-404b-95fa-c6c6f8dab79f@lt-node.usel.pro:443?mode=auto&path=%2Fmedia%2Flibrary%2Fobjects%2F&security=reality&encryption=none&pbk=1kC9OqBCnFx66PHX6raCKBy_GBowovAKXUn2ZlKMF1I&host=eec-entertainment.com&fp=firefox&type=xhttp&sni=eec-entertainment.com&sid=5d0c2c3d51e6d1#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%20lt-node.usel.pro%3A443
+# updated 2026-12-18 15:33 UTC, 1 proxies, best first
+vless://b18db0e7-ade6-404b-95fa-c6c6f8dab79f@187.124.133.134:443?encryption=none&security=reality&sni=eec-entertainment.com&pbk=1kC9OqBCnFx66PHX6raCKBy_GBowovAKXUn2ZlKMF1I&sid=5d0c2c3d51e6d1&fp=firefox&type=xhttp&path=/media/library/objects/&host=eec-entertainment.com&mode=auto#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%20187.124.133.134%3A443
