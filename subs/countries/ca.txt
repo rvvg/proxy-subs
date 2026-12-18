@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ0E=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEyLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDI2LiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,16 +7,30 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-18 03:31 UTC, 12 proxies, best first
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.108:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.108%3A19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.216:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.216%3A19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.144:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.144%3A19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.99:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.99%3A19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.36:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.36%3A19999
+# updated 2026-12-18 09:32 UTC, 26 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.162:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.162%3A19999
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@192.99.151.230:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%20192.99.151.230%3A8388
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.187:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.187%3A52014
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.187:52014?flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=raw#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.187%3A52014%20%232
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.171:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.171%3A19999
-vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@b5.j-7.de5.net:443?type=xhttp&security=tls&fp=chrome&sni=b5.j-7.de5.net&path=/0RxfjPEiQgJpWTFARPnKBnzHZy&host=b5.j-7.de5.net&mode=auto#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ottawa%20vless%20xhttp%2Ftls%20b5.j-7.de5.net%3A443
-vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@c7.j-8.de5.net:443?security=tls&type=xhttp&path=%2F0RxfjPEiQgJpWTFARPnKBnzHZy&host=c7.j-8.de5.net&packetEncoding=xudp&alpn=h2%2Chttp%2F1.1&sni=c7.j-8.de5.net&fp=chrome&mode=auto&encryption=none#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ottawa%20vless%20xhttp%2Ftls%20c7.j-8.de5.net%3A443
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.234:19999?#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.234%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.144:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.144%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.225:19999?#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.225%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.207:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.207%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.81:19999?#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.81%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.216:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.216%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.90:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.90%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.36:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.36%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.27:19999?#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.27%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.108:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.108%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.45:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.45%3A19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.99:19999#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20ss%20178.93.212.99%3A19999
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.43:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.43%3A52014
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.232:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.232%3A52014
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.232:52014?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&headerType=none#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.232%3A52014%20%232
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.160:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.160%3A52014
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.160:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.160%3A52014%20%232
+ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@192.99.151.230:8388#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Beauharnois-Salaberry%20ss%20192.99.151.230%3A8388
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.43:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.43%3A52014%20%232
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.187:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.187%3A52014
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.142:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.142%3A52014
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.142:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.142%3A52014%20%232
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.93.212.187:52014?flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Toronto%20vless%20raw%2Freality%20178.93.212.187%3A52014%20%232
+vless://67228734-b4a5-4cf2-993a-d8f4b2d2fff4@c1.j-8.de5.net:443?type=xhttp&security=tls&fp=chrome&sni=c1.j-8.de5.net&path=/0RxfjPEiQgJpWTFARPnKBnzHZy&host=c1.j-8.de5.net&mode=auto#%F0%9F%87%A8%F0%9F%87%A6%20CA%20Ottawa%20vless%20xhttp%2Ftls%20c1.j-8.de5.net%3A443
