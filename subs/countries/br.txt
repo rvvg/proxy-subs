@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQlI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-18 15:33 UTC, 5 proxies, best first
+# updated 2026-12-18 21:31 UTC, 5 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@103.14.27.77:19999#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20ss%20103.14.27.77%3A19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@139.64.164.73:19999#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20ss%20139.64.164.73%3A19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@103.14.27.185:19999#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Sao%20Paulo%20ss%20103.14.27.185%3A19999
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.245.115.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Rio%20de%20Janeiro%20vless%20raw%2Freality%20151.245.115.7%3A52014
 vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hp/Cfh7cgQlIgU2FvIFBhdWxvIHZtZXNzIHJhdy90bHMgMTAzLjE0LjI3LjIwNzoxMjcwIiwgImFkZCI6ICIxMDMuMTQuMjcuMjA3IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogIm5vbmUiLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIiLCAicGF0aCI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20iLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.245.115.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Rio%20de%20Janeiro%20vless%20raw%2Freality%20151.245.115.7%3A52014
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.245.115.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%A7%F0%9F%87%B7%20BR%20Rio%20de%20Janeiro%20vless%20raw%2Freality%20151.245.115.7%3A52014%20%232
