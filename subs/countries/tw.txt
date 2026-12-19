@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFc=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTkgMTU6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTkgMjE6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-19 15:34 UTC, 6 proxies, best first
+# updated 2026-12-19 21:34 UTC, 2 proxies, best first
+hysteria2://VUSfwox0erdmfxJR@83.147.15.125:36001?sni=tw-akile-2.apcwjtnmuwembbfzmxqx.cc#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Taipei%20hy2%20hysteria%2Ftls%2083.147.15.125%3A36001
 trojan://V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk@iikk.j7qe.47mb.a.rros.cc:9444?allowInsecure=1&sni=iikk.j7qe.47mb.a.rros.cc&type=tcp#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20raw%2Ftls%20iikk.j7qe.47mb.a.rros.cc%3A9444
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&fp=chrome#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%201.165.9.27%3A443
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&host=zephyr-tw2.bpca2026.top&path=%2Fimages#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%201.165.9.27%3A443%20%232
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%20zephyr-tw2.bpca2026.top%3A443
-vless://3ad1cb13-6d2b-43c2-a1e2-0173acd0aef0@twzl04.koumixp.com:5402?type=tcp&security=reality&flow=xtls-rprx-vision&sni=dl.google.com&fp=chrome&pbk=UltQ-MZIsRq5wUIQA5SehrWY8P4rK3w5QgWDb1hWV2E&sid=968278#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Kaohsiung%20vless%20raw%2Freality%20twzl04.koumixp.com%3A5402
-trojan://6327b57c-699b-408f-ae67-e5bcca6a29d2@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%20zephyr-tw2.bpca2026.top%3A443%20%232
