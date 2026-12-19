@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFc=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTkgMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTkgMDk6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,11 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-19 03:31 UTC, 7 proxies, best first
-trojan://847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1@pqhinet.lajichang.xyz:2053?allowInsecure=1&sni=bing.com&type=tcp#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20raw%2Ftls%20pqhinet.lajichang.xyz%3A2053
+# updated 2026-12-19 09:33 UTC, 4 proxies, best first
+trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&host=zephyr-tw2.bpca2026.top&path=%2Fimages#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%201.165.9.27%3A443
 trojan://V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk@iikk.j7qe.47mb.a.rros.cc:9444?allowInsecure=1&sni=iikk.j7qe.47mb.a.rros.cc&type=tcp#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20raw%2Ftls%20iikk.j7qe.47mb.a.rros.cc%3A9444
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&fp=chrome#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%201.165.9.27%3A443
-trojan://6327b57c-699b-408f-ae67-e5bcca6a29d2@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%20zephyr-tw2.bpca2026.top%3A443
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@zephyr-tw2.bpca2026.top:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&host=zephyr-tw2.bpca2026.top&allowInsecure=1#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%20zephyr-tw2.bpca2026.top%3A443%20%232
-trojan://6327b57c-699b-408f-ae67-e5bcca6a29d2@zephyr-tw2.bpca2026.top:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&host=zephyr-tw2.bpca2026.top&allowInsecure=1#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%20zephyr-tw2.bpca2026.top%3A443%20%233
-trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@1.165.9.27:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&host=zephyr-tw2.bpca2026.top&path=%2Fimages#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%201.165.9.27%3A443%20%232
+trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@zephyr-tw2.bpca2026.top:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&host=zephyr-tw2.bpca2026.top&allowInsecure=1#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%20zephyr-tw2.bpca2026.top%3A443
+trojan://6327b57c-699b-408f-ae67-e5bcca6a29d2@zephyr-tw2.bpca2026.top:443?security=tls&sni=zephyr-tw2.bpca2026.top&type=ws&path=%2Fimages&host=zephyr-tw2.bpca2026.top&allowInsecure=1#%F0%9F%87%B9%F0%9F%87%BC%20TW%20Chang-hua%20trojan%20ws%2Ftls%20zephyr-tw2.bpca2026.top%3A443%20%232
