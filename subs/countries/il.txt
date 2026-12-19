@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSUw=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTggMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTkgMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-18 21:31 UTC, 3 proxies, best first
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.176.255.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%AE%F0%9F%87%B1%20IL%20Tel-Aviv%20vless%20raw%2Freality%2079.176.255.7%3A52014
+# updated 2026-12-19 03:31 UTC, 4 proxies, best first
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.176.255.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%F0%9F%87%AE%F0%9F%87%B1%20IL%20Tel-Aviv%20vless%20raw%2Freality%2079.176.255.7%3A52014
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.176.255.16:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%AE%F0%9F%87%B1%20IL%20Tel-Aviv%20vless%20raw%2Freality%2079.176.255.16%3A52014
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.176.255.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&path=%2F#%F0%9F%87%AE%F0%9F%87%B1%20IL%20Tel-Aviv%20vless%20raw%2Freality%2079.176.255.7%3A52014%20%232
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@79.176.255.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%AE%F0%9F%87%B1%20IL%20Tel-Aviv%20vless%20raw%2Freality%2079.176.255.7%3A52014%20%232
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@oqvcwy1me.szf-1ebtukit4v5o-node.552213.xyz:14105?type=tcp&security=reality&flow=xtls-rprx-vision&sni=makona.is&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208#%F0%9F%87%AE%F0%9F%87%B1%20IL%20Jerusalem%20vless%20raw%2Freality%20oqvcwy1me.szf-1ebtukit4v5o-node.552213.xyz%3A14105

@@ -1,0 +1,13 @@
+#profile-title: base64:RnJlZSBWUE4gTkc=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTkgMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-19 03:31 UTC, 3 proxies, best first
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@kniyre00e.szf-1ebtukit4v5o-node.552213.xyz:32105?type=tcp&security=reality&flow=xtls-rprx-vision&sni=makona.is&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208#%F0%9F%87%B3%F0%9F%87%AC%20NG%20Lagos%20vless%20raw%2Freality%20kniyre00e.szf-1ebtukit4v5o-node.552213.xyz%3A32105
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@op1w7huse.szf-1ebtukit4v5o-node.552213.xyz:32105?type=tcp&security=reality&flow=xtls-rprx-vision&sni=makona.is&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208#%F0%9F%87%B3%F0%9F%87%AC%20NG%20Lagos%20vless%20raw%2Freality%20op1w7huse.szf-1ebtukit4v5o-node.552213.xyz%3A32105
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@nzf0gzgce.szf-1ebtukit4v5o-node.552213.xyz:32105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&encryption=none&type=tcp#%F0%9F%87%B3%F0%9F%87%AC%20NG%20Lagos%20vless%20raw%2Freality%20nzf0gzgce.szf-1ebtukit4v5o-node.552213.xyz%3A32105
