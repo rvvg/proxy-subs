@@ -1,0 +1,11 @@
+#profile-title: base64:RnJlZSBWUE4gTUs=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMDk6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-20 09:35 UTC, 1 proxies, best first
+vless://611f7695-ade0-48e5-89ff-ba60e8c6f164@116.206.95.179:2093?encryption=none&type=grpc&security=reality&sni=archive.copperfield-notes.uk&pbk=hax4xqilnSWr_YIRSRm5xpmHogZRqirT9DYcZkSbxnk&sid=08aa19e2&fp=firefox&serviceName=cas-mk&mode=multi#%F0%9F%87%B2%F0%9F%87%B0%20MK%20Skopje%20vless%20grpc%2Freality%20116.206.95.179%3A2093

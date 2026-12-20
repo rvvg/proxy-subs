@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQUw=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMDk6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-20 03:30 UTC, 2 proxies, best first
-vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@714b03401f10.salzivo.ir:443?security=reality&type=raw&flow=xtls-rprx-vision&sni=developers.cloudflare.com&fp=chrome&pbk=8s16vF0bPYQ4ckXbr0OlKCxFFCORbim7vhWgq2sSmWg&sid=043f64fd27f38c59&spx=%2Fddd4367b0e96617#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20raw%2Freality%20714b03401f10.salzivo.ir%3A443
-vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@78.46.234.30:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8s16vF0bPYQ4ckXbr0OlKCxFFCORbim7vhWgq2sSmWg&sid=043f64fd27f38c59&sni=developers.cloudflare.com&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20raw%2Freality%2078.46.234.30%3A443
+# updated 2026-12-20 09:35 UTC, 4 proxies, best first
+vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@167.233.182.140:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=y0ag4t.qevdul.ir#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20raw%2Ftls%20167.233.182.140%3A443
+vless://611f7695-ade0-48e5-89ff-ba60e8c6f164@116.206.95.179:2087?encryption=none&type=grpc&security=reality&serviceName=cas-al&sni=archive.copperfield-notes.uk&fp=firefox&pbk=5F6ar_Wx2SBE7ZGyrIb_MCILSIELrsWIIrcWnuw_o2Y&sid=b7e61aaf#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20grpc%2Freality%20116.206.95.179%3A2087
+vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@0beb557c63.xorvia.ir:443?encryption=none&security=tls&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=y0ag4t.qevdul.ir&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20raw%2Ftls%200beb557c63.xorvia.ir%3A443
+vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@0beb557c63.xorvia.ir:443?type=raw&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=y0ag4t.qevdul.ir#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20raw%2Ftls%200beb557c63.xorvia.ir%3A443%20%232
