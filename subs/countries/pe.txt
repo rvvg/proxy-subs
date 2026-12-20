@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUEU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-20 15:32 UTC, 2 proxies, best first
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@82.47.13.18:19999#%F0%9F%87%B5%F0%9F%87%AA%20PE%20Lima%20ss%2082.47.13.18%3A19999
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh6ogUEUgTGltYSB2bWVzcyByYXcvdGxzIDgyLjQ3LjEzLjE3OjEyNzAiLCAiYWRkIjogIjgyLjQ3LjEzLjE3IiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9
+# updated 2026-12-20 21:32 UTC, 2 proxies, best first
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.47.13.18:19999?udp=1#%F0%9F%87%B5%F0%9F%87%AA%20PE%20Lima%20ss%2082.47.13.18%3A19999
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh6ogUEUgTGltYSB2bWVzcyByYXcvdGxzIDgyLjQ3LjEzLjE3OjEyNzAiLCAiYWRkIjogIjgyLjQ3LjEzLjE3IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJuYW1lIjogIlBFIPCfh7Xwn4eqIHwgQFJheWRpa2FseCB8IDkwOTVBQyJ9
