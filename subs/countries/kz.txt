@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTkgMjE6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,11 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-19 21:34 UTC, 4 proxies, best first
-vless://40006064-c52a-403e-a8d5-18a6def100ab@168.113.128.68:20107?flow=xtls-rprx-vision&security=tls&sni=giantbarrel.net&alpn=h2%2Chttp%2F1.1&fp=firefox&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Astana%20vless%20raw%2Ftls%20168.113.128.68%3A20107
-vless://9e5ca0ff-2d8d-49cb-9e4f-c3a82231cfc2@38.180.207.237:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=kz2.nfnpx.online&fp=firefox&pbk=dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418&sid=c47eebaddf019503#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%2038.180.207.237%3A443
-vless://474782bd-2aa0-0002-be18-c0ad6e8154ee@93.152.217.60:443?security=tls&sni=harrierteam.nemoi-self.co.uk&fp=firefox&type=ws&path=%2Fmedia%2Fws%2F#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Karagandy%20vless%20ws%2Ftls%2093.152.217.60%3A443
-vless://662b3dc7-5b29-4993-a623-61d75826a615@85.198.66.15:243?encryption=none&flow=xtls-rprx-vision&security=reality&sni=luxe.warsa.site&pbk=u60VyvMtx43qZ4LXAax3MYpwCPIhmUJaCcCw4912Bk4&sid=f30326a091ba43cd&fp=firefox&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%2085.198.66.15%3A243
+# updated 2026-12-20 03:30 UTC, 7 proxies, best first
+vless://547b0dfa-58f8-4e5a-b87a-bf41d5be4672@94.247.134.140:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=D5whLSfpx0Lwl-1BS0XtYSw9gAXTtX8yJfp3NA-Sxno&sid=529c7c2cb6159266&sni=kz.aether-runet.top#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%2094.247.134.140%3A443
+vless://9e5ca0ff-2d8d-49cb-9e4f-c3a82231cfc2@38.180.207.237:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418&sid=c47eebaddf019503&sni=kz2.nfnpx.online#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%2038.180.207.237%3A443
+vless://f52e953a-b687-413f-9c61-83940eef7d95@188.130.238.209:8443?security=reality&fp=firefox&pbk=gNIk9M0_JAgXNkEoWxPFBkZYyLBSbXEyRgpTg63W8xE&sid=19aa25f681923dc8&sni=2.dzen-kz-1.com#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Pavlodar%20vless%20raw%2Freality%20188.130.238.209%3A8443
+vless://d933b758-88b8-48d7-9381-8c464afc3aa8@82.41.30.154:443?flow=xtls-rprx-vision&security=reality&sni=kzconverter.grandfree.net&fp=firefox&pbk=1p10oE7CA9kF1GfVojXL-dFEZcLWOUe_o3kzZ7wkMh0&sid=2ba424279b&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%2082.41.30.154%3A443
+vless://1b768f77-07f9-4cf8-9ab5-3f6e702e963a@188.130.238.209:8443?security=reality&fp=firefox&pbk=gNIk9M0_JAgXNkEoWxPFBkZYyLBSbXEyRgpTg63W8xE&sid=19aa25f681923dc8&sni=2.dzen-kz-1.com#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Pavlodar%20vless%20raw%2Freality%20188.130.238.209%3A8443%20%232
+vless://d314c3c7-b8a1-4353-8266-3f5396146e4f@82.202.157.252:443?flow=xtls-rprx-vision&security=tls&sni=kz.greatecloud.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Ftls%2082.202.157.252%3A443
+vless://662b3dc7-5b29-4993-a623-61d75826a615@85.198.66.15:243?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=luxe.warsa.site&fp=firefox&pbk=u60VyvMtx43qZ4LXAax3MYpwCPIhmUJaCcCw4912Bk4&sid=f30326a091ba43cd#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%2085.198.66.15%3A243

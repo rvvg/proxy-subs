@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTkgMjE6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDkuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,13 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-19 21:34 UTC, 1 proxies, best first
+# updated 2026-12-20 03:30 UTC, 9 proxies, best first
+hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.214.156:443/?sni=hy-lt-443.w-mebel.pro#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20hy2%20hysteria%2Ftls%2084.32.214.156%3A443
+hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.214.165:443/?sni=hy-lt-443.w-mebel.pro#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20hy2%20hysteria%2Ftls%2084.32.214.165%3A443
+hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.209.60:443/?sni=hy-lt-443.w-mebel.pro#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20hy2%20hysteria%2Ftls%2084.32.209.60%3A443
+vless://abd77544-5413-40a2-a66d-c95de47cd2eb@89.106.4.35:443?type=grpc&security=tls&encryption=none&sni=us.afrolitva.com&fp=firefox&alpn=h2%2Chttp%2F1.1&serviceName=app.v1.SyncService&mode=gun#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20vless%20grpc%2Ftls%2089.106.4.35%3A443
 vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&fp=firefox&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20157.22.192.234%3A443
+vless://4801f849-2af0-408c-8669-e7d3f5b1ee2a@139.28.233.235:55555?flow=xtls-rprx-vision&security=reality&sni=lit1.sauntres.top&fp=firefox&pbk=6fwpt8WW46VND7VgVV5lQSteCUgJsZbRR092VDZ2nFs&encryption=none&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20139.28.233.235%3A55555
+vless://4801f849-2af0-408c-8669-e7d3f5b1ee2a@45.66.165.56:55555?flow=xtls-rprx-vision&security=reality&sni=litva2.oues.top&fp=firefox&pbk=6fwpt8WW46VND7VgVV5lQSteCUgJsZbRR092VDZ2nFs&encryption=none&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2045.66.165.56%3A55555
+vless://4801f849-2af0-408c-8669-e7d3f5b1ee2a@139.28.233.246:55555?flow=xtls-rprx-vision&security=reality&sni=litv13.oues.top&fp=firefox&pbk=6fwpt8WW46VND7VgVV5lQSteCUgJsZbRR092VDZ2nFs&encryption=none&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20139.28.233.246%3A55555
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=none&fp=chrome&type=tcp&sni=bdc5a0t.lt4.h1clayd.click&sid=0b7a02ad3ef5b4e3#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2045.15.179.54%3A443

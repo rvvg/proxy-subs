@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMTkgMjE6MzQgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-19 21:34 UTC, 2 proxies, best first
-vless://58724194-8ef7-4930-9417-cca12f24dcd1@52d7a8x.ee2.dunmore.icu:443?encryption=none&type=xhttp&security=reality&sni=52d7a8x.ee2.dunmore.icu&pbk=SsfOLaNGkivJNyc7DsrZ4JPO9ncEnrMZj8ID8b8O-ng&sid=cbe330de8068ee56&fp=firefox&spx=%2F&path=%2F553c8dfae104&mode=auto#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20xhttp%2Freality%2052d7a8x.ee2.dunmore.icu%3A443
+# updated 2026-12-20 03:30 UTC, 3 proxies, best first
+vless://4801f849-2af0-408c-8669-e7d3f5b1ee2a@94.183.170.138:55555?flow=xtls-rprx-vision&security=reality&sni=est3.oues.top&fp=firefox&pbk=6fwpt8WW46VND7VgVV5lQSteCUgJsZbRR092VDZ2nFs&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%2094.183.170.138%3A55555
 vless://58724194-8ef7-4930-9417-cca12f24dcd1@a108bdg.ee2.dunmore.icu:443?type=grpc&security=reality&fp=firefox&pbk=TUBQ4VuLQBuhY8ss67jXlduyqo8QC42mHyj6d690YXk&sid=3f6b5f2ec2cba90e&sni=a108bdg.ee2.dunmore.icu&serviceName=28931f595cd0&spx=%2F#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20grpc%2Freality%20a108bdg.ee2.dunmore.icu%3A443
+vless://58724194-8ef7-4930-9417-cca12f24dcd1@52d7a8x.ee2.dunmore.icu:443?encryption=none&type=xhttp&security=reality&sni=52d7a8x.ee2.dunmore.icu&pbk=SsfOLaNGkivJNyc7DsrZ4JPO9ncEnrMZj8ID8b8O-ng&sid=cbe330de8068ee56&fp=firefox&spx=%2F&path=%2F553c8dfae104&mode=auto#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20xhttp%2Freality%2052d7a8x.ee2.dunmore.icu%3A443

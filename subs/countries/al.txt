@@ -1,0 +1,12 @@
+#profile-title: base64:RnJlZSBWUE4gQUw=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-20 03:30 UTC, 2 proxies, best first
+vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@714b03401f10.salzivo.ir:443?security=reality&type=raw&flow=xtls-rprx-vision&sni=developers.cloudflare.com&fp=chrome&pbk=8s16vF0bPYQ4ckXbr0OlKCxFFCORbim7vhWgq2sSmWg&sid=043f64fd27f38c59&spx=%2Fddd4367b0e96617#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20raw%2Freality%20714b03401f10.salzivo.ir%3A443
+vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@78.46.234.30:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=8s16vF0bPYQ4ckXbr0OlKCxFFCORbim7vhWgq2sSmWg&sid=043f64fd27f38c59&sni=developers.cloudflare.com&encryption=none&type=tcp#%F0%9F%87%A6%F0%9F%87%B1%20AL%20Tirana%20vless%20raw%2Freality%2078.46.234.30%3A443
