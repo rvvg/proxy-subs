@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMDk6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDE1LiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,19 +7,10 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-20 09:35 UTC, 15 proxies, best first
-hysteria2://5f9bc9fb-5e7b-46de-b745-b30ebdf2827d@5.175.136.248:443?sni=parcelgamma.ratethatrestaurant.org&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%205.175.136.248%3A443
-hysteria2://5f9bc9fb-5e7b-46de-b745-b30ebdf2827d@194.146.47.110:443?sni=decoderkernel.newbuzideas.org&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20hy2%20hysteria%2Ftls%20194.146.47.110%3A443
-vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com%2F%3FTelegram---mehrosaboran&headerType=http&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20tr.subscriptionservice.ir%3A8443
-vless://1f34b473-d499-486b-ab48-a8eb31c9b03f@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=http&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20tr.subscriptionservice.ir%3A8443%20%232
-vless://58d748a2-496e-4fe8-b308-34c531db2fd5@193.42.127.83:8443?security=tls&sni=193.42.127.83&alpn=h2&fp=qq#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Ftls%20193.42.127.83%3A8443
+# updated 2026-12-20 15:32 UTC, 6 proxies, best first
+vless://525d0004-f81a-49bb-bfab-4fe8e1a8b1ae@143.246.136.17:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&fp=firefox&headerType=http&path=%2F#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20143.246.136.17%3A8443
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.7:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20168.222.66.7%3A52014
-vless://4456db90-4a2a-4065-bb8f-76b17b9d6c59@185.226.93.161:443?security=reality&pbk=mbc1oIzhMQNbF-qhzI2-k6hYazW2-NIz9IpxK1LMeBs&fp=chrome&spx=%2F482751fe8bdd0d5&type=raw&sni=www.cloudflare.com&sid=993cbfd915013bd4#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20185.226.93.161%3A443
-vless://9fe64adc-6f6c-4593-9578-dc2ffa4eb2e5@206.1.103.76:11665?security=reality&encryption=none&pbk=Qf5HxRUvIfxRKciJ9vl1ivm4E6sWkX8pu07ETfJxrBk&headerType=none&fp=chrome&spx=/d1cebda5989dc42&type=tcp&sni=shop.amd.com&sid=553a4cb721c387b8#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20206.1.103.76%3A11665
-vless://58d748a2-496e-4fe8-b308-34c531db2fd5@193.42.127.83:8443?security=tls&sni=193.42.127.83&alpn=h2&fp=chrome#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Ftls%20193.42.127.83%3A8443%20%232
-vless://611f7695-ade0-48e5-89ff-ba60e8c6f164@116.206.95.179:10443?encryption=none&type=grpc&security=reality&sni=archive.copperfield-notes.uk&pbk=kqDSPkwII5bZySu0wH946NywwY_lXeb5j0uIvawGwTg&sid=9404dce2&fp=firefox&serviceName=cas-tr&mode=multi#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20grpc%2Freality%20116.206.95.179%3A10443
 vless://7d136cb1-7132-422b-9e2b-22891d0159e3@pnl.tiop.site:8080?security=reality&pbk=6YRAZYaTH1yoByofVzGaWxpqBHzcVCXAElCMzgJf8xk&fp=chrome&spx=%2F67c5623585112a6&type=raw&sni=beta.www.cloudflare.com&sid=f4f0cf#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20pnl.tiop.site%3A8080
-vless://7d136cb1-7132-422b-9e2b-22891d0159e3@206.1.103.201:8080?type=tcp&security=reality&encryption=none&sni=beta.www.cloudflare.com&fp=firefox&pbk=6YRAZYaTH1yoByofVzGaWxpqBHzcVCXAElCMzgJf8xk&sid=f4f0cf#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20206.1.103.201%3A8080
+vless://611f7695-ade0-48e5-89ff-ba60e8c6f164@116.206.95.179:10443?encryption=none&type=grpc&security=reality&sni=archive.copperfield-notes.uk&pbk=kqDSPkwII5bZySu0wH946NywwY_lXeb5j0uIvawGwTg&sid=9404dce2&fp=firefox&serviceName=cas-tr&mode=multi#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20grpc%2Freality%20116.206.95.179%3A10443
+vless://7d136cb1-7132-422b-9e2b-22891d0159e3@206.1.103.201:8080?type=raw&flow=&sni=beta.www.cloudflare.com&fp=firefox&security=reality&pbk=6YRAZYaTH1yoByofVzGaWxpqBHzcVCXAElCMzgJf8xk&sid=f4f0cf#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20206.1.103.201%3A8080
 vless://7d136cb1-7132-422b-9e2b-22891d0159e3@pnl.tiop.site:443?security=reality&pbk=9ueTBramoqJ-03CCR9TghWwC_A-k6NfiPwGB-GcNsHk&fp=chrome&spx=%2F40e85c259434c36&type=raw&sni=yellowpages.amazon.com&sid=5c626d669162#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20pnl.tiop.site%3A443
-vless://9fe64adc-6f6c-4593-9578-dc2ffa4eb2e5@206.1.103.76:11665?type=tcp&security=reality&sni=shop.amd.com&fp=chrome&pbk=Qf5HxRUvIfxRKciJ9vl1ivm4E6sWkX8pu07ETfJxrBk&sid=553a4cb721c387b8#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20206.1.103.76%3A11665%20%232
-vless://7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30@5.75.219.30:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=rcnlhy.qevdul.ir&encryption=none&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Ftls%205.75.219.30%3A443

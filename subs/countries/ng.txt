@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTkc=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMDk6MzUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjAgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-20 09:35 UTC, 4 proxies, best first
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@31.57.98.9:19999#%F0%9F%87%B3%F0%9F%87%AC%20NG%20Lagos%20ss%2031.57.98.9%3A19999
+# updated 2026-12-20 15:32 UTC, 4 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@31.57.98.18:19999#%F0%9F%87%B3%F0%9F%87%AC%20NG%20Lagos%20ss%2031.57.98.18%3A19999
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%B3%F0%9F%87%AC%20NG%20Lagos%20vless%20raw%2Freality%2031.57.98.7%3A52014
 vmess://eyJhZGQiOiAiMzEuNTcuOTguNiIsICJhaWQiOiAwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicG9ydCI6IDExMzcxLCAicHMiOiAi8J+Hs/Cfh6wgTkcgTGFnb3Mgdm1lc3MgcmF3L3RscyAzMS41Ny45OC42OjExMzcxIiwgInNjeSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@31.57.98.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%B3%F0%9F%87%AC%20NG%20Lagos%20vless%20raw%2Freality%2031.57.98.7%3A52014
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@31.57.98.9:19999#%F0%9F%87%B3%F0%9F%87%AC%20NG%20Lagos%20ss%2031.57.98.9%3A19999
