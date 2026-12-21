@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gWkE=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjEgMDk6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjEgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-21 09:33 UTC, 4 proxies, best first
+# updated 2026-12-21 15:32 UTC, 4 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.217.207.18:19999#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Johannesburg%20ss%20217.217.207.18%3A19999
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.217.207.16:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Johannesburg%20vless%20raw%2Freality%20217.217.207.16%3A52014
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.217.207.7:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Johannesburg%20vless%20raw%2Freality%20217.217.207.7%3A52014

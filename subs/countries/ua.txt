@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVUE=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjEgMDk6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjEgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-21 09:33 UTC, 4 proxies, best first
+# updated 2026-12-21 15:32 UTC, 4 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.237.9:19999#%F0%9F%87%BA%F0%9F%87%A6%20UA%20Kyiv%20ss%20178.94.237.9%3A19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMTQzLjI0NC40Ni4yNDE6MTk5OTk=#%F0%9F%87%BA%F0%9F%87%A6%20UA%20Kyiv%20ss%20143.244.46.241%3A19999
 vmess://eyJhZGQiOiAiMTc4Ljk0LjIzNy44IiwgImFpZCI6IDAsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfh7rwn4emIFVBIEt5aXYgdm1lc3MgcmF3L3RscyAxNzguOTQuMjM3Ljg6MTI3MCIsICJzY3kiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==
