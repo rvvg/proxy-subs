@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjIgMDk6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjIgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-22 09:33 UTC, 4 proxies, best first
-vless://9c93a379-81da-40ca-9dc8-05a9f7e63ef0@31.76.104.236:11443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=t4nUImI52AuYuVYx0Wv-VHxX--IA9ROdnS2GRURKTXE&security=reality&sid=670701520d072fba&sni=104.165.205.11&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%2031.76.104.236%3A11443
-vless://9c93a379-81da-40ca-9dc8-05a9f7e63ef0@31.76.104.236:11443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=104.165.205.11&pbk=t4nUImI52AuYuVYx0Wv-VHxX--IA9ROdnS2GRURKTXE&sid=670701520d072fba&fp=firefox#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%2031.76.104.236%3A11443%20%232
+# updated 2026-12-22 15:32 UTC, 4 proxies, best first
+vless://be9c4d17-8af3-4d48-aedf-c939158d1691@31.76.104.177:11443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=104.165.205.16&pbk=LO0uXoSfKt_Aac1id60D9IvEx7g4oCSj714qUSyvj0I&sid=1191b77700247bd1&fp=firefox&encryption=none#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%2031.76.104.177%3A11443
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@lve.chick-chirik.com:443?security=reality&encryption=none&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lv-forward-test.chick-chirik.com&sid=14cb261561314187#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20lve.chick-chirik.com%3A443
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@lve.chick-chirik.com:443?security=reality&encryption=none&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=lv-forward-test.chick-chirik.com&sid=14cb261561314187#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20lve.chick-chirik.com%3A443%20%232
+vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@194.55.245.93:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=lv-forward-test.chick-chirik.com&fp=firefox&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&sid=14cb261561314187&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20194.55.245.93%3A443
