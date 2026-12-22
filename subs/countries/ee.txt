@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjEgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjIgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-21 21:31 UTC, 4 proxies, best first
-vless://5fef2cf9-85b0-44fb-a8bb-511700b18b04@ee.edge.jettunnel.cc:443?type=grpc&security=reality&encryption=none&sni=ee.edge.jettunnel.cc&fp=firefox&pbk=0b1H94-ijxtildqWTIpOnlNWNGAqwPFVTbAl_flHrxI&sid=809632663635bb2c&spx=%2F&serviceName=npam-ee-r2-d2acef55aa5b&mode=gun#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20grpc%2Freality%20ee.edge.jettunnel.cc%3A443
-vless://3b548865-f2c7-42cd-b55a-a79bf3c3ce75@201.24.52.133:8443?flow=xtls-rprx-vision&security=reality&sni=video.buzz-client.ru&pbk=0B_rhiA4vktXF_kvI4uTrRy8Z5Dgq7oz8SK9uzXa2iU&sid=741677f4a174cfe9&fp=qq#%F0%9F%87%AA%F0%9F%87%AA%20EE%20vless%20raw%2Freality%20201.24.52.133%3A8443
-vless://35484903-0498-47d5-ac77-696b84e06754@185.206.250.201:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=tay81Q8kUjAVwjBOzSlUgsoOiFrQTLfcmNFOn46d9xY&sid=da4d87fa&sni=lxbx.noodiexzhhfbd.zip#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20185.206.250.201%3A443
-vless://3b548865-f2c7-42cd-b55a-a79bf3c3ce75@201.24.52.133:8443?flow=xtls-rprx-vision&security=reality&sni=video.buzz-client.ru&pbk=0B_rhiA4vktXF_kvI4uTrRy8Z5Dgq7oz8SK9uzXa2iU&sid=741677f4a174cfe9&fp=ios#%F0%9F%87%AA%F0%9F%87%AA%20EE%20vless%20raw%2Freality%20201.24.52.133%3A8443%20%232
+# updated 2026-12-22 03:32 UTC, 2 proxies, best first
+vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?encryption=none&security=reality&sni=4d4f0et.ee5.tidalnest.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%204d4f0et.ee5.tidalnest.shop%3A443
+vless://35484903-0498-47d5-ac77-696b84e06754@185.206.250.201:443?flow=xtls-rprx-vision&security=reality&sni=lxbx.noodiexzhhfbd.zip&fp=firefox&pbk=tay81Q8kUjAVwjBOzSlUgsoOiFrQTLfcmNFOn46d9xY&sid=da4d87fa#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20185.206.250.201%3A443

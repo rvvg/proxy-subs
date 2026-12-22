@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjEgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjIgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-21 21:31 UTC, 4 proxies, best first
+# updated 2026-12-22 03:32 UTC, 3 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@155.117.215.9:19999?udp=1#%F0%9F%87%A6%F0%9F%87%BA%20AU%20ss%20155.117.215.9%3A19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@155.117.215.18:19999#%F0%9F%87%A6%F0%9F%87%BA%20AU%20ss%20155.117.215.18%3A19999
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.49.7:52014?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A6%F0%9F%87%BA%20AU%20vless%20raw%2Freality%2082.110.49.7%3A52014
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HpvCfh7ogQVUgU3lkbmV5IHZtZXNzIHJhdy9ub25lIHJlcy5yb21hcGFuZWwuaXI6MjA2NiIsICJhZGQiOiAicmVzLnJvbWFwYW5lbC5pciIsICJwb3J0IjogIjIwNjYiLCAiaWQiOiAiZTMzMDBiNTktYTA4Ni00ZmIxLWFiZDUtMGFhMWFkODljZDdiIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICIiLCAidGxzIjogIiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.215.16:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A6%F0%9F%87%BA%20AU%20vless%20raw%2Freality%20155.117.215.16%3A52014
