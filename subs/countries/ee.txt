@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjIgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjIgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-22 15:32 UTC, 4 proxies, best first
-vless://3736a333-65ab-4d59-a7c8-6f2023b4c930@daa92e0e9a3f276b529e6a07.excloud.fun:25012?type=grpc&security=tls&sni=daa92e0e9a3f276b529e6a07.excloud.fun&fp=chrome&alpn=h2&serviceName=grpc#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20grpc%2Ftls%20daa92e0e9a3f276b529e6a07.excloud.fun%3A25012
+# updated 2026-12-22 21:31 UTC, 4 proxies, best first
+vless://e15cf973-ea3f-4414-8872-47e886354356@48.102.218.208:9443?security=reality&sni=www.abb.com&fp=ios&pbk=wSZ-HG-c86AH8sHhf8Sv4gyLODSO-Dt2hpNtbdmjI0s&sid=f091cfa65c1fabc3&type=grpc&serviceName=grpc&mode=gun#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20grpc%2Freality%2048.102.218.208%3A9443
+vless://e15cf973-ea3f-4414-8872-47e886354356@48.102.218.208:2083?security=reality&sni=www.abb.com&fp=ios&pbk=wSZ-HG-c86AH8sHhf8Sv4gyLODSO-Dt2hpNtbdmjI0s&sid=f091cfa65c1fabc3&type=xhttp&path=%2F&mode=auto#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20xhttp%2Freality%2048.102.218.208%3A2083
 vless://63752397-93b6-4508-960e-d02af372e220@4d4f0et.ee5.tidalnest.shop:443?encryption=none&security=reality&sni=4d4f0et.ee5.tidalnest.shop&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&sid=e8295d03424ff37a&fp=firefox&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%204d4f0et.ee5.tidalnest.shop%3A443
-vless://938f151f-4906-42be-a462-630575f27c85@194.76.114.110:443?type=raw&flow=xtls-rprx-vision&sni=ee01.importmsk.org&fp=firefox&security=reality&pbk=JRvrwtcTPe6IJPg6GYCxLl2wefVHByD6fd_jZod8jk8&sid=f015891af294adaf#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20194.76.114.110%3A443
-vless://938f151f-4906-42be-a462-630575f27c85@ee01-a.importmsk.org:443?type=raw&flow=xtls-rprx-vision&sni=ee01.importmsk.org&fp=firefox&security=reality&pbk=JRvrwtcTPe6IJPg6GYCxLl2wefVHByD6fd_jZod8jk8&sid=f015891af294adaf#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20ee01-a.importmsk.org%3A443
+hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@daa92e0e9a3f276b529e6a07.excloud.fun:25005?sni=daa92e0e9a3f276b529e6a07.excloud.fun&fp=chrome&alpn=h3#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20hy2%20hysteria%2Ftls%20daa92e0e9a3f276b529e6a07.excloud.fun%3A25005
