@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4g0J7QutC10LDQvdC40Y8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjMgMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjMgMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-23 03:31 UTC, 5 proxies, best first
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@155.117.215.18:19999#%F0%9F%87%A6%F0%9F%87%BA%20AU%20ss%20155.117.215.18%3A19999
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@155.117.215.9:19999#%F0%9F%87%A6%F0%9F%87%BA%20AU%20ss%20155.117.215.9%3A19999
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpyb1JSc2VNOExOOEVBOWM2ejJ5V2pp@13.211.199.210:18173#%F0%9F%87%A6%F0%9F%87%BA%20AU%20Sydney%20ss%2013.211.199.210%3A18173
+# updated 2026-12-23 09:32 UTC, 1 proxies, best first
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.241.36.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B3%F0%9F%87%BF%20NZ%20Auckland%20vless%20raw%2Freality%20151.241.36.16%3A52014
-vmess://eyJhZGQiOiAiMTU4LjE3My4xOC4yMDgiLCAiYWlkIjogIjAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicG9ydCI6ICIxMjcwIiwgInBzIjogIvCfh6bwn4e6IEFVIFN5ZG5leSB2bWVzcyByYXcvdGxzIDE1OC4xNzMuMTguMjA4OjEyNzAiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIn0=
