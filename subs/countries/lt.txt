@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjMgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjQgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDkuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,13 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-23 21:31 UTC, 6 proxies, best first
+# updated 2026-12-24 03:30 UTC, 9 proxies, best first
+vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@84.32.215.27:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lt.bvps.cloud&fp=firefox&security=reality&pbk=U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ&sid=8cb4b6e9719e#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20vless%20raw%2Freality%2084.32.215.27%3A443
+vless://de84ebc1-b565-4036-8bdd-5e6e3612a516@93.115.24.245:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=lt.caminoso.com&fp=firefox&security=reality&pbk=jz3Op12vkRb1rBSiTh3Qn8MA2gnTJRZRYGBfd6dL4jE&sid=#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20vless%20raw%2Freality%2093.115.24.245%3A443
 vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@82.24.154.143:443?security=reality&sni=1e2008t.lt2.hopnode.icu&fp=firefox&pbk=m0dXr7T_MNjMBgPJMP2U6va36AH2-1oKfsGrcCcqSiY&sid=3a0b3002ea05630c&type=grpc&serviceName=b88445b32578&mode=gun#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20grpc%2Freality%2082.24.154.143%3A443
+vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@1e2008t.lt2.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=m0dXr7T_MNjMBgPJMP2U6va36AH2-1oKfsGrcCcqSiY&sid=3a0b3002ea05630c&sni=1e2008t.lt2.hopnode.icu&serviceName=b88445b32578&spx=%2F#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20grpc%2Freality%201e2008t.lt2.hopnode.icu%3A443
+vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@4d4958x.lt2.hopnode.icu:443?type=xhttp&security=reality&encryption=none&sni=4d4958x.lt2.hopnode.icu&fp=firefox&pbk=YpM4xvMxV20s8ZYOAgIBnumOV87BW3WxnZwdSaW_KAo&sid=e237d4d1ce837be3&spx=%2F&path=%2Fcda3ff3ca314&host=4d4958x.lt2.hopnode.icu&mode=auto#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%204d4958x.lt2.hopnode.icu%3A443
+vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@82.41.162.187:443?security=reality&sni=4d4958x.lt2.hopnode.icu&fp=firefox&pbk=YpM4xvMxV20s8ZYOAgIBnumOV87BW3WxnZwdSaW_KAo&sid=e237d4d1ce837be3&spx=/&type=xhttp&mode=auto&path=/cda3ff3ca314#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%2082.41.162.187%3A443
 vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@82.24.154.143:443?type=xhttp&security=reality&fp=firefox&pbk=YpM4xvMxV20s8ZYOAgIBnumOV87BW3WxnZwdSaW_KAo&sid=e237d4d1ce837be3&sni=4d4958x.lt2.hopnode.icu&path=/cda3ff3ca314&mode=auto#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%2082.24.154.143%3A443
-vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@4d4958x.lt2.hopnode.icu:443?security=reality&sni=4d4958x.lt2.hopnode.icu&fp=firefox&pbk=YpM4xvMxV20s8ZYOAgIBnumOV87BW3WxnZwdSaW_KAo&sid=e237d4d1ce837be3&spx=%2F&type=xhttp&mode=auto&path=%2Fcda3ff3ca314#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%204d4958x.lt2.hopnode.icu%3A443
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt3.h1clayd.click:443?fp=random&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&security=reality&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt3.h1clayd.click&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20bdc5a0t.lt3.h1clayd.click%3A443
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?fp=chrome&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&security=reality&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt4.h1clayd.click&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2045.15.179.54%3A443
+vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@4d4958x.lt2.hopnode.icu:443?security=reality&sni=4d4958x.lt2.hopnode.icu&fp=firefox&pbk=YpM4xvMxV20s8ZYOAgIBnumOV87BW3WxnZwdSaW_KAo&sid=e237d4d1ce837be3&spx=%2F&type=xhttp&mode=auto&path=%2Fcda3ff3ca314#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%204d4958x.lt2.hopnode.icu%3A443%20%232
 vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@84.75.64.61:443?security=reality&encryption=none&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&headerType=&fp=chrome&type=tcp&sni=bdc5a0t.lt3.h1clayd.click&sid=0b7a02ad3ef5b4e3#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2084.75.64.61%3A443

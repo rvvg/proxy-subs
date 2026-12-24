@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjMgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjQgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-23 21:31 UTC, 5 proxies, best first
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.146.124.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%2091.146.124.7%3A52014
+# updated 2026-12-24 03:30 UTC, 4 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.146.124.9:19999?udp=1#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20ss%2091.146.124.9%3A19999
 vmess://eyJhZGQiOiAiOTEuMTQ2LjEyNC44IiwgImFpZCI6ICIwIiwgImFscG4iOiBudWxsLCAiZnAiOiBudWxsLCAiaG9zdCI6IG51bGwsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJ2MmdvIHwg8J+HqPCfh78gQ1ogfCBWTUVTUyB8IDU0NyIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfh6jwn4e/IENaIFByYWd1ZSB2bWVzcyByYXcvdGxzIDkxLjE0Ni4xMjQuODoxMjcwIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiBudWxsLCAidiI6IG51bGx9
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.247.88.18:19999#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20ss%20151.247.88.18%3A19999
-vless://621d16b8-9070-4208-946c-03fc8f2b606d@b.anzgopronet.com:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=b.anzgopronet.com&pbk=0AVsyS7udTbxKRdSyQ2rtFC63icDQOVWq8FvAhhU-WY&sid=58fbcddfaae3ade9&fp=firefox#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20b.anzgopronet.com%3A443
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.146.124.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%2091.146.124.7%3A52014
+vless://21eec5ae-e1df-4515-94ea-675afcf9432f@silverlake-photo.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=silverlake-photo.xyz&pbk=fvLamyXa1Jq9G0QXvr0eAJB8lGOwmgBm3mHhn8QaCgg&sid=141fd6905e355611&fp=firefox#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20silverlake-photo.xyz%3A443
