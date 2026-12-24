@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjQgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjQgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-24 03:30 UTC, 4 proxies, best first
+# updated 2026-12-24 09:31 UTC, 4 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.40.166.18:19999#%F0%9F%87%A6%F0%9F%87%B7%20AR%20Buenos%20Aires%20ss%2089.40.166.18%3A19999
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A6%F0%9F%87%B7%20AR%20Buenos%20Aires%20vless%20raw%2Freality%2089.40.166.7%3A52014
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%F0%9F%87%A6%F0%9F%87%B7%20AR%20Buenos%20Aires%20vless%20raw%2Freality%2089.40.166.7%3A52014%20%232
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A6%F0%9F%87%B7%20AR%20Buenos%20Aires%20vless%20raw%2Freality%2089.40.166.7%3A52014%20%233
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%F0%9F%87%A6%F0%9F%87%B7%20AR%20Buenos%20Aires%20vless%20raw%2Freality%2089.40.166.7%3A52014
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&spx=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A6%F0%9F%87%B7%20AR%20Buenos%20Aires%20vless%20raw%2Freality%2089.40.166.7%3A52014%20%232
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A6%F0%9F%87%B7%20AR%20Buenos%20Aires%20vless%20raw%2Freality%2089.40.166.7%3A52014%20%233
