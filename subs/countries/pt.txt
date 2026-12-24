@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjQgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjQgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-24 09:31 UTC, 2 proxies, best first
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HtfCfh7kgUFQgTGlzYm9uIHZtZXNzIHJhdy90bHMgMTg1LjIzMS4yMzMuMTQ2OjEyNzAiLCAiYWRkIjogIjE4NS4yMzEuMjMzLjE0NiIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogImZpcmVmb3gifQ==
-vless://129a2b07-4539-03ec-82f9-458aed4969a3@5.42.96.196:18443?flow=xtls-rprx-vision&security=reality&sni=ru1.rupanel.top&fp=firefox&pbk=rIdNHXmSPNmJTmtQnY5TwaQL2IcJgqD5z-VSWTDFBHo&sid=ba72496a1e23e1bc&encryption=none&type=tcp#%F0%9F%87%B5%F0%9F%87%B9%20PT%20Viana%20do%20Castelo%20vless%20raw%2Freality%205.42.96.196%3A18443
+# updated 2026-12-24 15:32 UTC, 1 proxies, best first
+vmess://eyJhZGQiOiAiMTg1LjIzMS4yMzMuMTQ2IiwgImFpZCI6ICIwIiwgImZwIjogImZpcmVmb3giLCAiaG9zdCI6ICIiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIxMjcwIiwgInBzIjogIvCfh7Xwn4e5IFBUIExpc2JvbiB2bWVzcyByYXcvdGxzIDE4NS4yMzEuMjMzLjE0NjoxMjcwIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==
