@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjQgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjQgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-24 15:32 UTC, 4 proxies, best first
-vmess://eyJhZGQiOiAiMTUzLjUyLjkyLjIyOSIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJTd2FnTWVsaSIsICJpZCI6ICJhOThhMWU1Ni0xZTY3LTQxYTgtODU0ZC0xZmFiNTM3NjAwMTkiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICJTd2FnTWVsaSIsICJwY3MiOiAiIiwgInBvcnQiOiAxMTY1MiwgInBzIjogIvCfh7nwn4e3IFRSIElzdGFuYnVsIHZtZXNzIHdzL25vbmUgMTUzLjUyLjkyLjIyOToxMTY1MiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAiLS0tIiwgInYiOiAiMiIsICJ2Y24iOiAiIiwgIm5hbWUiOiAidjJnbyB8IPCfh7rwn4e4IFVTIHwgVk1FU1MgfCAxMzU0In0=
-vless://507138da-7e9c-45e5-b72c-2afacab290a5@206.1.101.79:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&headerType=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&security=reality&sni=tr01.importmsk.org&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20206.1.101.79%3A443
-vmess://eyJhZGQiOiAiVFIuU3dhZ1ZpcC5zYnMiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiU3dhZ01lbGkiLCAiaWQiOiAiYTk4YTFlNTYtMWU2Ny00MWE4LTg1NGQtMWZhYjUzNzYwMDE5IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiU3dhZ01lbGkiLCAicG9ydCI6ICIxMTY1MiIsICJwcyI6ICLwn4e58J+HtyBUUiBJc3RhbmJ1bCB2bWVzcyB3cy9ub25lIFRSLlN3YWdWaXAuc2JzOjExNjUyIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIi0tLSIsICJ2IjogIjIifQ==
-vless://9aa0bb8a-f24d-4643-b503-eaf08723ac79@153.52.92.229:36574/?type=tcp&encryption=none&flow=&sni=play.google.com&fp=firefox&security=reality&pbk=-oAT0auURwFSR3EpeBGxX45B1LpMiwjncFzPxzymVj0&sid=ee67d8#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20153.52.92.229%3A36574
+# updated 2026-12-24 21:31 UTC, 4 proxies, best first
+vless://a1c778c0-e423-44b0-9c4c-2bf890d25e79@78.159.240.243:10026?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=raw#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2078.159.240.243%3A10026
+vmess://eyJhZGQiOiAiMTUzLjUyLjkyLjIyOSIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJTd2FnTWVsaSIsICJpZCI6ICJhOThhMWU1Ni0xZTY3LTQxYTgtODU0ZC0xZmFiNTM3NjAwMTkiLCAiaW5zZWN1cmUiOiAiMCIsICJuYW1lIjogInYyZ28gfCDwn4e68J+HuCBVUyB8IFZNRVNTIHwgMTM1NCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICJTd2FnTWVsaSIsICJwY3MiOiAiIiwgInBvcnQiOiAxMTY1MiwgInBzIjogIvCfh7nwn4e3IFRSIElzdGFuYnVsIHZtZXNzIHdzL25vbmUgMTUzLjUyLjkyLjIyOToxMTY1MiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAiLS0tIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0=
+vless://9aa0bb8a-f24d-4643-b503-eaf08723ac79@153.52.92.229:36574?security=reality&encryption=none&pbk=-oAT0auURwFSR3EpeBGxX45B1LpMiwjncFzPxzymVj0&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=ee67d8#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20153.52.92.229%3A36574
+vless://9aa0bb8a-f24d-4643-b503-eaf08723ac79@153.52.92.229:36574?security=reality&encryption=none&pbk=-oAT0auURwFSR3EpeBGxX45B1LpMiwjncFzPxzymVj0&headerType=none&fp=firefox&type=tcp&sni=play.google.com&sid=ee67d8#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20153.52.92.229%3A36574%20%232
