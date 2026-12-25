@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-25 09:31 UTC, 4 proxies, best first
+# updated 2026-12-25 15:33 UTC, 1 proxies, best first
 vless://7914b0c4-dbef-437c-8034-13f45ea204ea@84.32.215.100:443?flow=xtls-rprx-vision&security=reality&sni=ltnew.aether-runet.top&fp=firefox&pbk=vrcsm8L_tY7sNbnCEdLCEjOthh_w9bdWS3wFPgsIomk&sid=4fa44664f6a566d3#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20vless%20raw%2Freality%2084.32.215.100%3A443
-vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@5.35.93.204:19467?security=reality&sni=5.35.93.204&fp=firefox&pbk=DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc&sid=c39ac10c96e3f8e2&type=xhttp&path=%2Fvectra-xhttp-test&mode=auto#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%205.35.93.204%3A19467
-vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@5.35.93.204:19466?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&pbk=DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc&sid=c39ac10c96e3f8e2&spx=%2F&fp=chrome#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%205.35.93.204%3A19466
-vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@5.35.93.204:19467?encryption=none&type=xhttp&security=reality&sni=5.35.93.204&pbk=DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc&sid=c39ac10c96e3f8e2&spx=%2F&path=%2Fvectra-xhttp-test&mode=auto&fp=chrome#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%205.35.93.204%3A19467%20%232

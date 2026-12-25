@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-25 09:31 UTC, 4 proxies, best first
-vless://a82ec5f3-043b-4f0b-a12e-6c81414fd0bc@95.85.242.236:443?flow=xtls-rprx-vision&security=reality&sni=ee2247.maxleshax.icu&fp=firefox&pbk=E7-12G4vLAzENlMKjTRWbp4wtVJkEHonOx2uNUI87Rk&sid=4bb7d24e7ac4002a#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%2095.85.242.236%3A443
+# updated 2026-12-25 15:33 UTC, 2 proxies, best first
 vless://f9f26b6f-f237-46f6-9eab-fc348c913f4f@179.254.115.246:35443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q&security=reality&sid=9fc3bd7cfb5bf8ff&sni=esta2.skiki.pro&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20179.254.115.246%3A35443
 vless://2fdf0aa3-2133-471b-a20e-c1abcf3fee74@84.75.64.121:443?flow=xtls-rprx-vision&security=reality&sni=652d3et.ee5.h1clayd.shop&fp=firefox&pbk=O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk&sid=4d74686c4207cc92#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%2084.75.64.121%3A443
-vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@5.35.93.204:19465?type=xhttp&security=reality&fp=chrome&pbk=O56yIoApcXd9LP_J-pdpCB4wjA-Bs72lCdo-3IciGG8&sid=020709fcf2a06031&sni=5.35.93.204&path=%2Fvectra-xhttp-test&mode=auto&encryption=none#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20xhttp%2Freality%205.35.93.204%3A19465

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTUQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-25 09:31 UTC, 4 proxies, best first
+# updated 2026-12-25 15:33 UTC, 4 proxies, best first
+vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@pilot.shtora-vpn.com:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ&security=reality&sid=49ca80eadf19f50d&sni=pilot.shtora-vpn.com#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20raw%2Freality%20pilot.shtora-vpn.com%3A7443
 vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:7443?security=reality&encryption=none&pbk=PQSXyDPbdyU76rQUAPJnvLTCfwB0W_Z6foQrgrUPCDQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pilot.shtora-vpn.com&sid=49ca80eadf19f50d#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20raw%2Freality%2045.86.86.145%3A7443
-vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@45.86.86.145:8443?alpn=h2%2Chttp/1.1&encryption=none&fp=firefox&host=alvetris.shtoralink.com&mode=packet-up&path=/assets/api/v1/metrics&security=tls&sni=alvetris.shtoralink.com&type=xhttp#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20xhttp%2Ftls%2045.86.86.145%3A8443
-vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@md.shtora-vpn.com:8443?security=tls&encryption=none&sni=md.shtora-vpn.com&fp=firefox&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Fassets%2Fapi%2Fv1%2Fmetrics&host=md.shtora-vpn.com&mode=packet-up#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20xhttp%2Ftls%20md.shtora-vpn.com%3A8443
+vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@md.shtora-vpn.com:8443?alpn=h2%2Chttp/1.1&encryption=none&fp=firefox&host=md.shtora-vpn.com&mode=packet-up&path=/assets/api/v1/metrics&security=tls&sni=md.shtora-vpn.com&type=xhttp#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20xhttp%2Ftls%20md.shtora-vpn.com%3A8443
 vless://1c34f8b9-7be0-49ed-a14d-c68ead03fd31@pilot.shtora-vpn.com:8444?alpn=h2%2Chttp/1.1&encryption=none&fp=firefox&host=pilot.shtora-vpn.com&mode=packet-up&path=/assets/api/v1/metrics&security=tls&sni=pilot.shtora-vpn.com&type=xhttp#%F0%9F%87%B2%F0%9F%87%A9%20MD%20Centru%20vless%20xhttp%2Ftls%20pilot.shtora-vpn.com%3A8444
