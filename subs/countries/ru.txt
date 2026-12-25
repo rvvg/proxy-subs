@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUlU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjQgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,12 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-24 21:31 UTC, 4 proxies, best first
+# updated 2026-12-25 03:32 UTC, 8 proxies, best first
 vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?type=raw&security=reality&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&sni=90ac46t.msk1.safetunn.shop#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20russia-tcp.h1.vpnprime.ru%3A443
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp3VkxlR0pOZkRYd3FRZmxMQ1NyeXEy@31.77.143.194:41697#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20ss%2031.77.143.194%3A41697
 vless://82bcaccb-af22-4c66-805b-52f6c975c8d1@45.130.42.227:443?type=xhttp&security=reality&encryption=none&sni=gta6streams.online&fp=firefox&pbk=J8WKDVkTqNxKRXnXHSqUcTFXdM16lYqp1oRuzge96yQ&sid=fdb93de741be710e&path=%2F6ceb7a618276%2Fb3217081&host=gta6streams.online&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Saint%20Petersburg%20vless%20xhttp%2Freality%2045.130.42.227%3A443
-vless://378fe1ae-f8a3-4047-81fe-75df2225c707@31.76.65.68:443?type=xhttp&security=reality&path=%2F7e6832bf8692178f8ac368a3&sni=us1.larp.k.vu&fp=chrome&pbk=NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws&sid=3d42f7a26fea77de&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20xhttp%2Freality%2031.76.65.68%3A443
-vless://378fe1ae-f8a3-4047-81fe-75df2225c707@31.76.65.68:443?encryption=none&type=xhttp&security=reality&path=%2F7e6832bf8692178f8ac368a3&mode=auto&sni=us1.larp.k.vu&fp=firefox&pbk=NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws&sid=3d42f7a26fea77de#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20xhttp%2Freality%2031.76.65.68%3A443%20%232
+vless://378fe1ae-f8a3-4047-81fe-75df2225c707@31.76.65.68:443?type=xhttp&security=reality&path=/7e6832bf8692178f8ac368a3&sni=us1.larp.k.vu&fp=chrome&pbk=NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws&sid=3d42f7a26fea77de#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20xhttp%2Freality%2031.76.65.68%3A443
+vless://378fe1ae-f8a3-4047-81fe-75df2225c707@31.76.65.68:443?type=xhttp&security=reality&path=%2F7e6832bf8692178f8ac368a3&sni=us1.larp.k.vu&fp=firefox&pbk=NHDnXXU9GZBYte7kjOQ5xxEUOHpWcKv2BDkhR9EDFws&sid=3d42f7a26fea77de&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20xhttp%2Freality%2031.76.65.68%3A443%20%232
+vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@109.69.20.151:19478?encryption=none&type=grpc&security=reality&sni=m.vk.com&pbk=yTp9bUl9Y7NPqJWS8cLP4lhmvHw4XcILWQg9F0ZbBwE&sid=c4e81a2b7d90f13e&spx=%2F&serviceName=MediaStreamService&mode=multi&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%20109.69.20.151%3A19478
+vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@109.69.20.151:19464?type=xhttp&security=reality&fp=chrome&pbk=yTp9bUl9Y7NPqJWS8cLP4lhmvHw4XcILWQg9F0ZbBwE&sid=c4e81a2b7d90f13e&sni=109.69.20.151&path=%2Fvectra-xhttp-test&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20xhttp%2Freality%20109.69.20.151%3A19464
+vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@5.35.93.204:19464?type=xhttp&security=reality&fp=chrome&pbk=yTp9bUl9Y7NPqJWS8cLP4lhmvHw4XcILWQg9F0ZbBwE&sid=c4e81a2b7d90f13e&sni=5.35.93.204&path=%2Fvectra-xhttp-test&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20xhttp%2Freality%205.35.93.204%3A19464
