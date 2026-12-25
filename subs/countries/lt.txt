@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-25 15:33 UTC, 1 proxies, best first
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@84.32.215.100:443?flow=xtls-rprx-vision&security=reality&sni=ltnew.aether-runet.top&fp=firefox&pbk=vrcsm8L_tY7sNbnCEdLCEjOthh_w9bdWS3wFPgsIomk&sid=4fa44664f6a566d3#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20vless%20raw%2Freality%2084.32.215.100%3A443
+# updated 2026-12-25 21:31 UTC, 5 proxies, best first
+vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.112.70.144:51812?encryption=none&type=grpc&serviceName=a011cbbf93c9&mode=gun&security=reality&sni=lt.jetstoreapp.ru&fp=firefox&pbk=aCv8AWKo4IHBI5MfpIhcE-13v6UA2fZrlqtVb0Ye4gw&sid=979bdae065ce88f5#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20vless%20grpc%2Freality%20103.112.70.144%3A51812
+vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@84.32.151.173:443?flow=xtls-rprx-vision&fp=firefox&packetEncoding=xudp&pbk=U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ&security=reality&sid=8cb4b6e9719e&sni=lt.bvps.cloud#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20vless%20raw%2Freality%2084.32.151.173%3A443
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?fp=random&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&security=reality&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt4.h1clayd.click&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2045.15.179.54%3A443
+vless://c7e6ab00-89dd-48b5-acf0-759eb3ade519@155.212.185.162:19467?type=xhttp&security=reality&sni=155.212.185.162&pbk=DqcRkXEAPBVMHjRzO3Nh71MipvozvfluQCu-_WOuUXc&sid=c39ac10c96e3f8e2&fp=chrome&spx=%2F&path=%2Fvectra-xhttp-test&mode=auto#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20xhttp%2Freality%20155.212.185.162%3A19467
+vless://a5d47cbf-5cc7-4054-a4af-9db90eb080f1@lt.bvps.cloud:443?security=reality&sni=lt.bvps.cloud&fp=firefox&pbk=U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ&sid=8cb4b6e9719e&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20vless%20raw%2Freality%20lt.bvps.cloud%3A443

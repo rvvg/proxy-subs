@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,10 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-25 15:33 UTC, 6 proxies, best first
-vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@lve.chick-chirik.com:443?security=reality&encryption=none&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lv-forward-test.chick-chirik.com&sid=14cb261561314187#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20lve.chick-chirik.com%3A443
+# updated 2026-12-25 21:31 UTC, 6 proxies, best first
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@194.55.245.93:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=lv-forward-test.chick-chirik.com&fp=firefox&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&sid=14cb261561314187&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20194.55.245.93%3A443
-vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:17443?security=reality&sni=www.samsung.com&fp=firefox&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&type=xhttp&path=/&mode=auto&packetEncoding=xudp&encryption=none#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20144.31.174.188%3A17443
+hysteria2://e7884460-64ad-42d0-895d-119464e309b5@185.236.22.181:443?sni=media.embrofree.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20185.236.22.181%3A443
+vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:2053?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qlEfCPyaZAb_DqUZbd9Rv1jjxeaVKxqWGJkXJ_Gw2WA&security=reality&sid=82c22bbb2ceda071&sni=www.samsung.com&type=tcp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20144.31.174.188%3A2053
+vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:17443?&security=reality&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&fp=firefox&sni=www.samsung.com&type=xhttp#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20144.31.174.188%3A17443
 vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:17443?security=reality&type=xhttp&path=%2F&host=www.samsung.com&packetEncoding=none&sni=www.samsung.com&fp=firefox&sid=f28145401b4f633a&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&mode=auto#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20144.31.174.188%3A17443%20%232
 vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:17443?security=reality&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&fp=chrome&sni=www.samsung.com&type=xhttp&encryption=none#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20xhttp%2Freality%20144.31.174.188%3A17443%20%233
-hysteria2://e7884460-64ad-42d0-895d-119464e309b5@185.236.22.181:443?sni=media.embrofree.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20185.236.22.181%3A443

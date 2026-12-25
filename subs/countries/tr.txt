@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjUgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-25 15:33 UTC, 1 proxies, best first
-vless://d70939ed-0835-4a54-9c8a-d90d0ba0f0c1@pnl.tiop.site:8080?security=reality&encryption=none&pbk=6YRAZYaTH1yoByofVzGaWxpqBHzcVCXAElCMzgJf8xk&headerType=none&fp=chrome&spx=%2Ffd004a1161bc5bd&type=tcp&sni=android.com&sid=f16972a1cc36aa#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20pnl.tiop.site%3A8080
+# updated 2026-12-25 21:31 UTC, 1 proxies, best first
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@13.231.196.219:26105?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&sni=makona.is&encryption=none#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Osmangazi%20vless%20raw%2Freality%2013.231.196.219%3A26105
