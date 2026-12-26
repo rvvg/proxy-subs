@@ -1,0 +1,11 @@
+#profile-title: base64:RnJlZSBWUE4gTk8=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjYgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-26 03:30 UTC, 1 proxies, best first
+vless://57bca256-cc79-5540-a8ab-4fdde2477112@no.d.persion.shop:443?encryption=none&security=reality&sni=gateway.icloud.com&fp=chrome&pbk=W2aPijZI3dUWwrMdJFq4zV0iCGibY57LxGFnks56Nmw&sid=48ad9dce&type=xhttp&mode=stream-up&path=%2Fapi%2Fv2%2Fsync&extra=%7B%22xPaddingBytes%22%3A%2264-256%22%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%228-16%22%2C%22maxConnections%22%3A0%2C%22cMaxReuseTimes%22%3A%22128-256%22%2C%22hMaxRequestTimes%22%3A%22800-1200%22%2C%22hMaxReusableSecs%22%3A%22600-900%22%2C%22hKeepAlivePeriod%22%3A15%7D%7D#%F0%9F%87%B3%F0%9F%87%B4%20NO%20Oslo%20vless%20xhttp%2Freality%20no.d.persion.shop%3A443
