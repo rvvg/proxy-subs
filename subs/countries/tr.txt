@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjYgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjYgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-26 03:30 UTC, 1 proxies, best first
-vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@107.181.155.13:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&headerType=http&path=%2F&packetEncoding=xudp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20107.181.155.13%3A8443
+# updated 2026-12-26 09:31 UTC, 4 proxies, best first
+vless://26327c61-8a57-491d-bb5c-af09ec4c7718@107.181.155.13:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&headerType=http&path=%2F#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20107.181.155.13%3A8443
+vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@107.181.155.13:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&headerType=http&path=%2F&packetEncoding=xudp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20107.181.155.13%3A8443%20%232
+vless://027c1182-73cf-4094-b952-bb64b1d31542@T1.melodifypath.info:20443?encryption=none&security=reality&type=tcp&headerType=none&sni=www.google.com&fp=chrome&pbk=sze0eG-rD5b8z4rMs58huC8-tNzY_v4r9KOl7n9lyCw#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20t1.melodifypath.info%3A20443
+vless://027c1182-73cf-4094-b952-bb64b1d31542@167.104.219.8:20443?security=reality&sni=www.google.com&fp=firefox&pbk=sze0eG-rD5b8z4rMs58huC8-tNzY_v4r9KOl7n9lyCw&encryption=none&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20167.104.219.8%3A20443
