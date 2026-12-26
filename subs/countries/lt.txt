@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjYgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjYgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-26 09:31 UTC, 2 proxies, best first
+# updated 2026-12-26 15:33 UTC, 3 proxies, best first
 vless://1e8ba274-ed2a-4374-bab9-e0f4372af9a7@103.112.70.144:51812?encryption=none&type=grpc&serviceName=a011cbbf93c9&mode=gun&security=reality&sni=lt.jetstoreapp.ru&fp=firefox&pbk=aCv8AWKo4IHBI5MfpIhcE-13v6UA2fZrlqtVb0Ye4gw&sid=979bdae065ce88f5#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Siauliai%20vless%20grpc%2Freality%20103.112.70.144%3A51812
-vless://d96d4e3a-a2ff-4f63-979e-632b79d16fcb@157.22.192.234:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.lamoda.ru&pbk=0QKHNeUlTml7kO4c7nGYQTs8za2_lG1S4m3aRcR0yWg&sid=14b06766e0c1d3b2&fp=chrome&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20157.22.192.234%3A443
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?fp=random&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&security=reality&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt4.h1clayd.click&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%2045.15.179.54%3A443
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt3.h1clayd.click:443?fp=random&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&security=reality&sid=0b7a02ad3ef5b4e3&sni=bdc5a0t.lt3.h1clayd.click&type=tcp#%F0%9F%87%B1%F0%9F%87%B9%20LT%20Vilnius%20vless%20raw%2Freality%20bdc5a0t.lt3.h1clayd.click%3A443

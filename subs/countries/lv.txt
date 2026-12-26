@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTFY=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjYgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjYgMTU6MzMgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-26 09:31 UTC, 3 proxies, best first
+# updated 2026-12-26 15:33 UTC, 3 proxies, best first
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@lve.chick-chirik.com:443?security=reality&encryption=none&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=lv-forward-test.chick-chirik.com&sid=14cb261561314187#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20lve.chick-chirik.com%3A443
 vless://fe46a700-2331-4940-9b05-21c9d5ae87b1@194.55.245.93:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=lv-forward-test.chick-chirik.com&fp=firefox&pbk=OO9Wo9lS8krZGRCqE7LfulT1ge4yUvWL18npqlswynI&sid=14cb261561314187&type=tcp&headerType=none#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20194.55.245.93%3A443
-hysteria2://e7884460-64ad-42d0-895d-119464e309b5@185.236.22.181:443?sni=media.embrofree.org#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20hy2%20hysteria%2Ftls%20185.236.22.181%3A443
+vless://92d4c312-abe8-4a21-82bd-4d68bc9135d8@195.123.215.24:443?flow=xtls-rprx-vision&security=reality&sni=kreativ.meadowlaneatelier.com&fp=firefox&pbk=fF0Cr6U8RVl0ti1lQn4EQ1fGc7-2PUaBJ-p5odjsM0c&sid=3306be60de417551#%F0%9F%87%B1%F0%9F%87%BB%20LV%20Riga%20vless%20raw%2Freality%20195.123.215.24%3A443
