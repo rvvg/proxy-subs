@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjYgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-26 21:32 UTC, 3 proxies, best first
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@b0mqolfse.szf-797q4z0thq1j-node.552213.xyz:21105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Oradea%20vless%20raw%2Freality%20b0mqolfse.szf-797q4z0thq1j-node.552213.xyz%3A21105
+# updated 2026-12-27 03:32 UTC, 5 proxies, best first
+vless://31e35168-4ef3-48ac-adb8-fd001e021a3a@46.28.67.246:443?flow=xtls-rprx-vision&security=reality&sni=ro-cdn.xhttp.dev&fp=firefox&pbk=RHft3k9A1v9U-vt4m5NxZ7CR1tEZDx-IAXdpybHa4gE&sid=4640a2f00a8b7e07#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%2046.28.67.246%3A443
+vless://1b0b3960-e276-404d-8c2c-bb18929773af@45.90.247.247:8443?flow=xtls-rprx-vision&security=reality&sni=fast-speed.online&fp=firefox&pbk=qAdvhy4qsi8Puo9Usbo5ijLuBq3G0F0r6PsnNEh0S1g&sid=7c3f9a21&encryption=none&type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%2045.90.247.247%3A8443
+vless://1b0b3960-e276-404d-8c2c-bb18929773af@45.90.247.247:8444?security=reality&sni=fast-speed.online&fp=firefox&pbk=qAdvhy4qsi8Puo9Usbo5ijLuBq3G0F0r6PsnNEh0S1g&sid=7c3f9a21&type=xhttp&path=%2Fro-a3f6d46524a9&mode=auto&encryption=none#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20xhttp%2Freality%2045.90.247.247%3A8444
 vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@442xp7f3e.szf-797q4z0thq1j-node.552213.xyz:21105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Oradea%20vless%20raw%2Freality%20442xp7f3e.szf-797q4z0thq1j-node.552213.xyz%3A21105
-vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@khmfbu0re.szf-797q4z0thq1j-node.552213.xyz:21105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Oradea%20vless%20raw%2Freality%20khmfbu0re.szf-797q4z0thq1j-node.552213.xyz%3A21105
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@b0mqolfse.szf-797q4z0thq1j-node.552213.xyz:21105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp&encryption=none#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Oradea%20vless%20raw%2Freality%20b0mqolfse.szf-797q4z0thq1j-node.552213.xyz%3A21105

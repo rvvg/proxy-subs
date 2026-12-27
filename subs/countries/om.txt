@@ -1,0 +1,11 @@
+#profile-title: base64:RnJlZSBWUE4gT00=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#profile-update-interval: 6
+#subscription-autoconnect: true
+#subscription-autoconnect-type: lowestdelay
+#subscription-ping-onopen-enabled: true
+#subscriptions-sort-type: ping
+#ping-type: proxy
+#check-url-via-proxy: https://www.gstatic.com/generate_204
+# updated 2026-12-27 03:32 UTC, 1 proxies, best first
+vless://7580c96e-6597-431b-97ae-6fd9e165c2c4@38.54.116.85:443?flow=xtls-rprx-vision&fp=chrome&pbk=MwvejApw98risDNwqhXXIR9_REWhoHaAVv9RoLr5s2w&security=reality&sid=352359a4d52e0dd0&sni=www.ubuntu.com&type=tcp#%F0%9F%87%B4%F0%9F%87%B2%20OM%20Muscat%20vless%20raw%2Freality%2038.54.116.85%3A443
