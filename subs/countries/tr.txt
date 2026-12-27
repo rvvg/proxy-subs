@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjcgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjcgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDkuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,13 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-27 15:32 UTC, 5 proxies, best first
-vless://839ec4a3-d6aa-464c-87d2-026a645b8fda@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&type=tcp&headerType=http&path=%2F&host=play.googleapis.com#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20tr.subscriptionservice.ir%3A8443
-vless://bec1ae7f-b329-4eec-98d2-7b53f36c1d4a@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&type=tcp&headerType=http&path=%2F&host=play.googleapis.com#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20tr.subscriptionservice.ir%3A8443%20%232
-vless://4be71a5d-e218-4eff-9c03-314744957519@38.17.65.162:443?flow=xtls-rprx-vision&security=reality&sni=tr01.importmsk.org&fp=firefox&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2038.17.65.162%3A443
+# updated 2026-12-27 21:32 UTC, 9 proxies, best first
+vless://5875bfda-b470-4691-804a-e408372c9147@5.180.32.230:443?security=reality&sni=t-edge.deep-link.cloud&fp=firefox&pbk=cU1k0QQ-L_gatTpBx75Oe25RmYrxEZfA7Ce6yJd6d2c&sid=9f24b7c183a6de50&type=grpc&serviceName=anycast#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Osmangazi%20vless%20grpc%2Freality%205.180.32.230%3A443
+vless://7249a946-068c-43f8-8ada-29b1868df1d8@107.181.155.13:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&headerType=http&path=%2F#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20107.181.155.13%3A8443
+vless://bec1ae7f-b329-4eec-98d2-7b53f36c1d4a@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&type=tcp&headerType=http&path=%2F&host=play.googleapis.com#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20tr.subscriptionservice.ir%3A8443
+vless://7249a946-068c-43f8-8ada-29b1868df1d8@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=http&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20tr.subscriptionservice.ir%3A8443%20%232
+vless://839ec4a3-d6aa-464c-87d2-026a645b8fda@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&type=tcp&headerType=http&path=%2F&host=play.googleapis.com#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20tr.subscriptionservice.ir%3A8443%20%233
+vless://bec1ae7f-b329-4eec-98d2-7b53f36c1d4a@107.181.155.13:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&headerType=http&path=%2F#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20107.181.155.13%3A8443%20%232
 vless://4be71a5d-e218-4eff-9c03-314744957519@38.17.65.157:443?flow=xtls-rprx-vision&fp=firefox&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&security=reality&sni=tr01.importmsk.org#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2038.17.65.157%3A443
-vless://7249a946-068c-43f8-8ada-29b1868df1d8@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=http&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20tr.subscriptionservice.ir%3A8443%20%233
+vless://4be71a5d-e218-4eff-9c03-314744957519@38.17.65.162:443?flow=xtls-rprx-vision&security=reality&sni=tr01.importmsk.org&fp=firefox&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2038.17.65.162%3A443
+vless://1f95dfa5-feea-461a-a33f-9e9398256643@54a2930ba989.salzivo.ir:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F92d8274680%2F%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&security=tls&encryption=none&insecure=0&host=daniel.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20xhttp%2Ftls%2054a2930ba989.salzivo.ir%3A443
