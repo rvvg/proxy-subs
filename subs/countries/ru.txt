@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUlU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjcgMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-27 03:32 UTC, 4 proxies, best first
-vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?type=raw&security=reality&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&sni=90ac46t.msk1.safetunn.shop#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20russia-tcp.h1.vpnprime.ru%3A443
-vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=edge&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20russia-tcp.h1.vpnprime.ru%3A443%20%232
+# updated 2026-12-27 09:32 UTC, 4 proxies, best first
 vless://70dbe40d-1974-49ab-a293-cf6063298321@94.228.173.228:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&allowInsecure=0#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%2094.228.173.228%3A443
-vless://008a610f-71bd-4e5c-b5c8-a4ca39eca542@72.56.11.183:2066?flow=xtls-rprx-vision&type=raw&security=reality&sni=google.com&pbk=kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg&sid=1b2a3f&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%2072.56.11.183%3A2066
+vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=edge&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20russia-tcp.h1.vpnprime.ru%3A443
+vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20russia-tcp.h1.vpnprime.ru%3A443%20%232
+vless://45e66283-51ea-4184-8104-bef27b73b989@136.234.36.154:443?type=grpc&security=reality&fp=firefox&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&sid=36042356472229fd&sni=3ac64dg.msk5.hopnode.icu&serviceName=df15f9ab7ee1#%F0%9F%87%B7%F0%9F%87%BA%20RU%20vless%20grpc%2Freality%20136.234.36.154%3A443

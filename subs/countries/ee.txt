@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjcgMDM6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjcgMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-27 03:32 UTC, 3 proxies, best first
-vless://b84aac36-70b2-419a-9101-cad65da41513@31.177.108.53:443?flow=xtls-rprx-vision&security=reality&sni=feed.labuba-store.sbs&fp=firefox&pbk=Ws-cjvE8RSnmTszn_xbhi6vzZaqMgMxmsPumazZh8EA&sid=08f5b2d33e0ab6cb#%F0%9F%87%AA%F0%9F%87%AA%20EE%20vless%20raw%2Freality%2031.177.108.53%3A443
-vless://b84aac36-70b2-419a-9101-cad65da41513@195.208.123.103:443?flow=xtls-rprx-vision&security=reality&sni=edge-lv21.haval-store.sbs&fp=firefox&pbk=C0-iQbHTmSuyMBmxGkGMGlsIQXnLMfmlFmJwrs5KrhM&sid=04a84d5129ae5113#%F0%9F%87%AA%F0%9F%87%AA%20EE%20vless%20raw%2Freality%20195.208.123.103%3A443
+# updated 2026-12-27 09:32 UTC, 2 proxies, best first
 vless://f9f26b6f-f237-46f6-9eab-fc348c913f4f@179.254.115.246:35443?security=reality&encryption=none&pbk=-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=esta2.skiki.pro&sid=9fc3bd7cfb5bf8ff#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20179.254.115.246%3A35443
+vless://b84aac36-70b2-419a-9101-cad65da41513@195.208.123.103:443?flow=xtls-rprx-vision&security=reality&sni=edge-lv21.haval-store.sbs&fp=firefox&pbk=C0-iQbHTmSuyMBmxGkGMGlsIQXnLMfmlFmJwrs5KrhM&sid=04a84d5129ae5113#%F0%9F%87%AA%F0%9F%87%AA%20EE%20vless%20raw%2Freality%20195.208.123.103%3A443
