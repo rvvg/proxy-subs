@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUlU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjggMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEwLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjggMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,14 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-28 03:31 UTC, 10 proxies, best first
-vless://70dbe40d-1974-49ab-a293-cf6063298321@94.228.173.228:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&allowInsecure=0#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%2094.228.173.228%3A443
+# updated 2026-12-28 09:32 UTC, 4 proxies, best first
 vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=edge&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20russia-tcp.h1.vpnprime.ru%3A443
 vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20russia-tcp.h1.vpnprime.ru%3A443%20%232
-vless://c9a0a299-74fe-4c48-ac70-5e8395ada0b2@video.vkimages.io:443?type=grpc&encryption=none&flow=&serviceName=grpc-yandex&sni=video.vkimages.io&security=reality&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b&fp=ios&path=%2F#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%20video.vkimages.io%3A443
-vless://c9a0a299-74fe-4c48-ac70-5e8395ada0b2@video.vkimages.io:443/?type=grpc&encryption=none&flow=&serviceName=grpc-yandex&sni=video.vkimages.io&security=reality&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%20video.vkimages.io%3A443%20%232
-vless://c9a0a299-74fe-4c48-ac70-5e8395ada0b2@video.vkimages.io:443?type=grpc&encryption=none&flow=&serviceName=grpc-yandex&sni=video.vkimages.io&security=reality&pbk=8h8t5eBWL9oERK7xWHQLFJE5j6sZdgNDQAs3EGnNbho&sid=b76dcf9e1183fe1b&fp=safari&path=%2F#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%20video.vkimages.io%3A443%20%233
-vless://09f73cae-b3e5-17f3-8c18-e97e12de5ef0@213.171.26.222:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=user-ru24.nfnpx.online&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055&spx=%2F&type=tcp&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20213.171.26.222%3A443
-vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@176.108.250.31:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=176.108.250.31&pbk=1Isof-hWi0MmqjIFa9_K-en3E-jH22vQcAFz9b6WoQc&sid=61ec7701943fad57&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20176.108.250.31%3A443
-vless://09f73cae-b3e5-17f3-8c18-e97e12de5ef0@213.171.26.222:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=user-ru24.nfnpx.online&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055&spx=%2F&type=tcp&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20213.171.26.222%3A443%20%232
-vless://09f73cae-b3e5-17f3-8c18-e97e12de5ef0@213.171.26.222:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30&sid=ce4cd8d433634055&sni=user-ru24.nfnpx.online#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20213.171.26.222%3A443%20%233
+vless://70dbe40d-1974-49ab-a293-cf6063298321@94.228.173.228:443?security=reality&encryption=none&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&headerType=none&fp=firefox&type=tcp&sni=90ac46t.msk1.safetunn.shop&sid=ec25ece1e3a2ca63#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%2094.228.173.228%3A443
+vless://e006929e-f674-001a-adfb-7f02f72a25b1@171.22.138.6:18443?security=tls&sni=cdn.vmmeneger.space&type=xhttp&host=cdn.vmmeneger.space&path=%2Ftransport%2Fxhttp&mode=packet-up&extra=%7B%22scMaxEachPostBytes%22%3A%2232768-65536%22%2C%22scMinPostsIntervalMs%22%3A%220-1%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%7D&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Saint%20Petersburg%20vless%20xhttp%2Ftls%20171.22.138.6%3A18443

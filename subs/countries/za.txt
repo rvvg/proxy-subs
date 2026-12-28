@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gWkE=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjggMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjggMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-28 03:31 UTC, 5 proxies, best first
-vless://79413245-e238-41f3-a8e3-58f14a66e47a@102.130.127.194:443?security=reality&sni=ad.oneitv.cfd&fp=firefox&pbk=FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4&type=grpc&serviceName=grpc#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Johannesburg%20vless%20grpc%2Freality%20102.130.127.194%3A443
-vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:30443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=168.113.140.230&pbk=8-lVD9TDgAuKvDKI4GxokgSp-Tsv-eftbUSU0uAErwU&sid=f746ec64971192bf&fp=edge#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Cape%20Town%20vless%20raw%2Freality%2084.23.52.100%3A30443
-vless://8639c538-cc6c-4acd-8bbe-0ba1cdbcd258@84.23.52.100:30443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=168.113.140.230&pbk=8-lVD9TDgAuKvDKI4GxokgSp-Tsv-eftbUSU0uAErwU&sid=f746ec64971192bf&fp=firefox#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Cape%20Town%20vless%20raw%2Freality%2084.23.52.100%3A30443%20%232
+# updated 2026-12-28 09:32 UTC, 3 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.217.207.18:19999#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Johannesburg%20ss%20217.217.207.18%3A19999
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@217.217.207.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#%F0%9F%87%BF%F0%9F%87%A6%20ZA%20Johannesburg%20vless%20raw%2Freality%20217.217.207.7%3A52014
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hv/Cfh6YgWkEgSm9oYW5uZXNidXJnIHZtZXNzIHJhdy90bHMgMjE3LjIxNy4yMDcuMTU6MTEzNzEiLCAiYWRkIjogIjIxNy4yMTcuMjA3LjE1IiwgInBvcnQiOiAiMTEzNzEiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20ifQ==
