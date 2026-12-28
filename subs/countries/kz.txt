@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjcgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjggMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDguINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,11 +7,12 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-27 21:32 UTC, 7 proxies, best first
-vless://590e6dd3-3f76-46fa-ace9-0026c8277703@185.206.250.90:443?security=tls&sni=rac.gosru.com&alpn=h2&fp=firefox&type=xhttp&host=rac.gosru.com&path=%2Fkazakhstan-2%2F&mode=stream-one&extra=%7B%22noSSEHeader%22%3Atrue%2C%22scMaxBufferedPosts%22%3A30%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scStreamUpServerSecs%22%3A%2220-80%22%2C%22xPaddingBytes%22%3A%2264-256%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2212-24%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22600-900%22%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConcurrency%22%3A1%7D%7D#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Ftls%20185.206.250.90%3A443
-vless://be0b86c7-0784-4f34-8776-10f8410d9220@5.180.20.205:10443?flow=xtls-rprx-vision&security=reality&sni=kz1.myspeedytest.org&fp=firefox&pbk=3iQcZzGuajRuGh2aR9Px1mRUQ7jQ7PU_5e_gZOaK7kY&sid=34dcdcbf662be8f8&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%205.180.20.205%3A10443
-vless://da0bce5c-8241-45a5-b356-0bc8d1f106f9@176.53.225.118:443?security=reality&sni=tradingview.com&fp=firefox&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41&type=xhttp&path=%2Fapi%2Fv1%2Fdata&mode=auto&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Freality%20176.53.225.118%3A443
-vless://8815a81c-84a6-45c0-b743-7c1cff740d64@185.133.42.126:4443?flow=xtls-rprx-vision&security=reality&sni=kz1.googleservices.ru&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&sid=e1724b9c6d3fa850#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20185.133.42.126%3A4443
+# updated 2026-12-28 03:31 UTC, 8 proxies, best first
+vless://5d73159c-7e98-4fec-9302-dcc559455bb1@94.247.134.141:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=D5whLSfpx0Lwl-1BS0XtYSw9gAXTtX8yJfp3NA-Sxno&sid=529c7c2cb6159266&sni=kz.aether-runet.top#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%2094.247.134.141%3A443
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@194.135.25.131:443?flow=xtls-rprx-vision&security=reality&sni=home-398.kino-cool.com&fp=firefox&pbk=Prr6JvDC5zYwU0lKszA8VpWU9mglYdRAW2VlnCL83TE#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20194.135.25.131%3A443
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.5:19999#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20ss%2038.107.226.5%3A19999
 hysteria2://1798670539%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AWdVMOpamm8prwVC8MYnyGOWJj7LqgMCb3YXiJovkixo@84.38.185.57:36115?obfs=salamander&obfs-password=aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b&sni=kz2.lumacache.com&alpn=h3#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20hy2%20hysteria%2Ftls%2Bsalamander%2084.38.185.57%3A36115
 vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&fp=chrome#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Ftls%205.180.52.135%3A443
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Ftls%205.180.52.135%3A443%20%232
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Ftls%205.180.52.135%3A443%20%232
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Ftls%205.180.52.135%3A443%20%233
+vless://8815a81c-84a6-45c0-b743-7c1cff740d64@185.133.42.126:4443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=kz1.googleservices.ru&sid=e1724b9c6d3fa850&fp=chrome#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20185.133.42.126%3A4443

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQ1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjcgMjE6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjggMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDcuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,11 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-27 21:32 UTC, 5 proxies, best first
+# updated 2026-12-28 03:31 UTC, 7 proxies, best first
+vless://b9f79ce7-4e4e-9cb2-9e91-b72fbc347f7c@130.49.11.4:8443?security=reality&sni=download.nvidia.com&fp=firefox&pbk=skXBkyphBIt0TWVM0R5U3U-8UG0cuW00ONkaQpJ-OxU&type=grpc&serviceName=TunService&mode=gun#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20vless%20grpc%2Freality%20130.49.11.4%3A8443
+hysteria2://40ee5fb3-dff2-42ae-9655-0928c3239ead@46.8.210.117:18241/?sni=work.sywl2live.us#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20hy2%20hysteria%2Ftls%2046.8.210.117%3A18241
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.146.124.9:19999?udp=1#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20ss%2091.146.124.9%3A19999
 vmess://eyJhZGQiOiAiOTEuMTQ2LjEyNC4xNSIsICJhaWQiOiAiMCIsICJmcCI6ICJjaHJvbWUiLCAiaG9zdCI6ICJ4bWZobHB5LmNvbSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjExMzcxIiwgInBzIjogIvCfh6jwn4e/IENaIFByYWd1ZSB2bWVzcyByYXcvdGxzIDkxLjE0Ni4xMjQuMTU6MTEzNzEiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
+vmess://eyJhZGQiOiAiOTEuMTQ2LjEyNC44IiwgImFpZCI6ICIwIiwgImFscG4iOiBudWxsLCAiZnAiOiBudWxsLCAiaG9zdCI6IG51bGwsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJ2MmdvIHwg8J+HqPCfh78gQ1ogfCBWTUVTUyB8IDU0NyIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfh6jwn4e/IENaIFByYWd1ZSB2bWVzcyByYXcvdGxzIDkxLjE0Ni4xMjQuODoxMjcwIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiBudWxsLCAidiI6IG51bGx9
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.146.124.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%2091.146.124.7%3A52014
 vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.146.124.7:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%2091.146.124.7%3A52014%20%232
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.146.124.9:19999?udp=1#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20ss%2091.146.124.9%3A19999
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@172.99.190.170:52014?security=reality&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&flow=xtls-rprx-vision#%F0%9F%87%A8%F0%9F%87%BF%20CZ%20Prague%20vless%20raw%2Freality%20172.99.190.170%3A52014
