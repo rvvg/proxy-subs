@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUlU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjggMDk6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjggMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,10 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-28 09:32 UTC, 4 proxies, best first
+# updated 2026-12-28 15:32 UTC, 6 proxies, best first
 vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=edge&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20russia-tcp.h1.vpnprime.ru%3A443
-vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20russia-tcp.h1.vpnprime.ru%3A443%20%232
 vless://70dbe40d-1974-49ab-a293-cf6063298321@94.228.173.228:443?security=reality&encryption=none&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&headerType=none&fp=firefox&type=tcp&sni=90ac46t.msk1.safetunn.shop&sid=ec25ece1e3a2ca63#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%2094.228.173.228%3A443
-vless://e006929e-f674-001a-adfb-7f02f72a25b1@171.22.138.6:18443?security=tls&sni=cdn.vmmeneger.space&type=xhttp&host=cdn.vmmeneger.space&path=%2Ftransport%2Fxhttp&mode=packet-up&extra=%7B%22scMaxEachPostBytes%22%3A%2232768-65536%22%2C%22scMinPostsIntervalMs%22%3A%220-1%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%7D&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Saint%20Petersburg%20vless%20xhttp%2Ftls%20171.22.138.6%3A18443
+vless://70dbe40d-1974-49ab-a293-cf6063298321@russia-tcp.h1.vpnprime.ru:443?security=reality&sni=90ac46t.msk1.safetunn.shop&fp=firefox&pbk=Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24&sid=ec25ece1e3a2ca63&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20russia-tcp.h1.vpnprime.ru%3A443%20%232
+vless://67f19a60-f4da-4e9a-b867-52adb1570625@0b608dt.msk1.safetunn.shop:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Z3yastD5Bc7kIVHtsDS9oQ_B2b18BySz7XUsax3RWBk&sid=6a573e711158b083&sni=0b608dt.msk1.safetunn.shop#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%200b608dt.msk1.safetunn.shop%3A443
+vless://e006929e-f674-001a-adfb-7f02f72a25b1@171.22.138.4:18443?security=tls&sni=cdn.vmmeneger.space&type=xhttp&host=cdn.vmmeneger.space&path=%2Ftransport%2Fxhttp&mode=packet-up&extra=%7B%22scMaxEachPostBytes%22%3A%2232768-65536%22%2C%22scMinPostsIntervalMs%22%3A%220-1%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%7D&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Saint%20Petersburg%20vless%20xhttp%2Ftls%20171.22.138.4%3A18443
+vless://9548ef84-b54d-41dc-b17c-9da21d52ba82@84.23.54.203:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=ivory-hill.justext.space&pbk=FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ&sid=2c6df23e&spx=%2F&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%2084.23.54.203%3A443
