@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjkgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjkgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,7 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-29 09:31 UTC, 1 proxies, best first
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowdE9Vbm1sX0gzbEh0Q0M0RFV0NkZRSXQ0VjNhVTQ1Mg==@206.1.96.242:4050#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20ss%20206.1.96.242%3A4050
+# updated 2026-12-29 15:32 UTC, 3 proxies, best first
+vmess://eyJhZGQiOiAiMTQ0LjIyNS4yNDIuOTgiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogImJiOGFjZTZhLWEzZWQtNGY4NS1iNTA3LTE0NzQ3NmMzMTJlMCIsICJuZXQiOiAiZ3JwYyIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiMzgxOTkiLCAicHMiOiAi8J+HufCfh7cgVFIgSXN0YW5idWwgdm1lc3MgZ3JwYy9ub25lIDE0NC4yMjUuMjQyLjk4OjM4MTk5IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogImd1biIsICJ2IjogIjIiLCAidmNuIjogIiJ9
+vless://8fe8e9d1-0767-42ad-8a9f-829954eaffe5@107.181.155.13:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&headerType=http&path=%2F&packetEncoding=xudp#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Fnone%2Benc%20107.181.155.13%3A8443
+vmess://eyJhZGQiOiAiMTQ0LjIyNS4yNDIuMTMwIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICJiNGZiYjFjNi1mZDQxLTQzZGEtOGFiMi00ZTE0NTcwZGZlMDkiLCAibmV0IjogImdycGMiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjQ3ODMzIiwgInBzIjogIvCfh7nwn4e3IFRSIElzdGFuYnVsIHZtZXNzIGdycGMvbm9uZSAxNDQuMjI1LjI0Mi4xMzA6NDc4MzMiLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAiIiwgInR5cGUiOiAiZ3VuIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0=
