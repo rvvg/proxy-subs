@@ -27,6 +27,29 @@
         "network": "hysteria",
         "security": "tls",
         "tlsSettings": {
+          "serverName": "171.22.183.158",
+          "alpn": [
+            "h3"
+          ]
+        },
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+        }
+      },
+      "settings": {
+        "version": 2,
+        "address": "171.22.183.158",
+        "port": 42848
+      },
+      "tag": "Авто-01 🇳🇱 NL Amsterdam hy2 hysteria/tls 171.22.183.158:42848"
+    },
+    {
+      "protocol": "hysteria",
+      "streamSettings": {
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
           "serverName": "nl.nobelchat.ru",
           "alpn": [
             "h3"
@@ -52,101 +75,7 @@
         "address": "147.45.149.88",
         "port": 8443
       },
-      "tag": "Авто-01 🇳🇱 NL Amsterdam hy2 hysteria/tls+salamander 147.45.149.88:8443"
-    },
-    {
-      "protocol": "vless",
-      "streamSettings": {
-        "network": "raw",
-        "security": "tls",
-        "rawSettings": {},
-        "tlsSettings": {
-          "serverName": "vk.mensnewspaper.ru",
-          "fingerprint": "ios"
-        }
-      },
-      "settings": {
-        "vnext": [
-          {
-            "address": "5.178.85.33",
-            "port": 443,
-            "users": [
-              {
-                "id": "17213fe7-767f-40ad-8012-71721994ecd3",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "tag": "Авто-02 🇳🇱 NL Amsterdam vless raw/tls 5.178.85.33:443"
-    },
-    {
-      "protocol": "hysteria",
-      "streamSettings": {
-        "network": "hysteria",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "171.22.183.158",
-          "alpn": [
-            "h3"
-          ]
-        },
-        "hysteriaSettings": {
-          "version": 2,
-          "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-        }
-      },
-      "settings": {
-        "version": 2,
-        "address": "171.22.183.158",
-        "port": 42848
-      },
-      "tag": "Авто-03 🇳🇱 NL Amsterdam hy2 hysteria/tls 171.22.183.158:42848"
-    },
-    {
-      "protocol": "vless",
-      "streamSettings": {
-        "network": "xhttp",
-        "security": "reality",
-        "xhttpSettings": {
-          "path": "/v2/sync/6e9367",
-          "host": "",
-          "mode": "auto",
-          "extra": {
-            "xmux": {
-              "cMaxReuseTimes": 0,
-              "maxConcurrency": "16-32",
-              "hKeepAlivePeriod": 0,
-              "hMaxRequestTimes": "1800-3000",
-              "hMaxReusableSecs": "10800-14400"
-            }
-          }
-        },
-        "realitySettings": {
-          "serverName": "harbor.blog-forme.ru",
-          "fingerprint": "edge",
-          "publicKey": "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY",
-          "shortId": "3258252d44113e23",
-          "spiderX": "/"
-        }
-      },
-      "settings": {
-        "vnext": [
-          {
-            "address": "93.183.127.54",
-            "port": 2087,
-            "users": [
-              {
-                "id": "9acefc01-f649-42f8-a09e-9d62414f140b",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "tag": "Авто-04 🇳🇱 NL Amsterdam vless xhttp/reality 93.183.127.54:2087"
+      "tag": "Авто-02 🇳🇱 NL Amsterdam hy2 hysteria/tls+salamander 147.45.149.88:8443"
     },
     {
       "protocol": "vless",
@@ -169,7 +98,7 @@
         },
         "realitySettings": {
           "serverName": "maps.blog-forme.ru",
-          "fingerprint": "edge",
+          "fingerprint": "chrome",
           "publicKey": "mbi4BZAuiq_L6pfhG2xxWmtosq0Z1Pzf18fvNSWKMxY",
           "shortId": "3258252d44113e23"
         }
@@ -188,54 +117,7 @@
           }
         ]
       },
-      "tag": "Авто-05 🇩🇪 DE Frankfurt am Main vless xhttp/reality 87.120.92.186:2087"
-    },
-    {
-      "protocol": "shadowsocks",
-      "settings": {
-        "servers": [
-          {
-            "address": "158.173.198.18",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-          }
-        ]
-      },
-      "tag": "Авто-06 🇩🇪 DE ss 158.173.198.18:19999"
-    },
-    {
-      "protocol": "vless",
-      "streamSettings": {
-        "network": "grpc",
-        "security": "reality",
-        "grpcSettings": {
-          "serviceName": "5b79e8a94241",
-          "multiMode": false,
-          "authority": ""
-        },
-        "realitySettings": {
-          "serverName": "15b171g.nl7.h1clayd.click",
-          "fingerprint": "firefox",
-          "publicKey": "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE",
-          "shortId": "50a749f0eccb628c"
-        }
-      },
-      "settings": {
-        "vnext": [
-          {
-            "address": "84.75.64.166",
-            "port": 443,
-            "users": [
-              {
-                "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "tag": "Авто-07 🇳🇱 NL Amsterdam vless grpc/reality 84.75.64.166:443"
+      "tag": "Авто-03 🇩🇪 DE Frankfurt am Main vless xhttp/reality 87.120.92.186:2087"
     },
     {
       "protocol": "hysteria",
@@ -243,83 +125,22 @@
         "network": "hysteria",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "www.microsoft.com",
+          "serverName": "harbor.blog-forme.ru",
           "alpn": [
             "h3"
-          ],
-          "pinnedPeerCertSha256": "b90cfe3dea070919c3875ca2693112a75e3806e7c2004f57f10f7a2f990d43c7"
+          ]
         },
         "hysteriaSettings": {
           "version": 2,
-          "auth": "dongtaiwang.com"
+          "auth": "9acefc01-f649-42f8-a09e-9d62414f140b"
         }
       },
       "settings": {
         "version": 2,
-        "address": "2001:bc8:32d7:17b::14",
-        "port": 22000
+        "address": "94.183.164.119",
+        "port": 24414
       },
-      "tag": "Авто-08 🇫🇷 FR Paris hy2 hysteria/tls [2001:bc8:32d7:17b::14]:22000"
-    },
-    {
-      "protocol": "vless",
-      "streamSettings": {
-        "network": "raw",
-        "security": "reality",
-        "rawSettings": {},
-        "realitySettings": {
-          "serverName": "192.144.12.70",
-          "fingerprint": "edge",
-          "publicKey": "JyZzFyo8Q0xR7ikIv2eYtwRmsCxewm6PNCn3Cl5yFRI",
-          "shortId": "e49ed1d0772c80c4"
-        }
-      },
-      "settings": {
-        "vnext": [
-          {
-            "address": "192.144.12.70",
-            "port": 3443,
-            "users": [
-              {
-                "id": "72d45fd9-e0c3-43de-a5a1-fca2640f856c",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "tag": "Авто-09 🇫🇮 FI Helsinki vless raw/reality 192.144.12.70:3443"
-    },
-    {
-      "protocol": "vless",
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "wsSettings": {
-          "path": "/api",
-          "host": "rockdash113.argonaft2.online"
-        },
-        "tlsSettings": {
-          "serverName": "rockdash113.argonaft2.online",
-          "fingerprint": "chrome"
-        }
-      },
-      "settings": {
-        "vnext": [
-          {
-            "address": "201.24.113.15",
-            "port": 7443,
-            "users": [
-              {
-                "id": "69d4ab17-6127-4dd2-a5da-b583f29c1993",
-                "encryption": "none"
-              }
-            ]
-          }
-        ]
-      },
-      "tag": "Авто-10 🇬🇧 GB London vless ws/tls 201.24.113.15:7443"
+      "tag": "Авто-04 🇳🇱 NL Amsterdam hy2 hysteria/tls 94.183.164.119:24414"
     },
     {
       "protocol": "vless",
@@ -352,21 +173,35 @@
           }
         ]
       },
-      "tag": "Авто-11 🇫🇮 FI Helsinki vless grpc/reality 2.26.52.146:2053"
+      "tag": "Авто-05 🇫🇮 FI Helsinki vless grpc/reality 2.26.52.146:2053"
     },
     {
-      "protocol": "shadowsocks",
+      "protocol": "vless",
+      "streamSettings": {
+        "network": "raw",
+        "security": "tls",
+        "rawSettings": {},
+        "tlsSettings": {
+          "serverName": "vk.mensnewspaper.ru",
+          "fingerprint": "ios"
+        }
+      },
       "settings": {
-        "servers": [
+        "vnext": [
           {
-            "address": "64.204.147.225",
-            "port": 19999,
-            "method": "aes-256-gcm",
-            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+            "address": "5.178.85.33",
+            "port": 443,
+            "users": [
+              {
+                "id": "17213fe7-767f-40ad-8012-71721994ecd3",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
           }
         ]
       },
-      "tag": "Авто-12 🇩🇪 DE Frankfurt am Main ss 64.204.147.225:19999"
+      "tag": "Авто-06 🇬🇧 GB vless raw/tls 5.178.85.33:443"
     },
     {
       "protocol": "hysteria",
@@ -374,22 +209,79 @@
         "network": "hysteria",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "wa.freeguard.org",
+          "serverName": "ru4-selfsni-node.nekopass.ru",
           "alpn": [
             "h3"
           ]
         },
         "hysteriaSettings": {
           "version": 2,
-          "auth": "b652305a-0c63-4527-8cb3-0ea582076124"
+          "auth": "1Bao3iudBk7TXRea"
         }
       },
       "settings": {
         "version": 2,
-        "address": "23.81.37.216",
-        "port": 2443
+        "address": "45.92.160.85",
+        "port": 8443
       },
-      "tag": "Авто-13 🇬🇧 GB London hy2 hysteria/tls 23.81.37.216:2443"
+      "tag": "Авто-07 🇩🇪 DE hy2 hysteria/tls 45.92.160.85:8443"
+    },
+    {
+      "protocol": "vless",
+      "streamSettings": {
+        "network": "grpc",
+        "security": "reality",
+        "grpcSettings": {
+          "serviceName": "5b79e8a94241",
+          "multiMode": false,
+          "authority": ""
+        },
+        "realitySettings": {
+          "serverName": "15b171g.nl7.h1clayd.click",
+          "fingerprint": "chrome",
+          "publicKey": "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE",
+          "shortId": "50a749f0eccb628c"
+        }
+      },
+      "settings": {
+        "vnext": [
+          {
+            "address": "195.206.235.163",
+            "port": 443,
+            "users": [
+              {
+                "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "tag": "Авто-08 🇳🇱 NL Amsterdam vless grpc/reality 195.206.235.163:443"
+    },
+    {
+      "protocol": "hysteria",
+      "streamSettings": {
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.microsoft.com",
+          "alpn": [
+            "h3"
+          ],
+          "pinnedPeerCertSha256": "b90cfe3dea070919c3875ca2693112a75e3806e7c2004f57f10f7a2f990d43c7"
+        },
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "dongtaiwang.com"
+        }
+      },
+      "settings": {
+        "version": 2,
+        "address": "2001:bc8:32d7:17b::12",
+        "port": 22000
+      },
+      "tag": "Авто-09 🇫🇷 FR Paris hy2 hysteria/tls [2001:bc8:32d7:17b::12]:22000"
     },
     {
       "protocol": "vless",
@@ -451,7 +343,49 @@
           }
         ]
       },
-      "tag": "Авто-14 🇩🇪 DE Frankfurt am Main vless xhttp/tls 185.132.55.139:443"
+      "tag": "Авто-10 🇩🇪 DE Frankfurt am Main vless xhttp/tls 185.132.55.139:443"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "158.173.198.18",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "tag": "Авто-11 🇩🇪 DE ss 158.173.198.18:19999"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "64.204.147.63",
+            "port": 19999,
+            "method": "aes-256-gcm",
+            "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+          }
+        ]
+      },
+      "tag": "Авто-12 🇩🇪 DE Frankfurt am Main ss 64.204.147.63:19999"
+    },
+    {
+      "protocol": "shadowsocks",
+      "settings": {
+        "servers": [
+          {
+            "address": "8.211.120.204",
+            "port": 443,
+            "method": "2022-blake3-chacha20-poly1305",
+            "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI="
+          }
+        ]
+      },
+      "tag": "Авто-13 🇩🇪 DE Frankfurt am Main ss 8.211.120.204:443"
     },
     {
       "protocol": "vless",
@@ -459,25 +393,13 @@
         "network": "xhttp",
         "security": "tls",
         "xhttpSettings": {
-          "path": "/Meh?di=443",
-          "host": "kala.fortresshost.ir",
-          "mode": "auto",
-          "extra": {
-            "scMaxBufferedPosts": 30,
-            "scMaxEachPostBytes": "1000000",
-            "scStreamUpServerSecs": "20-80",
-            "xPaddingBytes": "100-1000",
-            "scMinPostsIntervalMs": "30",
-            "xmux": {
-              "maxConcurrency": "16-32",
-              "hMaxRequestTimes": "600-900",
-              "hMaxReusableSecs": "1800-3000"
-            }
-          }
+          "path": "/",
+          "host": "a96fc085.ferrin.uk",
+          "mode": "auto"
         },
         "tlsSettings": {
-          "serverName": "kala.fortresshost.ir",
-          "fingerprint": "chrome",
+          "serverName": "a96fc085.ferrin.uk",
+          "fingerprint": "safari",
           "alpn": [
             "h2"
           ]
@@ -486,18 +408,47 @@
       "settings": {
         "vnext": [
           {
-            "address": "kala.fortresshost.ir",
+            "address": "66.90.90.165",
             "port": 443,
             "users": [
               {
-                "id": "e09c2ee4-ccec-47b9-fe5c-9d3a3de10a8a",
-                "encryption": "mlkem768x25519plus.native.0rtt.0Vh97j6xS7KWSt0KJUlPGDqvOnB6YEWo0xWQ3HQgYm4"
+                "id": "a96fc085-d299-48d2-8f1d-e3cb77ed0b69",
+                "encryption": "none"
               }
             ]
           }
         ]
       },
-      "tag": "Авто-15 🇩🇪 DE Frankfurt Am Main vless xhttp/tls+enc kala.fortresshost.ir:443"
+      "tag": "Авто-14 🇳🇱 NL Amsterdam vless xhttp/tls 66.90.90.165:443"
+    },
+    {
+      "protocol": "vless",
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "wsSettings": {
+          "path": "/api",
+          "host": "rockdash113.argonaft2.online"
+        },
+        "tlsSettings": {
+          "serverName": "rockdash113.argonaft2.online"
+        }
+      },
+      "settings": {
+        "vnext": [
+          {
+            "address": "201.24.113.15",
+            "port": 7443,
+            "users": [
+              {
+                "id": "69d4ab17-6127-4dd2-a5da-b583f29c1993",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "tag": "Авто-15 🇬🇧 GB London vless ws/tls 201.24.113.15:7443"
     },
     {
       "tag": "direct",

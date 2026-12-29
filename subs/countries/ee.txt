@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjggMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMjkgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-28 21:31 UTC, 3 proxies, best first
-vless://f9f26b6f-f237-46f6-9eab-fc348c913f4f@179.254.115.246:35443?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&pbk=-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q&security=reality&sid=9fc3bd7cfb5bf8ff&sni=esta2.skiki.pro&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20179.254.115.246%3A35443
-vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@143.203.216.2:8443?flow=xtls-rprx-vision&security=reality&sni=max.ru&fp=qq&pbk=EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0&sid=ddb96e4b4dc953d5#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20143.203.216.2%3A8443
-vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@143.203.216.2:8443?flow=xtls-rprx-vision&security=reality&sni=max.ru&fp=chrome&pbk=EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0&sid=ddb96e4b4dc953d5#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20143.203.216.2%3A8443%20%232
+# updated 2026-12-29 03:30 UTC, 4 proxies, best first
+vless://0d36a0b2-16e4-4c71-b2ed-2b8874e4c12c@79.182.72.53:2053?security=reality&sni=www.ardmediathek.de&fp=firefox&pbk=kB-s3jneivMXpzpNxJvom5x0Vvt3ji5eEQUGD3SMq3s&sid=77a3910257f17ffb&type=xhttp&path=%2Fokx-test&mode=auto#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20xhttp%2Freality%2079.182.72.53%3A2053
+vless://f9f26b6f-f237-46f6-9eab-fc348c913f4f@179.254.115.246:35443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=esta2.skiki.pro&fp=chrome&security=reality&pbk=-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q&sid=9fc3bd7cfb5bf8ff#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20179.254.115.246%3A35443
+vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@143.203.216.2:8443?flow=xtls-rprx-vision&security=reality&sni=max.ru&fp=chrome&pbk=EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0&sid=ddb96e4b4dc953d5#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20143.203.216.2%3A8443
+vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@143.203.216.2:8443?flow=xtls-rprx-vision&security=reality&sni=max.ru&fp=qq&pbk=EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0&sid=ddb96e4b4dc953d5#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20143.203.216.2%3A8443%20%232
