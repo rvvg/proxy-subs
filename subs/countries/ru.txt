@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUlU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzAgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-30 15:32 UTC, 2 proxies, best first
-vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?security=reality&type=tcp&sni=biliberda.spectrus.space&flow=xtls-rprx-vision&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20193.233.89.39%3A443
+# updated 2026-12-30 21:30 UTC, 4 proxies, best first
+vless://df95a849-4321-468f-afa9-fc8e4b4f7d58@135.106.142.215:443?flow=xtls-rprx-vision&security=reality&sni=ads2.yandex-dev.online&fp=firefox&pbk=IuvAXlAWBpeXehmEk0P-FIGTctUhny2H3UilbWWfJC0&sid=122218f4c1f172e4&allowInsecure=0#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20135.106.142.215%3A443
+vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?security=reality&type=tcp&sni=biliberda.spectrus.space&flow=xtls-rprx-vision&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=firefox&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20193.233.89.39%3A443
+vless://90c77542-f346-49d9-b7f7-ed1d2e4627d1@237fc7x.msk1.safetunn.shop:443?encryption=none&type=xhttp&security=reality&sni=237fc7x.msk1.safetunn.shop&pbk=CBh8w-qypCgYApJg3qVB8V5bnR4zLSM4uJxZSm-Qjms&sid=14b36945a1539087&fp=firefox&spx=/&path=/561177456dfc&mode=auto#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20xhttp%2Freality%20237fc7x.msk1.safetunn.shop%3A443
 vless://e006929e-f674-001a-adfb-7f02f72a25b1@171.22.138.6:18443?extra=%7B%22scMaxEachPostBytes%22:%2232768-65536%22%2C%22scMinPostsIntervalMs%22:%220-1%22%2C%22uplinkDataPlacement%22:%22body%22%2C%22uplinkHTTPMethod%22:%22POST%22%7D&host=cdn.vmmeneger.space&mode=packet-up&path=/transport/xhttp&security=tls&sni=cdn.vmmeneger.space&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Saint%20Petersburg%20vless%20xhttp%2Ftls%20171.22.138.6%3A18443

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzAgMTU6MzIgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-30 15:32 UTC, 1 proxies, best first
+# updated 2026-12-30 21:30 UTC, 1 proxies, best first
 vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@81.180.93.162:858?security=reality&encryption=none&pbk=pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mobile.telekom.ro&sid=b25fad35f7a026d8#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%2081.180.93.162%3A858
