@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUlU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzAgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDE0LiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzAgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,18 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-30 03:29 UTC, 14 proxies, best first
+# updated 2026-12-30 09:31 UTC, 4 proxies, best first
 vless://df95a849-4321-468f-afa9-fc8e4b4f7d58@135.106.142.215:443?flow=xtls-rprx-vision&security=reality&sni=ads2.yandex-dev.online&fp=firefox&pbk=IuvAXlAWBpeXehmEk0P-FIGTctUhny2H3UilbWWfJC0&sid=122218f4c1f172e4#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20135.106.142.215%3A443
-vless://45e66283-51ea-4184-8104-bef27b73b989@136.234.36.154:443?security=reality&encryption=none&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&fp=firefox&type=grpc&serviceName=df15f9ab7ee1&sni=3ac64dg.msk5.hopnode.icu&sid=36042356472229fd#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%20136.234.36.154%3A443
-vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?security=reality&type=tcp&sni=biliberda.spectrus.space&flow=xtls-rprx-vision&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20193.233.89.39%3A443
-vless://d9ba2f69-e102-4e86-9b25-a30ea368f66c@193.233.89.39:443?type=raw&security=reality&flow=xtls-rprx-vision&sni=biliberda.spectrus.space&fp=firefox&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20193.233.89.39%3A443%20%232
-vless://88e8d584-c2c7-4b30-8501-5a924bda4ad7@45.9.24.170:443?encryption=none&type=ws&security=tls&sni=45.9.24.170&fp=firefox&alpn=http%2F1.1&path=%2Fstatic%2Ftelemetry%2F36ca1f134f11%2F&host=45.9.24.170#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20ws%2Ftls%2045.9.24.170%3A443
-vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=biliberda.spectrus.space&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20193.233.89.39%3A443%20%233
-vless://95425f57-e1f3-4389-987f-6a32599e5cfd@83.166.236.29:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=terrain.justext.space&pbk=t8aH4xSec-bs7fAAeDT-zARIJO9XbFfqlUeA65IP-TE&sid=1b4606dfa74f3ab1&spx=%2F&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%2083.166.236.29%3A443
-vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?security=reality&flow=xtls-rprx-vision&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp&headerType=none&host=9a7c6ct.msk5.hopnode.icu&path=%2F&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%209a7c6ct.msk5.hopnode.icu%3A443
-vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Ftls%20ru.puflino.com%3A443
-vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443/?type=tcp&encryption=none&flow=&security=tls&sni=ru.reddotcorp.org&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Ftls%20185.130.115.122%3A443
-vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Ftls%20ru.puflino.com%3A443%20%232
-vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443/?type=tcp&encryption=none&flow=&security=tls&sni=ru.reddotcorp.org&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Ftls%20185.130.115.122%3A443%20%232
-vless://95425f57-e1f3-4389-987f-6a32599e5cfd@83.166.236.29:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=terrain.justext.space&pbk=t8aH4xSec-bs7fAAeDT-zARIJO9XbFfqlUeA65IP-TE&sid=1b4606dfa74f3ab1&fp=firefox&spx=%2F#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%2083.166.236.29%3A443%20%232
-vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Ftls%20ru.puflino.com%3A443%20%233
+vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=biliberda.spectrus.space&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20193.233.89.39%3A443
+vless://45e66283-51ea-4184-8104-bef27b73b989@185.223.57.104:443?type=grpc&security=reality&encryption=none&sni=3ac64dg.msk5.hopnode.icu&fp=firefox&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&sid=36042356472229fd&serviceName=df15f9ab7ee1&mode=gun#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20grpc%2Freality%20185.223.57.104%3A443
+vless://e006929e-f674-001a-adfb-7f02f72a25b1@171.22.138.6:18443?extra=%7B%22scMaxEachPostBytes%22:%2232768-65536%22%2C%22scMinPostsIntervalMs%22:%220-1%22%2C%22uplinkDataPlacement%22:%22body%22%2C%22uplinkHTTPMethod%22:%22POST%22%7D&host=cdn.vmmeneger.space&mode=packet-up&path=/transport/xhttp&security=tls&sni=cdn.vmmeneger.space&type=xhttp#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Saint%20Petersburg%20vless%20xhttp%2Ftls%20171.22.138.6%3A18443

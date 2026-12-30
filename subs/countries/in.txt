@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSU4=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzAgMDM6MjkgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzAgMDk6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-30 03:29 UTC, 1 proxies, best first
-vless://c5aab22e-bb5f-4817-8872-9242af89a3a1@34.93.254.95:8443?type=grpc&security=reality&sni=accounts.google.com&pbk=_ftWtddAXvo3ZFfYUmO6FmxWAz8tcCK0DyQnNA6FVHo&sid=8aab5df2b17c4a15&fp=firefox&serviceName=sync57ab2db99a9d545850#%F0%9F%87%AE%F0%9F%87%B3%20IN%20Mumbai%20vless%20grpc%2Freality%2034.93.254.95%3A8443
+# updated 2026-12-30 09:31 UTC, 1 proxies, best first
+vless://3c523f54-704e-42b8-84e6-3bc23c1158d4@194.61.31.126:2053?encryption=none&pbk=5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI&sid=83877c9bc8b1934e&security=reality&type=tcp&sni=www.apple.com&fp=chrome#%F0%9F%87%AE%F0%9F%87%B3%20IN%20Mumbai%20vless%20raw%2Freality%20194.61.31.126%3A2053
