@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSEs=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMTU6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDkuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,13 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-31 15:30 UTC, 3 proxies, best first
+# updated 2026-12-31 21:31 UTC, 9 proxies, best first
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.83.171.18:19999#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20ss%2087.83.171.18%3A19999
-vmess://eyJhZGQiOiAiMTAzLjIyNS4yMi41NCIsICJhaWQiOiAwLCAiaWQiOiAiMTdlNDJhNTAtZGViZS00NjFkLTkxZWEtMGZjYTNiOTlmYjlmIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8xN2U0MmE1MC1kZWJlLTQ2MWQtOTFlYS0wZmNhM2I5OWZiOWYtdm0iLCAicG9ydCI6IDU2NzgwLCAicHMiOiAi8J+HrfCfh7AgSEsgSG9uZyBLb25nIHZtZXNzIHdzL25vbmUgMTAzLjIyNS4yMi41NDo1Njc4MCIsICJzY3kiOiAiYXV0byIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
-vless://9285b55d-ad50-4908-a1ad-9be28427c462@85.155.149.171:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0&security=reality&sid=131762b75bb6de0e&sni=www.ubuntu.com&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%2085.155.149.171%3A443
+vless://938463b7-7a71-4d2a-872b-9db71009f440@39.109.101.59:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg&sid=b23efa60&encryption=none&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%2039.109.101.59%3A443
+vless://6fd67056-b936-4e7c-bf43-fc4b69c965d8@209.9.201.184:443?flow=xtls-rprx-vision&security=reality&sni=fastcdn.hoyoverse.com&fp=ios&pbk=k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A&sid=e9d638b375f67e5b&encryption=none&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20209.9.201.184%3A443
+vless://0088e858-5cc3-4647-92ff-70a33126d3f6@38.76.174.25:8443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=uSdnua6CyhC3gNk-5I_LEfmPI-0s1tlvnS7b42qvawY&sid=4eaa4724f89b9d08&encryption=none&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%2038.76.174.25%3A8443
+vless://87574c59-5e91-4ca6-bd25-22ddb6f1b5d4@5.181.20.49:443?security=tls&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=app2.mediaarkest.com#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Ftls%205.181.20.49%3A443
+vless://788e3dcd-678d-4f3b-9d05-21bba808d0a3@108.165.255.247:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=mqhLngU5Ca_Hl55BBlHU1QhNtMuac176HZhMpDY1vgA&sid=4937bba3910cddd1&encryption=none&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20108.165.255.247%3A443
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HrfCfh7AgSEsgSG9uZyBLb25nIHZtZXNzIHdzL25vbmUgMTAzLjIyNS4yMi41NDo1Njc4MCIsICJhZGQiOiAiMTAzLjIyNS4yMi41NCIsICJwb3J0IjogNTY3ODAsICJpZCI6ICIxN2U0MmE1MC1kZWJlLTQ2MWQtOTFlYS0wZmNhM2I5OWZiOWYiLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAicGF0aCI6ICIvMTdlNDJhNTAtZGViZS00NjFkLTkxZWEtMGZjYTNiOTlmYjlmLXZtIn0=
+vless://d7ceaf26-59f6-44ac-b2c5-60abd815ae3e@103.38.83.82:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=Fu3ULyVGHHyfSLo0GbCRFzA-uLN2peJYY8TOak1271A&sid=c6950dfa6f3bd156&encryption=none&type=tcp#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20vless%20raw%2Freality%20103.38.83.82%3A443
+hysteria2://94d40708-8273-11ea-8fc9-f23c913c8d2b@6d889de6-tly2o0-tn28ki-mv7m.nw4.hyhuawei.com:443?insecure=1&sni=6d889de6-tly2o0-tn28ki-mv7m.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20HK%20Hong%20Kong%20hy2%20hysteria%2Ftls%206d889de6-tly2o0-tn28ki-mv7m.nw4.hyhuawei.com%3A443

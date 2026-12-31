@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSlA=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMTU6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEzLiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDE2LiDQn9GA0L7QstC10YDQtdC90L4g0LjQtyDQoNC+0YHRgdC40Lgu
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,17 +7,20 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-31 15:30 UTC, 13 proxies, best first
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%25252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%2Cjp%2Cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%232
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252525252525252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%233
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%234
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%2Cjp%2Cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%235
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%25252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%236
-hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252525252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%237
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%2Cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%238
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%239
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?sni=bing.com%252Cjp&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%2310
-ss://2022-blake3-aes-128-gcm:VIJ%2BwuvgdM65pBsmgo4DzA%3D%3D@64.176.58.253:8444#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20ss%2064.176.58.253%3A8444
+# updated 2026-12-31 21:31 UTC, 16 proxies, best first
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?sni=bing.com%252Cjp&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443
+hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252525252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%232
+vless://7c0d912b-586e-44c9-8f94-f717ce61baf3@31.57.172.21:11518?flow=xtls-rprx-vision&security=reality&sni=download-installer.cdn.mozilla.net&fp=firefox&pbk=Lsls8fGM5mZOXmVha-0AlSZWacHoHf63vSIeWPzzxls&sid=6ba85179e30d4fc2&encryption=none&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%2031.57.172.21%3A11518
+vless://c959f936-9291-408d-b3ae-7760044ab902@45.192.207.238:443?security=reality&sni=www.cloudflare.com&fp=firefox&pbk=5HxrodlLRYamo1kScufXj30uXe-MH_mxRYblWxxp2AA&sid=dbd6ddd1a25499d4&encryption=none&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%2045.192.207.238%3A443
+vless://66a9be7f-a36d-488f-a48e-e4a7f69ef051@45.159.48.199:24443?flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=gjgi4zVBWnowM7ExxVXTMW1Bl5DpEQlMsRtftPn5sjo&sid=fc3d38e6e4561230&encryption=none&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%2045.159.48.199%3A24443
+vless://93c16a77-d75a-4987-bacc-24970f5c77d2@38.174.216.225:443?flow=xtls-rprx-vision&security=reality&sni=www.microsoft.com&fp=firefox&pbk=IRJYkieZA_FjjWfDCiDltkn7owydZAc4pDzAl47ZXBs&sid=e55ea1f5&encryption=none&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%2038.174.216.225%3A443
+vless://7dc278be-437f-4688-8a7b-09a487f13a54@a71f0c39e2bd-6f84-42c7-b931-8ed2f50a7c16.8391204756.top:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zHkwtR5dk5aS-NU0sJNFnb3JjXqcSDC9-1TXFeO5IHQ&sid=73110277&sni=www.oki.com#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%20a71f0c39e2bd-6f84-42c7-b931-8ed2f50a7c16.8391204756.top%3A443
+vless://acafe29e-348d-479a-a9d5-9d711ea48f9a@129.203.128.199:443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=ubIoRuyMBOwajmaR58Qid6n3OsSb_kgKhtucGHDfESM&sid=36e01cd1ef834218&encryption=none&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%20129.203.128.199%3A443
+vless://3ebca272-70f5-47b9-909b-aa94dc4ea2fb@161.33.147.111:443?flow=xtls-rprx-vision&security=reality&sni=gateway.icloud.com&fp=firefox&pbk=uyJHlLlw0f1wjit1gpLVL7mJ0Z3dCCKZ6Zfyc70cVnI&sid=d1230ab0d048f05b&encryption=none&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%20161.33.147.111%3A443
+vless://17d0cecd-f88b-442f-a569-2be8ae2a3f0b@45.143.234.187:443?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=6zbyAGTOEGPs8sbqJHrLXUuMzJDMfS6vtmyPbgBgITg&sid=6fe1843d7ae4a7ee&encryption=none&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%2045.143.234.187%3A443
+vless://8344360f-0349-4784-a19f-33fd92e89389@104.16.183.101:443?encryption=none&host=sync.2ml.bid&insecure=0&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=edge#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Ftls%20104.16.183.101%3A443
 vless://5fdf9447-06e8-46a9-9cd2-67e949f32f17@node2.565651.xyz:22?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=814461672b42cf54&pbk=FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Ibaraki%20vless%20raw%2Freality%20node2.565651.xyz%3A22
-vless://9061b92f-a6cb-43fd-bbe0-d02bcc16f8f4@time.is:2083?encryption=mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY&security=tls&sni=rnus1.466688.xyz&fp=chrome&alpn=h2%2Chttp%2F1.1%2Ch3&type=xhttp&host=rnus1.466688.xyz&path=%2Fsecure-xhttp%3Fhttps%3A%2F%2Ft.me%2FQiangLieTuiJian&mode=packet-up#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20xhttp%2Ftls%2Benc%20time.is%3A2083
+vless://8344360f-0349-4784-a19f-33fd92e89389@104.16.183.101:443?encryption=none&host=sync.2ml.bid&insecure=0&mode=gun&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc&fp=ios#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Ftls%20104.16.183.101%3A443%20%232
+vless://1b777abb-e104-408e-b2a0-db3a38f433e4@216.144.233.50:23103?security=reality&flow=xtls-rprx-vision&pbk=8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw&sid=68fe8b46be07cec2&fp=firefox&sni=www.bing.com&type=tcp&headerType=none&host=www.bing.com&path=%2F&encryption=none#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20raw%2Freality%20216.144.233.50%3A23103
+vless://8344360f-0349-4784-a19f-33fd92e89389@sync.2ml.bid:443?security=tls&encryption=none&insecure=0&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20vless%20grpc%2Ftls%20sync.2ml.bid%3A443
+vless://87118a66-c7f8-42d2-80af-bcff9c4ffc90@skk.moe:2083?encryption=mlkem768x25519plus.native.0rtt.Ej6qiVXuHk3zJ8TYzROpyIPQbFMAL94-aS7wleMmYnY&security=tls&sni=rnus1.466688.xyz&fp=chrome&alpn=h2%2Chttp%2F1.1%2Ch3&type=xhttp&host=rnus1.466688.xyz&path=%2Fsecure-xhttp%3Fhttps%3A%2F%2Ft.me%2FQiangLieTuiJian&mode=packet-up#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Nisshin%20vless%20xhttp%2Ftls%2Benc%20skk.moe%3A2083
