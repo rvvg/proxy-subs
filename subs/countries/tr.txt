@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gVFI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMDk6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-31 03:30 UTC, 2 proxies, best first
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowdE9Vbm1sX0gzbEh0Q0M0RFV0NkZRSXQ0VjNhVTQ1Mg@206.1.96.242:4050#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20ss%20206.1.96.242%3A4050
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowdE9Vbm1sX0gzbEh0Q0M0RFV0NkZRSXQ0VjNhVTQ1Mg==@trtn.fusetea.ir:4050#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20ss%20trtn.fusetea.ir%3A4050
+# updated 2026-12-31 09:30 UTC, 2 proxies, best first
+vless://45e66283-51ea-4184-8104-bef27b73b989@38.17.64.132:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=6eceedt.tr2.safetunn.shop&fp=chrome&security=reality&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%2038.17.64.132%3A443
+vless://45e66283-51ea-4184-8104-bef27b73b989@188.132.174.106:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=6eceedt.tr2.safetunn.shop&fp=firefox&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=tcp&headerType=none#%F0%9F%87%B9%F0%9F%87%B7%20TR%20Istanbul%20vless%20raw%2Freality%20188.132.174.106%3A443

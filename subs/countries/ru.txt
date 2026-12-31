@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUlU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMDk6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-31 03:30 UTC, 5 proxies, best first
+# updated 2026-12-31 09:30 UTC, 4 proxies, best first
 vless://df95a849-4321-468f-afa9-fc8e4b4f7d58@135.106.142.215:443?allowInsecure=0&flow=xtls-rprx-vision&fp=firefox&pbk=IuvAXlAWBpeXehmEk0P-FIGTctUhny2H3UilbWWfJC0&security=reality&sid=122218f4c1f172e4&sni=ads2.yandex-dev.online#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20135.106.142.215%3A443
-vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?security=reality&encryption=none&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=biliberda.spectrus.space&sid=0b51ddf12911312d#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20193.233.89.39%3A443
-vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?security=reality&type=tcp&sni=biliberda.spectrus.space&flow=xtls-rprx-vision&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20193.233.89.39%3A443%20%232
-vless://68e18236-7c1d-4649-b7a1-34a530e50b16@185.126.66.103:443?flow=xtls-rprx-vision&security=reality&sni=ru-366-72e2.tunel-to-russia.site&fp=firefox&pbk=XP5ncyNO7_GpzAQi8_0hck3Lb3fIsftbVTLxdNBTBEw&sid=19ffafab9ab9f800#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20185.126.66.103%3A443
-vless://68e18236-7c1d-4649-b7a1-34a530e50b16@193.111.204.15:8444?security=tls&sni=ru-370-ebky.tunel-to-russia.site&alpn=h2%2Chttp%2F1.1&fp=firefox&type=xhttp&host=ru-370-ebky.tunel-to-russia.site&path=%2Fxh&mode=auto&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20xhttp%2Ftls%20193.111.204.15%3A8444
+vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?security=reality&type=tcp&sni=biliberda.spectrus.space&flow=xtls-rprx-vision&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20193.233.89.39%3A443
+vless://31cd4fca-b4bd-4434-871d-7832dc7f5482@193.233.89.39:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=biliberda.spectrus.space&pbk=mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg&sid=0b51ddf12911312d&fp=firefox&encryption=none#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20raw%2Freality%20193.233.89.39%3A443%20%232
+vless://68e18236-7c1d-4649-b7a1-34a530e50b16@193.111.204.15:8444?mode=auto&path=%2Fxh&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=ru-370-ebky.tunel-to-russia.site&fp=firefox&type=xhttp&allowInsecure=0&sni=ru-370-ebky.tunel-to-russia.site#%F0%9F%87%B7%F0%9F%87%BA%20RU%20Moscow%20vless%20xhttp%2Ftls%20193.111.204.15%3A8444
