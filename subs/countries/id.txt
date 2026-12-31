@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSUQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-30 21:30 UTC, 1 proxies, best first
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org#%F0%9F%87%AE%F0%9F%87%A9%20ID%20Jakarta%20hy2%20hysteria%2Ftls%20172.235.244.154%3A2443
+# updated 2026-12-31 03:30 UTC, 2 proxies, best first
+hy2://b652305a-0c63-4527-8cb3-0ea582076124@172.235.244.154:2443?sni=ja.freeguard.org#%F0%9F%87%AE%F0%9F%87%A9%20ID%20Jakarta%20hy2%20hysteria%2Ftls%20172.235.244.154%3A2443
+vless://41a279e7-7547-452e-9d45-fc9ab2756a12@3.168.50.167:443?type=httpupgrade&security=tls&fp=chrome&sni=d1jcauqygny66c.cloudfront.net&path=%2Fupvless&host=d1jcauqygny66c.cloudfront.net&encryption=none#%F0%9F%87%AE%F0%9F%87%A9%20ID%20Jakarta%20vless%20httpupgrade%2Ftls%203.168.50.167%3A443

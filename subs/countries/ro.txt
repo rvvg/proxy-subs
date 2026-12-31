@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUk8=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzAgMjE6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMDM6MzAgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-30 21:30 UTC, 1 proxies, best first
-vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@81.180.93.162:858?security=reality&encryption=none&pbk=pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mobile.telekom.ro&sid=b25fad35f7a026d8#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%2081.180.93.162%3A858
+# updated 2026-12-31 03:30 UTC, 5 proxies, best first
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@109.107.189.199:443?security=tls&sni=de8-ru.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=ws&host=de8-ru.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fde8#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20ws%2Ftls%20109.107.189.199%3A443
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@81.180.93.162:858?security=reality&encryption=none&pbk=pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mobile.telekom.ro&sid=b25fad35f7a026d8#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%2081.180.93.162%3A858
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@82.148.239.211:443?security=tls&sni=de10-ru.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=ws&host=de10-ru.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fde10#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20ws%2Ftls%2082.148.239.211%3A443
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@81.180.93.162:858?security=reality&encryption=none&pbk=pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=mobile.telekom.ro&sid=b25fad35f7a026d8#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20raw%2Freality%2081.180.93.162%3A858%20%232
+vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@192.109.10.152:8443?security=tls&sni=cdn-static.aleque-cdn.net&alpn=http%2F1.1&fp=firefox&type=ws&host=cdn-static.aleque-cdn.net&path=%2Fentry%2Faleque%2Fxzone&encryption=none#%F0%9F%87%B7%F0%9F%87%B4%20RO%20Bucharest%20vless%20ws%2Ftls%20192.109.10.152%3A8443
