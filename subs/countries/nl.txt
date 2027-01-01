@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gTkw=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDEgMDk6MjUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDMuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDEgMTU6MjcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,7 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2027-01-01 09:25 UTC, 3 proxies, best first
+# updated 2027-01-01 15:27 UTC, 4 proxies, best first
+hy2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848#%F0%9F%87%B3%F0%9F%87%B1%20NL%20Amsterdam%20hy2%20hysteria%2Ftls%20171.22.183.158%3A42848
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?security=tls&insecure=0&sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20NL%20Amsterdam%20hy2%20hysteria%2Ftls%20171.22.183.158%3A42848%20%232
 hysteria2://NL2026hy@147.45.149.88:8443?sni=nl.nobelchat.ru&path=%2f&obfs=salamander&obfs-password=SalamanderNL2026#%F0%9F%87%B3%F0%9F%87%B1%20NL%20Amsterdam%20hy2%20hysteria%2Ftls%2Bsalamander%20147.45.149.88%3A8443
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20NL%20Amsterdam%20hy2%20hysteria%2Ftls%20171.22.183.158%3A42848
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=1&sni=maps.google.com#%F0%9F%87%B3%F0%9F%87%B1%20NL%20Amsterdam%20hy2%20hysteria%2Ftls%20171.22.183.158%3A42848%20%232
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=1&sni=maps.google.com#%F0%9F%87%B3%F0%9F%87%B1%20NL%20Amsterdam%20hy2%20hysteria%2Ftls%20171.22.183.158%3A42848%20%233

@@ -27,6 +27,29 @@
         "network": "hysteria",
         "security": "tls",
         "tlsSettings": {
+          "serverName": "",
+          "alpn": [
+            "h3"
+          ]
+        },
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
+        }
+      },
+      "settings": {
+        "version": 2,
+        "address": "171.22.183.158",
+        "port": 42848
+      },
+      "tag": "Авто-01 🇳🇱 NL Amsterdam hy2 hysteria/tls 171.22.183.158:42848"
+    },
+    {
+      "protocol": "hysteria",
+      "streamSettings": {
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
           "serverName": "nl.nobelchat.ru",
           "alpn": [
             "h3"
@@ -52,7 +75,7 @@
         "address": "147.45.149.88",
         "port": 8443
       },
-      "tag": "Авто-01 🇳🇱 NL Amsterdam hy2 hysteria/tls+salamander 147.45.149.88:8443"
+      "tag": "Авто-02 🇳🇱 NL Amsterdam hy2 hysteria/tls+salamander 147.45.149.88:8443"
     },
     {
       "protocol": "hysteria",
@@ -60,30 +83,7 @@
         "network": "hysteria",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "171.22.183.158",
-          "alpn": [
-            "h3"
-          ]
-        },
-        "hysteriaSettings": {
-          "version": 2,
-          "auth": "04920673-035c-410d-94e4-5b1469d3fb6f"
-        }
-      },
-      "settings": {
-        "version": 2,
-        "address": "171.22.183.158",
-        "port": 42848
-      },
-      "tag": "Авто-02 🇳🇱 NL Amsterdam hy2 hysteria/tls 171.22.183.158:42848"
-    },
-    {
-      "protocol": "hysteria",
-      "streamSettings": {
-        "network": "hysteria",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "ka2.freeguard.org",
+          "serverName": "gr.freeguard.org",
           "alpn": [
             "h3"
           ]
@@ -95,10 +95,34 @@
       },
       "settings": {
         "version": 2,
-        "address": "195.128.101.253",
+        "address": "86.106.119.23",
         "port": 2443
       },
-      "tag": "Авто-03 🇩🇪 DE Nuremberg hy2 hysteria/tls 195.128.101.253:2443"
+      "tag": "Авто-03 🇦🇹 AT Vienna hy2 hysteria/tls 86.106.119.23:2443"
+    },
+    {
+      "protocol": "hysteria",
+      "streamSettings": {
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "www.microsoft.com",
+          "alpn": [
+            "h3"
+          ],
+          "pinnedPeerCertSha256": "b90cfe3dea070919c3875ca2693112a75e3806e7c2004f57f10f7a2f990d43c7"
+        },
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "dongtaiwang.com"
+        }
+      },
+      "settings": {
+        "version": 2,
+        "address": "2001:bc8:32d7:17b::6",
+        "port": 22000
+      },
+      "tag": "Авто-04 🇫🇷 FR Paris hy2 hysteria/tls [2001:bc8:32d7:17b::6]:22000"
     },
     {
       "protocol": "hysteria",
@@ -121,7 +145,31 @@
         "address": "23.81.37.216",
         "port": 2443
       },
-      "tag": "Авто-04 🇬🇧 GB London hy2 hysteria/tls 23.81.37.216:2443"
+      "tag": "Авто-05 🇬🇧 GB London hy2 hysteria/tls 23.81.37.216:2443"
+    },
+    {
+      "protocol": "hysteria",
+      "streamSettings": {
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "5da348t.fi21.h1clayd.shop",
+          "alpn": [
+            "h3"
+          ],
+          "pinnedPeerCertSha256": "ed781091890c296920f32143ece9398fdd6388d353fc1db469bd1ad0f5a5446b"
+        },
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
+        }
+      },
+      "settings": {
+        "version": 2,
+        "address": "fi21.h1cloud.net",
+        "port": 25268
+      },
+      "tag": "Авто-06 🇫🇮 FI Helsinki hy2 hysteria/tls fi21.h1cloud.net:25268"
     },
     {
       "protocol": "hysteria",
@@ -144,30 +192,7 @@
         "address": "109.107.189.78",
         "port": 443
       },
-      "tag": "Авто-05 🇵🇱 PL Warsaw hy2 hysteria/tls 109.107.189.78:443"
-    },
-    {
-      "protocol": "hysteria",
-      "streamSettings": {
-        "network": "hysteria",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "mk-hy2.static-s3.org",
-          "alpn": [
-            "h3"
-          ]
-        },
-        "hysteriaSettings": {
-          "version": 2,
-          "auth": "75d74301-ecd7-4869-8325-137e35119a83"
-        }
-      },
-      "settings": {
-        "version": 2,
-        "address": "31.59.83.175",
-        "port": 443
-      },
-      "tag": "Авто-06 🇲🇰 MK Skopje hy2 hysteria/tls 31.59.83.175:443"
+      "tag": "Авто-07 🇵🇱 PL Warsaw hy2 hysteria/tls 109.107.189.78:443"
     },
     {
       "protocol": "hysteria",
@@ -190,31 +215,7 @@
         "address": "45.198.0.147",
         "port": 443
       },
-      "tag": "Авто-07 🇵🇱 PL Warsaw hy2 hysteria/tls 45.198.0.147:443"
-    },
-    {
-      "protocol": "hysteria",
-      "streamSettings": {
-        "network": "hysteria",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.microsoft.com",
-          "alpn": [
-            "h3"
-          ],
-          "pinnedPeerCertSha256": "b90cfe3dea070919c3875ca2693112a75e3806e7c2004f57f10f7a2f990d43c7"
-        },
-        "hysteriaSettings": {
-          "version": 2,
-          "auth": "dongtaiwang.com"
-        }
-      },
-      "settings": {
-        "version": 2,
-        "address": "2001:bc8:32d7:17b::12",
-        "port": 22000
-      },
-      "tag": "Авто-08 🇫🇷 FR Paris hy2 hysteria/tls [2001:bc8:32d7:17b::12]:22000"
+      "tag": "Авто-08 🇵🇱 PL Warsaw hy2 hysteria/tls 45.198.0.147:443"
     },
     {
       "protocol": "hysteria",
@@ -258,10 +259,10 @@
       },
       "settings": {
         "version": 2,
-        "address": "2001:bc8:32d7:17b::14",
+        "address": "2001:bc8:32d7:17b::10",
         "port": 22000
       },
-      "tag": "Авто-10 🇫🇷 FR Paris hy2 hysteria/tls [2001:bc8:32d7:17b::14]:22000"
+      "tag": "Авто-10 🇫🇷 FR Paris hy2 hysteria/tls [2001:bc8:32d7:17b::10]:22000"
     },
     {
       "tag": "direct",

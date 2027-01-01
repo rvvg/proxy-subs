@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gSlA=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDEgMDk6MjUgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDEgMTU6MjcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2027-01-01 09:25 UTC, 4 proxies, best first
-hysteria2://Gp_3f5799b6cc30da706bc4d9e4@80.47.65.180:8444?sni=www.bing.com&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20hy2%20hysteria%2Ftls%2080.47.65.180%3A8444
+# updated 2027-01-01 15:27 UTC, 4 proxies, best first
 hysteria2://ev98SLmY6ryn9ojNIcwt@141.11.138.75:443?sni=jp2-hy2.yuzakitsukasa.top&obfs=salamander&obfs-password=pqB5vngXlBmrlwih#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20hy2%20hysteria%2Ftls%2Bsalamander%20141.11.138.75%3A443
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?sni=bing.com%252Cjp&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443
-hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%252525252cjp#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%232
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Osaka%20hy2%20hysteria%2Ftls%20129.225.181.46%3A8443%20%232
+hysteria2://Gp_3f5799b6cc30da706bc4d9e4@80.47.65.180:8444?sni=www.bing.com&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20JP%20Tokyo%20hy2%20hysteria%2Ftls%2080.47.65.180%3A8444
