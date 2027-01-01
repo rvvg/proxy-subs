@@ -4,17 +4,17 @@
 Раз в 6 ч все они проверяются с сервера в России через Xray-core, и сюда попадают только рабочие,
 отсортированные от лучших к худшим: сначала по стабильности, затем по задержке.
 
-Обновлено: 2027-01-01 15:27 UTC.
+Обновлено: 2027-01-01 21:26 UTC.
 
 ## Подписки
 
 | Список | Прокси | Ссылка на подписку |
 |---|---:|---|
-| Топ 100 Европа | 10 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/top100.txt` |
-| Все рабочие | 49 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/all.txt` |
-| Азия | 23 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/continents/asia.txt` |
-| Европа | 17 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/continents/europe.txt` |
-| Северная Америка | 6 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/continents/north-america.txt` |
+| Топ 100 Европа | 9 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/top100.txt` |
+| Все рабочие | 48 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/all.txt` |
+| Азия | 25 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/continents/asia.txt` |
+| Европа | 16 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/continents/europe.txt` |
+| Северная Америка | 4 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/continents/north-america.txt` |
 | Африка | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/continents/africa.txt` |
 
 Скопируйте ссылку и добавьте её в клиент как подписку: v2rayN, v2rayNG, Happ, INCY, Hiddify, Throne,
@@ -51,19 +51,20 @@ NekoBox, Streisand. Клиент сам будет обновлять списо
 
 | Страна | Прокси | Ссылка на подписку |
 |---|---:|---|
-| HK | 15 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/hk.txt` |
-| US | 6 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/us.txt` |
+| JP | 14 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/jp.txt` |
+| HK | 9 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/hk.txt` |
 | FR | 5 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/fr.txt` |
 | NL | 4 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/nl.txt` |
-| JP | 4 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/jp.txt` |
-| SG | 3 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/sg.txt` |
-| PL | 3 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/pl.txt` |
+| US | 4 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/us.txt` |
 | FI | 2 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/fi.txt` |
-| AT | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/at.txt` |
+| DE | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/de.txt` |
+| SE | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/se.txt` |
+| PL | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/pl.txt` |
 | GB | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/gb.txt` |
+| SG | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/sg.txt` |
 | ID | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/id.txt` |
 | NG | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/ng.txt` |
-| DE | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/de.txt` |
+| AT | 1 | `https://raw.githubusercontent.com/rvvg/proxy-subs/main/subs/countries/at.txt` |
 
 </details>
 
@@ -72,20 +73,20 @@ NekoBox, Streisand. Клиент сам будет обновлять списо
 | | |
 |---|---:|
 | Подписок-источников | 91 (недоступно: 9) |
-| Скачано ссылок | 272,983 |
-| Неподдерживаемые протоколы (socks, http, tuic и др.) | 1,277 |
-| Дубликаты | 169,883 |
-| Уникальные прокси | 101,823 |
-| Битые ссылки | 34,696 |
-| Не работали, ждут перепроверки | 3,872 |
-| Не работают давно, больше не проверяются | 62,883 |
-| Проверено сейчас | 372 |
-| Не работают | 320 (86.0%) |
-| Работают, но медленные для своей страны | 3 |
-| **Рабочие, опубликованы** | **49** (13.2%) |
-| Стран выхода | 13 |
-| Медианная задержка опубликованных | 449 мс |
-| Работают 24 часа и дольше | 22 |
+| Скачано ссылок | 266,502 |
+| Неподдерживаемые протоколы (socks, http, tuic и др.) | 1,281 |
+| Дубликаты | 163,321 |
+| Уникальные прокси | 101,900 |
+| Битые ссылки | 35,214 |
+| Не работали, ждут перепроверки | 3,656 |
+| Не работают давно, больше не проверяются | 62,660 |
+| Проверено сейчас | 370 |
+| Не работают | 318 (85.9%) |
+| Работают, но медленные для своей страны | 4 |
+| **Рабочие, опубликованы** | **48** (13.0%) |
+| Стран выхода | 14 |
+| Медианная задержка опубликованных | 423 мс |
+| Работают 24 часа и дольше | 28 |
 
 Прокси, которые не работают, перепроверяются раз в 3 дня; если прокси не работает и через 3 дня после
 первой неудачи, он больше не проверяется. Дубликаты — один и тот же сервер, опубликованный в разных
@@ -96,23 +97,23 @@ NekoBox, Streisand. Клиент сам будет обновлять списо
 ```mermaid
 xychart-beta
     title "Рабочие прокси по проверкам"
-    x-axis ["12-25 09:17", "12-25 15:17", "12-25 21:17", "12-26 03:17", "12-26 09:17", "12-26 15:17", "12-26 21:17", "12-27 03:17", "12-27 09:17", "12-27 15:17", "12-27 21:17", "12-28 03:17", "12-28 09:17", "12-28 15:17", "12-28 21:17", "12-29 03:17", "12-29 09:17", "12-29 15:17", "12-29 21:17", "12-30 03:17", "12-30 09:17", "12-30 15:17", "12-30 21:17", "12-31 03:17", "12-31 09:17", "12-31 15:17", "12-31 21:17", "01-01 03:17", "01-01 09:17", "01-01 15:17"]
+    x-axis ["12-25 15:17", "12-25 21:17", "12-26 03:17", "12-26 09:17", "12-26 15:17", "12-26 21:17", "12-27 03:17", "12-27 09:17", "12-27 15:17", "12-27 21:17", "12-28 03:17", "12-28 09:17", "12-28 15:17", "12-28 21:17", "12-29 03:17", "12-29 09:17", "12-29 15:17", "12-29 21:17", "12-30 03:17", "12-30 09:17", "12-30 15:17", "12-30 21:17", "12-31 03:17", "12-31 09:17", "12-31 15:17", "12-31 21:17", "01-01 03:17", "01-01 09:17", "01-01 15:17", "01-01 21:17"]
     y-axis "Прокси"
-    line [2313, 2304, 2407, 2535, 2391, 2353, 2611, 2819, 2702, 2747, 2862, 3145, 2995, 2764, 2599, 2746, 2682, 2297, 2313, 2550, 2403, 2250, 2250, 2368, 2232, 2220, 2310, 2643, 89, 49]
+    line [2304, 2407, 2535, 2391, 2353, 2611, 2819, 2702, 2747, 2862, 3145, 2995, 2764, 2599, 2746, 2682, 2297, 2313, 2550, 2403, 2250, 2250, 2368, 2232, 2220, 2310, 2643, 89, 49, 48]
 ```
 
 ```mermaid
 xychart-beta
     title "Рабочие прокси по странам выхода (12 крупнейших)"
-    x-axis ["HK", "US", "FR", "NL", "JP", "SG", "PL", "FI", "AT", "GB", "ID", "NG"]
+    x-axis ["JP", "HK", "FR", "NL", "US", "FI", "DE", "SE", "PL", "GB", "SG", "ID"]
     y-axis "Прокси"
-    bar [15, 6, 5, 4, 4, 3, 3, 2, 1, 1, 1, 1]
+    bar [14, 9, 5, 4, 4, 2, 1, 1, 1, 1, 1, 1]
 ```
 
 ```mermaid
 pie showData
     title Рабочие прокси по протоколам
-    "Hysteria2" : 49
+    "Hysteria2" : 48
 ```
 
 ```mermaid
@@ -120,7 +121,7 @@ xychart-beta
     title "Средняя задержка рабочих прокси, мс"
     x-axis ["<300", "300-500", "500-800", "800-1200", "1200-2000", ">2000"]
     y-axis "Прокси"
-    bar [11, 19, 10, 3, 4, 2]
+    bar [15, 14, 18, 1, 0, 0]
 ```
 
 ## Пул для Xray

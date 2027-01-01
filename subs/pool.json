@@ -27,7 +27,7 @@
         "network": "hysteria",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "",
+          "serverName": "171.22.183.158",
           "alpn": [
             "h3"
           ]
@@ -83,7 +83,7 @@
         "network": "hysteria",
         "security": "tls",
         "tlsSettings": {
-          "serverName": "gr.freeguard.org",
+          "serverName": "ka2.freeguard.org",
           "alpn": [
             "h3"
           ]
@@ -95,10 +95,43 @@
       },
       "settings": {
         "version": 2,
-        "address": "86.106.119.23",
+        "address": "195.128.101.253",
         "port": 2443
       },
-      "tag": "Авто-03 🇦🇹 AT Vienna hy2 hysteria/tls 86.106.119.23:2443"
+      "tag": "Авто-03 🇩🇪 DE Nuremberg hy2 hysteria/tls 195.128.101.253:2443"
+    },
+    {
+      "protocol": "hysteria",
+      "streamSettings": {
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "",
+          "alpn": [
+            "h3"
+          ]
+        },
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "aa1277571258a76e3274aa6bb30e38aa"
+        },
+        "finalmask": {
+          "udp": [
+            {
+              "type": "salamander",
+              "settings": {
+                "password": "da46afcd70aee39439c6bfdafa387235"
+              }
+            }
+          ]
+        }
+      },
+      "settings": {
+        "version": 2,
+        "address": "48.102.166.185",
+        "port": 443
+      },
+      "tag": "Авто-04 🇸🇪 SE Stockholm hy2 hysteria/tls+salamander 48.102.166.185:443"
     },
     {
       "protocol": "hysteria",
@@ -119,10 +152,33 @@
       },
       "settings": {
         "version": 2,
-        "address": "2001:bc8:32d7:17b::6",
+        "address": "2001:bc8:32d7:17b::11",
         "port": 22000
       },
-      "tag": "Авто-04 🇫🇷 FR Paris hy2 hysteria/tls [2001:bc8:32d7:17b::6]:22000"
+      "tag": "Авто-05 🇫🇷 FR Paris hy2 hysteria/tls [2001:bc8:32d7:17b::11]:22000"
+    },
+    {
+      "protocol": "hysteria",
+      "streamSettings": {
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "pl.sk33t.lol",
+          "alpn": [
+            "h3"
+          ]
+        },
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "8e45bf00-1479-42fc-93b4-2afea7940557"
+        }
+      },
+      "settings": {
+        "version": 2,
+        "address": "45.198.0.147",
+        "port": 443
+      },
+      "tag": "Авто-06 🇵🇱 PL Warsaw hy2 hysteria/tls 45.198.0.147:443"
     },
     {
       "protocol": "hysteria",
@@ -145,7 +201,30 @@
         "address": "23.81.37.216",
         "port": 2443
       },
-      "tag": "Авто-05 🇬🇧 GB London hy2 hysteria/tls 23.81.37.216:2443"
+      "tag": "Авто-07 🇬🇧 GB London hy2 hysteria/tls 23.81.37.216:2443"
+    },
+    {
+      "protocol": "hysteria",
+      "streamSettings": {
+        "network": "hysteria",
+        "security": "tls",
+        "tlsSettings": {
+          "serverName": "fi.sk33t.lol",
+          "alpn": [
+            "h3"
+          ]
+        },
+        "hysteriaSettings": {
+          "version": 2,
+          "auth": "8e45bf00-1479-42fc-93b4-2afea7940557"
+        }
+      },
+      "settings": {
+        "version": 2,
+        "address": "95.85.251.241",
+        "port": 443
+      },
+      "tag": "Авто-08 🇫🇮 FI Helsinki hy2 hysteria/tls 95.85.251.241:443"
     },
     {
       "protocol": "hysteria",
@@ -169,100 +248,7 @@
         "address": "fi21.h1cloud.net",
         "port": 25268
       },
-      "tag": "Авто-06 🇫🇮 FI Helsinki hy2 hysteria/tls fi21.h1cloud.net:25268"
-    },
-    {
-      "protocol": "hysteria",
-      "streamSettings": {
-        "network": "hysteria",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "arena-pl.lalibobi.online",
-          "alpn": [
-            "h3"
-          ]
-        },
-        "hysteriaSettings": {
-          "version": 2,
-          "auth": "cba11bd8-5b5f-436b-a006-3df053b31a83"
-        }
-      },
-      "settings": {
-        "version": 2,
-        "address": "109.107.189.78",
-        "port": 443
-      },
-      "tag": "Авто-07 🇵🇱 PL Warsaw hy2 hysteria/tls 109.107.189.78:443"
-    },
-    {
-      "protocol": "hysteria",
-      "streamSettings": {
-        "network": "hysteria",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "pl.sk33t.lol",
-          "alpn": [
-            "h3"
-          ]
-        },
-        "hysteriaSettings": {
-          "version": 2,
-          "auth": "8e45bf00-1479-42fc-93b4-2afea7940557"
-        }
-      },
-      "settings": {
-        "version": 2,
-        "address": "45.198.0.147",
-        "port": 443
-      },
-      "tag": "Авто-08 🇵🇱 PL Warsaw hy2 hysteria/tls 45.198.0.147:443"
-    },
-    {
-      "protocol": "hysteria",
-      "streamSettings": {
-        "network": "hysteria",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "fi.sk33t.lol",
-          "alpn": [
-            "h3"
-          ]
-        },
-        "hysteriaSettings": {
-          "version": 2,
-          "auth": "8e45bf00-1479-42fc-93b4-2afea7940557"
-        }
-      },
-      "settings": {
-        "version": 2,
-        "address": "95.85.251.241",
-        "port": 443
-      },
-      "tag": "Авто-09 🇫🇮 FI Helsinki hy2 hysteria/tls 95.85.251.241:443"
-    },
-    {
-      "protocol": "hysteria",
-      "streamSettings": {
-        "network": "hysteria",
-        "security": "tls",
-        "tlsSettings": {
-          "serverName": "www.microsoft.com",
-          "alpn": [
-            "h3"
-          ],
-          "pinnedPeerCertSha256": "b90cfe3dea070919c3875ca2693112a75e3806e7c2004f57f10f7a2f990d43c7"
-        },
-        "hysteriaSettings": {
-          "version": 2,
-          "auth": "dongtaiwang.com"
-        }
-      },
-      "settings": {
-        "version": 2,
-        "address": "2001:bc8:32d7:17b::10",
-        "port": 22000
-      },
-      "tag": "Авто-10 🇫🇷 FR Paris hy2 hysteria/tls [2001:bc8:32d7:17b::10]:22000"
+      "tag": "Авто-09 🇫🇮 FI Helsinki hy2 hysteria/tls fi21.h1cloud.net:25268"
     },
     {
       "tag": "direct",
