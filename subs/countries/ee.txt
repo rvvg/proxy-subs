@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRUU=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDEgMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,8 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-31 21:31 UTC, 4 proxies, best first
+# updated 2027-01-01 03:31 UTC, 2 proxies, best first
+vless://94c48b52-e438-4137-b77d-bb0a65b2d215@5.1.40.42:11443?flow=xtls-rprx-vision&security=reality&sni=141.0.187.33&fp=firefox&pbk=dyd19ZSK84UFSx-THm9IvkIieJeES9NI4AZFpoPoLi4&sid=48a3c2d1caec66cf&encryption=none&type=tcp#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%205.1.40.42%3A11443
 vless://f9f26b6f-f237-46f6-9eab-fc348c913f4f@179.254.115.246:35443?security=reality&encryption=none&pbk=-QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=esta2.skiki.pro&sid=9fc3bd7cfb5bf8ff#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20179.254.115.246%3A35443
-vless://cfdece4b-8f92-07d1-a9ff-ccc48dc92125@37.233.80.178:3443?security=reality&encryption=none&pbk=iiNPbxZSCUtCTb_E4MAESgZKO5JXBdauXX8xKzF9KkA&headerType=&type=tcp&flow=xtls-rprx-vision&sni=nic.ee&allowInsecure=0&fp=ios#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%2037.233.80.178%3A3443
-vless://cfdece4b-8f92-07d1-a9ff-ccc48dc92125@37.233.80.178:3443?security=reality&encryption=none&pbk=iiNPbxZSCUtCTb_E4MAESgZKO5JXBdauXX8xKzF9KkA&headerType=&type=tcp&flow=xtls-rprx-vision&sni=nic.ee&allowInsecure=0&fp=safari#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%2037.233.80.178%3A3443%20%232
-vless://ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426@143.203.216.2:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=max.ru&fp=qq&pbk=EVrXNyxaF7gfm8gWVr8UtMOAluOn3nmZfKxPQn-5Fj0&sid=ddb96e4b4dc953d5&type=tcp&headerType=none#%F0%9F%87%AA%F0%9F%87%AA%20EE%20Tallinn%20vless%20raw%2Freality%20143.203.216.2%3A8443

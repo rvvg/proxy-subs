@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1I=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDEgMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,6 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-31 21:31 UTC, 2 proxies, best first
-vless://e7765aef-85f4-4462-a599-a07bbe3919b5@108.165.140.148:8443?flow=xtls-rprx-vision&security=reality&sni=w0n2t.anitama.net&fp=firefox&pbk=KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM&sid=a0&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%20108.165.140.148%3A8443
-vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7Dwn4e3IEtSIFNlb3VsIHZtZXNzIHJhdy90bHMgMTU4LjI0Ny4yMzkuMTUzOjEyNzAiLCAiYWRkIjogIjE1OC4yNDcuMjM5LjE1MyIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiBudWxsLCAiaG9zdCI6IG51bGwsICJhbHBuIjogbnVsbCwgInBhdGgiOiAiLyIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJmcCI6IG51bGwsICJuYW1lIjogIktSIPCfh7Dwn4e3IHwgQFJheWRpa2FseCB8IDE1RkJDMyJ9
+# updated 2027-01-01 03:31 UTC, 4 proxies, best first
+vless://09c7dca9-db0c-47ab-b653-f7aae52ec890@43.202.192.75:443?security=reality&flow=xtls-rprx-vision&pbk=DH0JIcyiDRUdWmVSNrfVPUJSdvXvi7vFWjDSW6SYSCQ&sid=5de9fa4747c27016&fp=chrome&sni=www.microsoft.com&type=raw&host=www.microsoft.com&path=%2F#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Incheon%20vless%20raw%2Freality%2043.202.192.75%3A443
+vless://e7765aef-85f4-4462-a599-a07bbe3919b5@108.165.140.148:8443?flow=xtls-rprx-vision&security=reality&sni=w0n2t.anitama.net&fp=firefox&pbk=KQMDDdGj3hem9JcqiXUvnaWMI27W3VHUyXwPhR3B_CM&sid=a0#%F0%9F%87%B0%F0%9F%87%B7%20KR%20Seoul%20vless%20raw%2Freality%20108.165.140.148%3A8443
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HsPCfh7cgS1IgU2VvdWwgdm1lc3Mgd3Mvbm9uZSA0NS4xNTQuMTMuOTk6MTAwODYiLCAiYWRkIjogIjQ1LjE1NC4xMy45OSIsICJwb3J0IjogIjEwMDg2IiwgImlkIjogIjMzYWVkOTgyLTVlYjgtNDQ0Zi1hNDM5LWVhNTU1NTJmMjI1ZCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAid3MiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAiIiwgInBhdGgiOiAiL3ZwbiIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIn0=
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HsPCfh7cgS1IgU2VvdWwgdm1lc3MgcmF3L3RscyAxNTguMjQ3LjIzOS4xNTM6MTI3MCIsICJhZGQiOiAiMTU4LjI0Ny4yMzkuMTUzIiwgInBvcnQiOiAiMTI3MCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9

@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gS1o=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjYtMTItMzEgMjE6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDYuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDEgMDM6MzEgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDQuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,10 +7,8 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2026-12-31 21:31 UTC, 6 proxies, best first
-vless://be0b86c7-0784-4f34-8776-10f8410d9220@5.180.20.205:10443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=3iQcZzGuajRuGh2aR9Px1mRUQ7jQ7PU_5e_gZOaK7kY&security=reality&sid=34dcdcbf662be8f8&sni=kz1.myspeedytest.org&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%205.180.20.205%3A10443
-vless://fba05547-b40c-4cb0-af92-a5414bbca831@ru-kz.x8lab.org:443?mode=auto&path=%2Fapi%2Fv1%2Fdata&security=reality&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&type=xhttp&sni=tradingview.com&sid=c44bcdb731f12c41&allowInsecure=0&fp=safari#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Freality%20ru-kz.x8lab.org%3A443
-vless://fba05547-b40c-4cb0-af92-a5414bbca831@ru-kz.x8lab.org:443?mode=auto&path=%2Fapi%2Fv1%2Fdata&security=reality&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&type=xhttp&sni=tradingview.com&sid=c44bcdb731f12c41&allowInsecure=0&fp=firefox#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Freality%20ru-kz.x8lab.org%3A443%20%232
-vless://fba05547-b40c-4cb0-af92-a5414bbca831@ru-kz.x8lab.org:443?mode=auto&path=%2Fapi%2Fv1%2Fdata&security=reality&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&type=xhttp&sni=tradingview.com&sid=c44bcdb731f12c41&allowInsecure=0&fp=chrome#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20xhttp%2Freality%20ru-kz.x8lab.org%3A443%20%233
+# updated 2027-01-01 03:31 UTC, 4 proxies, best first
+vless://0412690f-ee25-493a-b533-9d95f8711d79@93.183.87.50:443?flow=xtls-rprx-vision&security=reality&sni=maple-cove.cdn.cachefleet.com&fp=firefox&pbk=KOgPteoWEwtVtykS2FGV5NHdZw6197VzbITPGkUJDBQ&encryption=none&type=tcp#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Astana%20vless%20raw%2Freality%2093.183.87.50%3A443
+vless://be0b86c7-0784-4f34-8776-10f8410d9220@5.180.20.205:10443?flow=xtls-rprx-vision&fp=firefox&pbk=3iQcZzGuajRuGh2aR9Px1mRUQ7jQ7PU_5e_gZOaK7kY&security=reality&sid=34dcdcbf662be8f8&sni=kz1.myspeedytest.org#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%205.180.20.205%3A10443
 vless://f54a077f-c35e-4b13-91cd-89b1b21bce64@kz02-a.importmsk.org:443?security=reality&pbk=3UVnHdu3BfSLQX5yHasGx5GAUg-X1V_X6ZeZUSXMq0s&fp=firefox&type=raw&flow=xtls-rprx-vision&sni=kz02.kestrelwharf.com&sid=101344e758889d56#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20kz02-a.importmsk.org%3A443
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Ftls%205.180.52.135%3A443
+vless://f54a077f-c35e-4b13-91cd-89b1b21bce64@kz02-a.importmsk.org:443?security=reality&encryption=none&pbk=3UVnHdu3BfSLQX5yHasGx5GAUg-X1V_X6ZeZUSXMq0s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz02.kestrelwharf.com&sid=101344e758889d56#%F0%9F%87%B0%F0%9F%87%BF%20KZ%20Almaty%20vless%20raw%2Freality%20kz02-a.importmsk.org%3A443%20%232
