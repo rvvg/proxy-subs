@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gUEw=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDIgMDM6MjYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDIgMDk6MjcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2027-01-02 03:26 UTC, 1 proxies, best first
+# updated 2027-01-02 09:27 UTC, 2 proxies, best first
 hysteria2://8e45bf00-1479-42fc-93b4-2afea7940557@45.198.0.147:443?sni=pl.sk33t.lol#%F0%9F%87%B5%F0%9F%87%B1%20PL%20Warsaw%20hy2%20hysteria%2Ftls%2045.198.0.147%3A443
+hysteria2://poland_hysteria2_fastlane_h2qwodv2k%3ADzESF9Pc8PCnZY7xrmMGD54DFuuzsL2B@147.45.126.96:1935?security=tls&insecure=0&sni=pld1.h.fastlanehosting.ru#%F0%9F%87%B5%F0%9F%87%B1%20PL%20Warsaw%20hy2%20hysteria%2Ftls%20147.45.126.96%3A1935

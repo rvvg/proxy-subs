@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gU0U=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDIgMDM6MjYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDIgMDk6MjcgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,5 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2027-01-02 03:26 UTC, 1 proxies, best first
-hysteria2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20hy2%20hysteria%2Ftls%2Bsalamander%2048.102.166.185%3A443
+# updated 2027-01-02 09:27 UTC, 1 proxies, best first
+hysteria2://2dee9739-8ed3-46ad-a297-8caee626e629@95.85.241.221:8443/?sni=va.stream-room.com&fm=%7B%22quicParams%22%3A%7B%22brutalUp%22%3A%222000+mbps%22%2C%22brutalDown%22%3A%222000+mbps%22%2C%22congestion%22%3A%22brutal%22%2C%22maxIdleTimeout%22%3A20%2C%22keepAlivePeriod%22%3A10%7D%7D#%F0%9F%87%B8%F0%9F%87%AA%20SE%20Stockholm%20hy2%20hysteria%2Ftls%2095.85.241.221%3A8443
