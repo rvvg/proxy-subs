@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gQVQ=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDEgMjE6MjYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDEuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDIgMDM6MjYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDIuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,5 +7,6 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2027-01-01 21:26 UTC, 1 proxies, best first
+# updated 2027-01-02 03:26 UTC, 2 proxies, best first
+hysteria2://2_hysteria2_fastlane_py5fqull8%3AYSiqlrPoldENlVON5Nxsqglh91KjFitK@130.49.219.99:1935?sni=at3.h.fastlanehosting.ru#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20hy2%20hysteria%2Ftls%20130.49.219.99%3A1935
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@86.106.119.23:2443?sni=gr.freeguard.org#%F0%9F%87%A6%F0%9F%87%B9%20AT%20Vienna%20hy2%20hysteria%2Ftls%2086.106.119.23%3A2443

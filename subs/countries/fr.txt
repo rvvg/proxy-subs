@@ -1,5 +1,5 @@
 #profile-title: base64:RnJlZSBWUE4gRlI=
-#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDEgMjE6MjYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
+#announce: base64:0J7QsdC90L7QstC70LXQvdC+IDIwMjctMDEtMDIgMDM6MjYgVVRDLCDRgNCw0LHQvtGH0LjRhSDQv9GA0L7QutGB0Lg6IDUuINCf0YDQvtCy0LXRgNC10L3QviDQuNC3INCg0L7RgdGB0LjQuC4=
 #profile-update-interval: 6
 #subscription-autoconnect: true
 #subscription-autoconnect-type: lowestdelay
@@ -7,9 +7,9 @@
 #subscriptions-sort-type: ping
 #ping-type: proxy
 #check-url-via-proxy: https://www.gstatic.com/generate_204
-# updated 2027-01-01 21:26 UTC, 5 proxies, best first
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::11]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Paris%20hy2%20hysteria%2Ftls%20%5B2001%3Abc8%3A32d7%3A17b%3A%3A11%5D%3A22000
+# updated 2027-01-02 03:26 UTC, 5 proxies, best first
 hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::13:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Paris%20hy2%20hysteria%2Ftls%20%5B2001%3Abc8%3A32d7%3A17b%3A%3A13%5D%3A22000
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::6]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Paris%20hy2%20hysteria%2Ftls%20%5B2001%3Abc8%3A32d7%3A17b%3A%3A6%5D%3A22000
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::12]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Paris%20hy2%20hysteria%2Ftls%20%5B2001%3Abc8%3A32d7%3A17b%3A%3A12%5D%3A22000
 hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::10:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Paris%20hy2%20hysteria%2Ftls%20%5B2001%3Abc8%3A32d7%3A17b%3A%3A10%5D%3A22000
-hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::12:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Paris%20hy2%20hysteria%2Ftls%20%5B2001%3Abc8%3A32d7%3A17b%3A%3A12%5D%3A22000
+hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::6:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Paris%20hy2%20hysteria%2Ftls%20%5B2001%3Abc8%3A32d7%3A17b%3A%3A6%5D%3A22000
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::11]:22000/?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR%20Paris%20hy2%20hysteria%2Ftls%20%5B2001%3Abc8%3A32d7%3A17b%3A%3A11%5D%3A22000
